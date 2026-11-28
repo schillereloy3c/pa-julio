@@ -1,0 +1,47 @@
+﻿CARPETA "oficina" - PROYECTO TERETANA GIMNASIOS (Equipo 01, Oficina Técnica 2026/27)
+==================================================================================
+Actualizado: 28/11/2026 (10:00)
+
+DOCUMENTO PRINCIPAL
+- E01_PI_OT_C1_26 - Dictamen Tecnico V8 (Anejo IX con resultados CYPE).docx
+    VERSIÓN ACTUAL. Anejo IX de ventilación y climatización (págs. 76 a 123, 48 págs.;
+    con los listados de CYPE adjuntos al PDF final, unas 75):
+    - debajo de cada fórmula, su fuente normativa, y tabla 15.17 con el origen de todas;
+    - capturas de las pantallas de HE Plus y CYPETHERM con los datos metidos (figs. 15.1-15.13);
+    - cálculos paso a paso de todas las zonas, pérdidas elemento a elemento y conductos;
+    - cumplimiento DB-HE 0 / DB-HE 1 con HE Plus (tabla 70 bis);
+    - comprobación de cargas con CYPETHERM (tabla 78 bis);
+    - NUEVO apartado 15 "Procedencia de los datos, cálculos paso a paso y supuestos":
+      origen de cada valor metido en los programas (enunciado, CTE, RITE, Catálogo de
+      Elementos Constructivos, IDAE, ASHRAE, Reglamento UE 2016/2281), 15 ejemplos
+      resueltos, tabla de supuestos (S1 a S11) y resumen de cumplimiento normativo.
+    CAMBIO DE MATERIALES (no de geometría): para cumplir el DB-HE 1 se sustituyen el vidrio
+    de V1-V5 y de la mampara del recibidor por doble acristalamiento 4-12-4+4 bajo emisivo
+    con marco RPT (U 2,30) y la puerta exterior de la sala por una puerta aislada (U <= 2,00).
+    Con ello cumple todo el DB-HE 0 y el DB-HE 1.
+- E01_PI_OT_C1_26 - Dictamen Tecnico V7 (...).docx y V6: versiones anteriores (no tocar).
+
+MODELOS DE CYPE  ->  carpeta Modelos_CYPE  (y el mismo contenido en Modelos_CYPE.zip)
+- IFC Builder (modelo del edificio, v9), IFC exportado, obras de CYPETHERM HE Plus y de
+  CYPETHERM. Instrucciones para abrirlos en otro ordenador y datos para BAJA TENSIÓN en
+  "Modelos_CYPE\LEEME - como abrir los modelos.txt".
+
+LISTADOS DE CÁLCULO  ->  carpeta Listados_CYPE
+- HEPlus_Justificacion_HE0_v11.pdf / HEPlus_Justificacion_HE1_v11.pdf (versión definitiva)
+- CYPETHERM_Cargas_termicas_por_zona_v11.pdf (versión definitiva)
+- Comparacion_cargas_CYPETHERM_vs_tablas_77_78.md
+- _trabajo: plantilla DXF usada en IFC Builder y versiones anteriores v9 (no entregables).
+
+PLANOS DE CLIMATIZACIÓN  ->  carpeta Planos_Climatizacion
+- 012 Climatización y ventilación: planta (A2, 1/100)
+- 013 Esquema de principio de climatización y ventilación (A2, S/E)
+- 014 Recinto exterior de climatización y pasos de fachada (A2, 1/50)
+- Planos_012-014_Climatizacion.dwg (los tres planos en AutoCAD, para retocarlos)
+  Revisar antes de entregar: el cajetín conserva el texto de la plantilla
+  ("Proyecto Básico...", expediente OT.P/001) y la posición del recinto exterior
+  debe coincidir con la del plano 004.
+
+PLANOS Y ENUNCIADO ORIGINALES
+- Planos Ref PI OT 26-27 V22 - Instalaciones.dxf (planos del proyecto básico)
+- Proyecto OT 26-27 V1 (1).pdf (enunciado)
+

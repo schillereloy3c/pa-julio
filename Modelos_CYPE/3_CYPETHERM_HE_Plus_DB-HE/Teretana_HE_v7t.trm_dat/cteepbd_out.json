@@ -1,0 +1,897 @@
+{
+  "components": {
+    "cmeta": [
+      {
+        "key": "Name",
+        "value": "C:\\CYPE Ingenieros\\Proyectos\\CYPETHERM HE Plus (CTE 2019)\\Teretana_HE_v7t.trm"
+      },
+      {
+        "key": "Datetime",
+        "value": "28/11/2026"
+      },
+      {
+        "key": "Weather_file",
+        "value": "C:\\CYPE Ingenieros\\WeatherData\\zonap_a3.epw"
+      },
+      {
+        "key": "PaqueteSistemas",
+        "value": "S3T1F1"
+      },
+      {
+        "key": "CTE_AREAREF",
+        "value": "792.43"
+      },
+      {
+        "key": "CTE_KEXP",
+        "value": "0.0"
+      },
+      {
+        "key": "CTE_LOCALIZACION",
+        "value": "PENINSULA"
+      },
+      {
+        "key": "CTE_COGEN",
+        "value": "0.000, 2.500, 0.300"
+      },
+      {
+        "key": "CTE_RED1",
+        "value": "0.000, 1.300, 0.300"
+      },
+      {
+        "key": "CTE_RED2",
+        "value": "0.000, 1.300, 0.300"
+      }
+    ],
+    "cdata": [
+      {
+        "carrier": "ELECTRICIDAD",
+        "ctype": "CONSUMO",
+        "csubtype": "EPB",
+        "service": "CAL",
+        "values": [
+          373.43,
+          275.27,
+          202.52,
+          60.12,
+          26.31,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.02,
+          40.3,
+          279.74
+        ],
+        "comment": ""
+      },
+      {
+        "carrier": "ELECTRICIDAD",
+        "ctype": "CONSUMO",
+        "csubtype": "EPB",
+        "service": "REF",
+        "values": [
+          0.0,
+          0.0,
+          0.82,
+          50.72,
+          247.22,
+          550.3,
+          1038.75,
+          1054.79,
+          468.55,
+          216.08,
+          0.62,
+          0.0
+        ],
+        "comment": ""
+      },
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "ctype": "CONSUMO",
+        "csubtype": "EPB",
+        "service": "CAL",
+        "values": [
+          933.58,
+          688.17,
+          506.29,
+          150.29,
+          65.77,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          100.76,
+          699.35
+        ],
+        "comment": ""
+      },
+      {
+        "carrier": "ELECTRICIDAD",
+        "ctype": "CONSUMO",
+        "csubtype": "EPB",
+        "service": "VEN",
+        "values": [
+          1137.99,
+          1001.43,
+          1115.23,
+          1046.95,
+          1137.99,
+          1069.71,
+          1092.47,
+          1137.99,
+          1024.19,
+          1137.99,
+          1092.47,
+          1069.71
+        ],
+        "comment": ""
+      },
+      {
+        "carrier": "ELECTRICIDAD",
+        "ctype": "CONSUMO",
+        "csubtype": "EPB",
+        "service": "ILU",
+        "values": [
+          1842.78,
+          1621.65,
+          1805.93,
+          1695.36,
+          1842.78,
+          1732.22,
+          1769.07,
+          1842.78,
+          1658.51,
+          1842.78,
+          1769.07,
+          1732.22
+        ],
+        "comment": ""
+      },
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "ctype": "PRODUCCION",
+        "csubtype": "INSITU",
+        "service": "CAL",
+        "values": [
+          933.58,
+          688.17,
+          506.29,
+          150.29,
+          65.77,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          100.76,
+          699.35
+        ],
+        "comment": "Equilibrado de consumo sin producción declarada"
+      }
+    ]
+  },
+  "wfactors": {
+    "wmeta": [
+      {
+        "key": "CTE_FUENTE",
+        "value": "RITE2014"
+      },
+      {
+        "key": "CTE_FUENTE_COMENTARIO",
+        "value": "Factores de paso (kWh/kWh_f,kWh/kWh_f,kg_CO2/kWh_f) del documento reconocido del RITE de 20/07/2014"
+      },
+      {
+        "key": "CTE_LOCALIZACION",
+        "value": "PENINSULA"
+      }
+    ],
+    "wdata": [
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "source": "RED",
+        "dest": "SUMINISTRO",
+        "step": "A",
+        "ren": 1.0,
+        "nren": 0.0,
+        "co2": 0.0,
+        "comment": "Recursos usados para suministrar energía térmica del medioambiente (red de suministro ficticia)"
+      },
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "source": "INSITU",
+        "dest": "SUMINISTRO",
+        "step": "A",
+        "ren": 1.0,
+        "nren": 0.0,
+        "co2": 0.0,
+        "comment": "Recursos usados para generar in situ energía térmica del medioambiente (vector renovable)"
+      },
+      {
+        "carrier": "ELECTRICIDAD",
+        "source": "RED",
+        "dest": "SUMINISTRO",
+        "step": "A",
+        "ren": 0.414,
+        "nren": 1.954,
+        "co2": 0.331,
+        "comment": "Recursos usados para el suministro desde la red"
+      },
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "source": "INSITU",
+        "dest": "A_RED",
+        "step": "A",
+        "ren": 1.0,
+        "nren": 0.0,
+        "co2": 0.0,
+        "comment": "Recursos usados para producir la energía exportada a la red"
+      },
+      {
+        "carrier": "MEDIOAMBIENTE",
+        "source": "INSITU",
+        "dest": "A_RED",
+        "step": "B",
+        "ren": 1.0,
+        "nren": 0.0,
+        "co2": 0.0,
+        "comment": "Recursos ahorrados a la red por la energía producida in situ y exportada a la red"
+      }
+    ]
+  },
+  "k_exp": 0.0,
+  "arearef": 792.426,
+  "balance_cr": {
+    "MEDIOAMBIENTE": {
+      "carrier": "MEDIOAMBIENTE",
+      "used_EPB": [
+        933.58,
+        688.17,
+        506.29,
+        150.29,
+        65.77,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        100.76,
+        699.35
+      ],
+      "used_EPB_an_byuse": {
+        "CAL": 3144.2603
+      },
+      "used_nEPB": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "produced": [
+        933.58,
+        688.17,
+        506.29,
+        150.29,
+        65.77,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        100.76,
+        699.35
+      ],
+      "produced_an": 3144.2603,
+      "produced_bygen": {
+        "INSITU": [
+          933.58,
+          688.17,
+          506.29,
+          150.29,
+          65.77,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          100.76,
+          699.35
+        ]
+      },
+      "produced_bygen_an": {
+        "INSITU": 3144.2603
+      },
+      "produced_used_EPus": [
+        933.58,
+        688.17,
+        506.29,
+        150.29,
+        65.77,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05,
+        100.76,
+        699.35
+      ],
+      "produced_used_EPus_bygen": {
+        "INSITU": [
+          933.58,
+          688.17,
+          506.29,
+          150.29,
+          65.77,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          100.76,
+          699.35
+        ]
+      },
+      "f_match": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exported": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_an": 0.0,
+      "exported_bygen": {
+        "INSITU": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exported_bygen_an": {
+        "INSITU": 0.0
+      },
+      "exported_grid": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_grid_an": 0.0,
+      "exported_nEPB": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_nEPB_an": 0.0,
+      "delivered_grid": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delivered_grid_an": 0.0,
+      "we_delivered_grid_an": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_delivered_prod_an": {
+        "ren": 3144.26,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_delivered_an": {
+        "ren": 3144.26,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_an_A": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_nEPB_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_grid_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_an": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_an_A": {
+        "ren": 3144.26,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_an_A_byuse": {
+        "CAL": {
+          "ren": 3144.26,
+          "nren": 0.0,
+          "co2": 0.0
+        }
+      },
+      "we_an": {
+        "ren": 3144.26,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_an_byuse": {
+        "CAL": {
+          "ren": 3144.26,
+          "nren": 0.0,
+          "co2": 0.0
+        }
+      }
+    },
+    "ELECTRICIDAD": {
+      "carrier": "ELECTRICIDAD",
+      "used_EPB": [
+        3354.2,
+        2898.35,
+        3124.5,
+        2853.15,
+        3254.3,
+        3352.23,
+        3900.29,
+        4035.56,
+        3151.25,
+        3196.87,
+        2902.46,
+        3081.67
+      ],
+      "used_EPB_an_byuse": {
+        "CAL": 1257.71,
+        "VEN": 13064.119,
+        "ILU": 21155.15,
+        "REF": 3627.8503
+      },
+      "used_nEPB": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "produced": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "produced_an": 0.0,
+      "produced_bygen": {},
+      "produced_bygen_an": {},
+      "produced_used_EPus": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "produced_used_EPus_bygen": {},
+      "f_match": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exported": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_an": 0.0,
+      "exported_bygen": {},
+      "exported_bygen_an": {},
+      "exported_grid": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_grid_an": 0.0,
+      "exported_nEPB": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exported_nEPB_an": 0.0,
+      "delivered_grid": [
+        3354.2,
+        2898.35,
+        3124.5,
+        2853.15,
+        3254.3,
+        3352.23,
+        3900.29,
+        4035.56,
+        3151.25,
+        3196.87,
+        2902.46,
+        3081.67
+      ],
+      "delivered_grid_an": 39104.83,
+      "we_delivered_grid_an": {
+        "ren": 16189.399,
+        "nren": 76410.83,
+        "co2": 12943.698
+      },
+      "we_delivered_prod_an": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_delivered_an": {
+        "ren": 16189.399,
+        "nren": 76410.83,
+        "co2": 12943.698
+      },
+      "we_exported_an_A": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_nEPB_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_grid_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_an_AB": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_exported_an": {
+        "ren": 0.0,
+        "nren": 0.0,
+        "co2": 0.0
+      },
+      "we_an_A": {
+        "ren": 16189.399,
+        "nren": 76410.83,
+        "co2": 12943.698
+      },
+      "we_an_A_byuse": {
+        "VEN": {
+          "ren": 5408.546,
+          "nren": 25527.29,
+          "co2": 4324.224
+        },
+        "ILU": {
+          "ren": 8758.232,
+          "nren": 41337.164,
+          "co2": 7002.355
+        },
+        "CAL": {
+          "ren": 520.692,
+          "nren": 2457.566,
+          "co2": 416.302
+        },
+        "REF": {
+          "ren": 1501.93,
+          "nren": 7088.82,
+          "co2": 1200.819
+        }
+      },
+      "we_an": {
+        "ren": 16189.399,
+        "nren": 76410.83,
+        "co2": 12943.698
+      },
+      "we_an_byuse": {
+        "CAL": {
+          "ren": 520.692,
+          "nren": 2457.566,
+          "co2": 416.302
+        },
+        "VEN": {
+          "ren": 5408.546,
+          "nren": 25527.29,
+          "co2": 4324.224
+        },
+        "ILU": {
+          "ren": 8758.232,
+          "nren": 41337.164,
+          "co2": 7002.355
+        },
+        "REF": {
+          "ren": 1501.93,
+          "nren": 7088.82,
+          "co2": 1200.819
+        }
+      }
+    }
+  },
+  "balance": {
+    "used_EPB_byuse": {
+      "CAL": 4401.97,
+      "VEN": 13064.119,
+      "ILU": 21155.15,
+      "REF": 3627.8503
+    },
+    "A": {
+      "ren": 19333.66,
+      "nren": 76410.83,
+      "co2": 12943.698
+    },
+    "A_byuse": {
+      "REF": {
+        "ren": 1501.93,
+        "nren": 7088.82,
+        "co2": 1200.819
+      },
+      "ILU": {
+        "ren": 8758.232,
+        "nren": 41337.164,
+        "co2": 7002.355
+      },
+      "CAL": {
+        "ren": 3664.952,
+        "nren": 2457.566,
+        "co2": 416.302
+      },
+      "VEN": {
+        "ren": 5408.546,
+        "nren": 25527.29,
+        "co2": 4324.224
+      }
+    },
+    "B": {
+      "ren": 19333.66,
+      "nren": 76410.83,
+      "co2": 12943.698
+    },
+    "B_byuse": {
+      "CAL": {
+        "ren": 3664.952,
+        "nren": 2457.566,
+        "co2": 416.302
+      },
+      "REF": {
+        "ren": 1501.93,
+        "nren": 7088.82,
+        "co2": 1200.819
+      },
+      "ILU": {
+        "ren": 8758.232,
+        "nren": 41337.164,
+        "co2": 7002.355
+      },
+      "VEN": {
+        "ren": 5408.546,
+        "nren": 25527.29,
+        "co2": 4324.224
+      }
+    },
+    "we_del": {
+      "ren": 19333.66,
+      "nren": 76410.83,
+      "co2": 12943.698
+    },
+    "we_exp_A": {
+      "ren": 0.0,
+      "nren": 0.0,
+      "co2": 0.0
+    },
+    "we_exp": {
+      "ren": 0.0,
+      "nren": 0.0,
+      "co2": 0.0
+    }
+  },
+  "balance_m2": {
+    "used_EPB_byuse": {
+      "CAL": 5.555055,
+      "VEN": 16.48623,
+      "ILU": 26.696688,
+      "REF": 4.5781565
+    },
+    "A": {
+      "ren": 24.398,
+      "nren": 96.426,
+      "co2": 16.334
+    },
+    "A_byuse": {
+      "REF": {
+        "ren": 1.895,
+        "nren": 8.946,
+        "co2": 1.515
+      },
+      "ILU": {
+        "ren": 11.052,
+        "nren": 52.165,
+        "co2": 8.837
+      },
+      "CAL": {
+        "ren": 4.625,
+        "nren": 3.101,
+        "co2": 0.525
+      },
+      "VEN": {
+        "ren": 6.825,
+        "nren": 32.214,
+        "co2": 5.457
+      }
+    },
+    "B": {
+      "ren": 24.398,
+      "nren": 96.426,
+      "co2": 16.334
+    },
+    "B_byuse": {
+      "CAL": {
+        "ren": 4.625,
+        "nren": 3.101,
+        "co2": 0.525
+      },
+      "REF": {
+        "ren": 1.895,
+        "nren": 8.946,
+        "co2": 1.515
+      },
+      "ILU": {
+        "ren": 11.052,
+        "nren": 52.165,
+        "co2": 8.837
+      },
+      "VEN": {
+        "ren": 6.825,
+        "nren": 32.214,
+        "co2": 5.457
+      }
+    },
+    "we_del": {
+      "ren": 24.398,
+      "nren": 96.426,
+      "co2": 16.334
+    },
+    "we_exp_A": {
+      "ren": 0.0,
+      "nren": 0.0,
+      "co2": 0.0
+    },
+    "we_exp": {
+      "ren": 0.0,
+      "nren": 0.0,
+      "co2": 0.0
+    }
+  },
+  "misc": {
+    "error_acs": "ERROR: demanda anual de ACS no definida"
+  }
+}

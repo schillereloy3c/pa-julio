@@ -1,0 +1,327 @@
+Program Version,EnergyPlus, Version 23.1.0-87ed9199d4, YMD=2026.11.28 09:32
+! <Version>, Version ID
+ Version, 23.1
+! <Timesteps per Hour>, #TimeSteps, Minutes per TimeStep {minutes}
+ Timesteps per Hour,  4, 15
+! <System Convergence Limits>, Minimum System TimeStep {minutes}, Max HVAC Iterations, Minimum Plant Iterations, Maximum Plant Iterations
+ System Convergence Limits, 1, 20, 2, 8
+! <Simulation Control>, Do Zone Sizing, Do System Sizing, Do Plant Sizing, Do Design Days, Do Weather Simulation, Do HVAC Sizing Simulation
+ Simulation Control, Yes, Yes, No, No, Yes, No
+! <Performance Precision Tradeoffs>, Use Coil Direct Simulation, Zone Radiant Exchange Algorithm, Override Mode, Number of Timestep In Hour, Force Euler Method, Minimum Number of Warmup Days, Force Suppress All Begin Environment Resets, Minimum System Timestep, MaxZoneTempDiff, MaxAllowedDelTemp
+ Performance Precision Tradeoffs, No, ScriptF, Normal, 4, No, 1, No, 1.0, 0.300, 2.0000E-003
+! <Output Reporting Tolerances>, Tolerance for Time Heating Setpoint Not Met, Tolerance for Zone Cooling Setpoint Not Met Time
+ Output Reporting Tolerances, 1.000, 1.000, 
+! <Site:GroundTemperature:BuildingSurface>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:BuildingSurface,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00
+! <Site:GroundTemperature:FCfactorMethod>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:FCfactorMethod,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97,  17.97
+! <Site:GroundTemperature:Shallow>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Shallow,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00
+! <Site:GroundTemperature:Deep>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Deep,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00
+! <Site:GroundReflectance>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:SnowModifier>, Normal, Daylighting {dimensionless}
+ Site:GroundReflectance:SnowModifier,   1.000,   1.000
+! <Site:GroundReflectance:Snow>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:Snow:Daylighting>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow:Daylighting,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Environment:Weather Station>,Wind Sensor Height Above Ground {m},Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Sensor Height Above Ground {m},Wind Speed Modifier Coefficient-Internal,Temperature Modifier Coefficient-Internal
+Environment:Weather Station,10.000,0.140,270.000,1.500,1.586,9.750E-003
+! <Site:Location>, Location Name, Latitude {N+/S- Deg}, Longitude {E+/W- Deg},  Time Zone Number {GMT+/-}, Elevation {m},  Standard Pressure at Elevation {Pa}, Standard RhoAir at Elevation
+Site:Location,A3_peninsula - ESP CTE_DB_HE WMO#=,40.68,-4.13,1.00,667.00,93565,1.1121
+! <Site Water Mains Temperature Information>,Calculation Method{},Water Mains Temperature Schedule Name{},Annual Average Outdoor Air Temperature{C},Maximum Difference In Monthly Average Outdoor Air Temperatures{deltaC},Fixed Default Water Mains Temperature{C}
+Site Water Mains Temperature Information,Schedule,SCHED5_WATER_MAINS_TEMP,0.00,0.00,NA
+! <Building Information>, Building Name,North Axis {deg},Terrain,  Loads Convergence Tolerance Value,Temperature Convergence Tolerance Value,  Solar Distribution,Maximum Number of Warmup Days,Minimum Number of Warmup Days
+ Building Information,Gimnasio Teretana - DB-HE 0 y HE 1 (modelo termico IFC Builder v7 segun plano 002),27.000,Country,4.00000E-002,0.40000,FullExterior,25,6
+! <Inside Convection Algorithm>, Algorithm {Simple | TARP | CeilingDiffuser | AdaptiveConvectionAlgorithm}
+Inside Convection Algorithm,TARP
+! <Outside Convection Algorithm>, Algorithm {SimpleCombined | TARP | MoWitt | DOE-2 | AdaptiveConvectionAlgorithm}
+Outside Convection Algorithm,DOE-2
+! <Sky Radiance Distribution>, Value {Anisotropic}
+Sky Radiance Distribution,Anisotropic
+! <Zone Air Solution Algorithm>, Algorithm {ThirdOrderBackwardDifference | AnalyticalSolution | EulerMethod}, Space Heat Balance Sizing, Space Heat Balance Simulation
+ Zone Air Solution Algorithm, ThirdOrderBackwardDifference, No, No
+! <Zone Air Carbon Dioxide Balance Simulation>, Simulation {Yes/No}, Carbon Dioxide Concentration
+ Zone Air Carbon Dioxide Balance Simulation, No,N/A
+! <Zone Air Generic Contaminant Balance Simulation>, Simulation {Yes/No}, Generic Contaminant Concentration
+ Zone Air Generic Contaminant Balance Simulation, No,N/A
+! <Zone Air Mass Flow Balance Simulation>, Enforce Mass Balance, Adjust Zone Mixing and Return {AdjustMixingOnly | AdjustReturnOnly | AdjustMixingThenReturn | AdjustReturnThenMixing | None}, Adjust Zone Infiltration {AddInfiltration | AdjustInfiltration | None}, Infiltration Zones {MixingSourceZonesOnly | AllZones}
+ Zone Air Mass Flow Balance Simulation, No,N/A,N/A,N/A
+! <HVACSystemRootFindingAlgorithm>, Value {RegulaFalsi | Bisection | BisectionThenRegulaFalsi | RegulaFalsiThenBisection}
+ HVACSystemRootFindingAlgorithm, RegulaFalsi
+! <Environment:Site Atmospheric Variation>,Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Gradient Coefficient {K/m}
+Environment:Site Atmospheric Variation,0.140,270.000,6.500000E-003
+! <Surface Geometry>,Starting Corner,Vertex Input Direction,Coordinate System,Daylight Reference Point Coordinate System,Rectangular (Simple) Surface Coordinate System
+ Surface Geometry,LowerLeftCorner,Counterclockwise,RelativeCoordinateSystem,RelativeCoordinateSystem,RelativeToZoneOrigin
+! <Surface Heat Transfer Algorithm>, Value {CTF - ConductionTransferFunction | EMPD - MoisturePenetrationDepthConductionTransferFunction | CondFD - ConductionFiniteDifference | HAMT - CombinedHeatAndMoistureFiniteElement} - Description,Inside Surface Max Temperature Limit{C}, Surface Convection Coefficient Lower Limit {W/m2-K}, Surface Convection Coefficient Upper Limit {W/m2-K}
+Surface Heat Transfer Algorithm, CTF - ConductionTransferFunction,200,0.10,1000.0
+! <Shading Summary>, Number of Fixed Detached Shades, Number of Building Detached Shades, Number of Attached Shades
+ Shading Summary,0,20,0
+! <Zone Summary>, Number of Zones, Number of Zone Surfaces, Number of SubSurfaces
+ Zone Summary,2,68,15
+! <Zone Information>,Zone Name,North Axis {deg},Origin X-Coordinate {m},Origin Y-Coordinate {m},Origin Z-Coordinate {m},Centroid X-Coordinate {m},Centroid Y-Coordinate {m},Centroid Z-Coordinate {m},Type,Zone Multiplier,Zone List Multiplier,Minimum X {m},Maximum X {m},Minimum Y {m},Maximum Y {m},Minimum Z {m},Maximum Z {m},Ceiling Height {m},Volume {m3},Zone Inside Convection Algorithm {Simple-Detailed-CeilingDiffuser-TrombeWall},Zone Outside Convection Algorithm {Simple-Detailed-Tarp-MoWitt-DOE-2-BLAST}, Floor Area {m2},Exterior Gross Wall Area {m2},Exterior Net Wall Area {m2},Exterior Window Area {m2}, Number of Surfaces, Number of SubSurfaces, Number of Shading SubSurfaces,  Part of Total Building Area
+ Zone Information, Z01_GRUPO,0.0,0.00,0.00,0.00,1.25,2.40,2.66,1,1,1,-14.73,92.06,-46.91,17.15,-11.90,6.90,4.90,3880.88,TARP,DOE-2,792.43,686.16,651.49,32.57,38,12,0,Yes
+ Zone Information, Z02_LOCALES_TECNICOS,0.0,0.00,0.00,0.00,-7.50,12.63,0.90,1,1,1,-11.06,9.01,-4.59,17.15,-9.90,3.40,3.10,51.56,TARP,DOE-2,16.63,38.50,35.97,0.40,11,3,0,Yes
+! <Zone Internal Gains Nominal>,Zone Name, Floor Area {m2},# Occupants,Area per Occupant {m2/person},Occupant per Area {person/m2},Interior Lighting {W/m2},Electric Load {W/m2},Gas Load {W/m2},Other Load {W/m2},Hot Water Eq {W/m2},Steam Equipment {W/m2},Sum Loads per Area {W/m2},Outdoor Controlled Baseboard Heat
+ Zone Internal Gains Nominal, Z01_GRUPO,792.43,85.9,9.223,0.108,5.814,0.000,0.000,4.986,0.000,0.000,10.800,No
+ Zone Internal Gains Nominal, Z02_LOCALES_TECNICOS,16.63,0.0,N/A,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,No
+! <People Internal Gains Nominal>,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Number of People {},People/Floor Area {person/m2},Floor Area per person {m2/person},Fraction Radiant,Fraction Convected,Sensible Fraction Calculation,Activity level,ASHRAE 55 Warnings,Carbon Dioxide Generation Rate,Nominal Minimum Number of People,Nominal Maximum Number of People
+ People Internal Gains Nominal, Z01_GRUPO_IG1 PEOPLE,SCHED4,Z01_GRUPO,792.43,85.9,85.9,0.108,9.223,0.600,0.400,0.613,Z01_GRUPO_IG1 ACTIVITYLEVEL,No,0.0000,0,86
+! <Lights Internal Gains Nominal>,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Lighting Level {W},Lights/Floor Area {W/m2},Lights per person {W/person},Fraction Return Air,Fraction Radiant,Fraction Short Wave,Fraction Convected,Fraction Replaceable,End-Use Category,Nominal Minimum Lighting Level {W},Nominal Maximum Lighting Level {W}
+ Lights Internal Gains Nominal, Z01_GRUPO_IG2 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,3566.620,4.501,41.511,0.000,0.656,0.180,0.164,0.000,1,0.000,3566.620
+ Lights Internal Gains Nominal, Z01_GRUPO_IG3 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,450.590,0.569,5.244,0.000,0.656,0.180,0.164,0.000,1,0.000,450.590
+ Lights Internal Gains Nominal, Z01_GRUPO_IG4 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,95.374,0.120,1.110,0.000,0.656,0.180,0.164,0.000,1,0.000,95.374
+ Lights Internal Gains Nominal, Z01_GRUPO_IG5 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,82.024,0.104,0.955,0.000,0.656,0.180,0.164,0.000,1,0.000,82.024
+ Lights Internal Gains Nominal, Z01_GRUPO_IG6 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,159.842,0.202,1.860,0.000,0.656,0.180,0.164,0.000,1,0.000,159.842
+ Lights Internal Gains Nominal, Z01_GRUPO_IG7 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,169.963,0.214,1.978,0.000,0.656,0.180,0.164,0.000,1,0.000,169.963
+ Lights Internal Gains Nominal, Z01_GRUPO_IG8 LIGHTS,SCHED4,Z01_GRUPO,792.43,85.9,82.547,0.104,0.961,0.000,0.656,0.180,0.164,0.000,1,0.000,82.547
+! <OtherEquipment Internal Gains Nominal>,Name,Schedule Name,Zone Name,Zone Floor Area {m2},# Zone Occupants,Equipment Level {W},Equipment/Floor Area {W/m2},Equipment per person {W/person},Fraction Latent,Fraction Radiant,Fraction Lost,Fraction Convected,Nominal Minimum Equipment Level {W},Nominal Maximum Equipment Level {W}
+ OtherEquipment Internal Gains Nominal, Z01_GRUPO_IG9 ELECEQ,SCHED4,Z01_GRUPO,792.43,85.9,3951.036,4.986,45.985,0.000,0.700,0.000,0.300,0.000,3951.036
+! <Solar View Factor Check Values>,Zone/Enclosure Name,Original Check Value,Calculated Fixed Check Value,Final Check Value,Number of Iterations,Fixed RowSum Convergence,Used RowSum Convergence
+Solar View Factor Check Values,Z01_GRUPO,1.065814E-013,9.756616E-004,9.756616E-004,13,9.756616E-004,9.756616E-004
+Solar View Factor Check Values,Z02_LOCALES_TECNICOS,3.552714E-015,9.195142E-004,9.195142E-004,9,9.195142E-004,9.195142E-004
+! <Shadowing/Sun Position Calculations Annual Simulations>, Shading Calculation Method, Shading Calculation Update Frequency Method, Shading Calculation Update Frequency {days}, Maximum Figures in Shadow Overlap Calculations {}, Polygon Clipping Algorithm, Pixel Counting Resolution, Sky Diffuse Modeling Algorithm, Output External Shading Calculation Results, Disable Self-Shading Within Shading Zone Groups, Disable Self-Shading From Shading Zone Groups to Other Zones
+Shadowing/Sun Position Calculations Annual Simulations,PolygonClipping,Periodic,20,15000,SutherlandHodgman,512,SimpleSkyDiffuseModeling,No,No,No
+! <Surface View Factor Check Values>,Zone/Enclosure Name,Original Check Value,Calculated Fixed Check Value,Final Check Value,Number of Iterations,Fixed RowSum Convergence,Used RowSum Convergence
+Surface View Factor Check Values,Z01_GRUPO,1.065814E-013,9.756616E-004,9.756616E-004,13,9.756616E-004,9.756616E-004
+Surface View Factor Check Values,Z02_LOCALES_TECNICOS,3.552714E-015,9.195142E-004,9.195142E-004,9,9.195142E-004,9.195142E-004
+! <Surface Convection Parameters>, Surface Name, Outside Model Assignment, Outside Area [m2], Outside Perimeter [m], Outside Height [m], Inside Model Assignment, Inside Height [m], Inside Perimeter Envelope [m], Inside Hydraulic Diameter [m], Window Wall Ratio, Window Location, Near Radiant {Yes/No}, Has Active HVAC {Yes/No}
+Surface Convection Parameters,Z01_S01_E04,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S04_E03_G1,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S01_E05,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S01_E05_G1,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S01_E06,2,134.66,68.47,6.85,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S01_E11,2,9.85,34.02,3.35,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S01_E11_G1,2,9.85,34.02,3.35,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S01_E12,2,134.18,66.10,6.85,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S01_E12_G1,2,134.18,66.10,6.85,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S01_E13,2,134.18,66.10,6.85,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S03_E03_G1,2,134.18,66.10,6.85,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S01_E25,2,134.18,66.10,6.85,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S05_E03,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S05_E06_G1,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S06_E03_G1,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,1,No,No
+Surface Convection Parameters,Z01_S07_E16_G1,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,2,No,No
+Surface Convection Parameters,Z01_S07_E16_G2,2,187.45,78.83,5.86,2,4.90,93.60,9.28,4.75E-002,2,No,No
+Surface Convection Parameters,Z01_S05_E07,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S05_E08,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S05_E11,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S05_E15,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S05_E17,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E17,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S07_E17_G1,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,2,No,No
+Surface Convection Parameters,Z01_S07_E17_G2,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,2,No,No
+Surface Convection Parameters,Z01_S07_E17_G3,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,2,No,No
+Surface Convection Parameters,Z01_S07_E18,2,134.66,68.47,6.85,2,4.90,93.60,9.28,4.75E-002,4,No,No
+Surface Convection Parameters,Z01_S01_TB02 EF,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S01_TB03 FS,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S02_TB04 FF,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S03_E03_G1_TB1_INFERIOR V,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S07_TB08 FC,2,258.53,268.58,17.76,2,4.90,93.60,9.28,4.75E-002,3,No,No
+Surface Convection Parameters,Z01_S01_E01,2,0.00,0.00,0.00,2,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S06_E01,2,0.00,0.00,0.00,2,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E05,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E11,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S01_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S02_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S03_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S05_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S06_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S01_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S02_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S03_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S05_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S06_E02,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E13,2,642.60,162.67,0.99,2,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S07_E14,2,642.60,162.67,0.99,2,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S07_E05,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_GRUPO FURNITURE,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S01_E08 FURNITURE,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z01_S01_E18 FURNITURE,1,0.00,0.00,0.00,1,4.90,93.60,9.28,4.75E-002,0,No,No
+Surface Convection Parameters,Z02_S01_E03,2,134.18,66.10,6.85,2,3.10,11.11,0.80,1.04E-002,3,No,No
+Surface Convection Parameters,Z02_S02_E03_G1,2,134.18,66.10,6.85,2,3.10,11.11,0.80,1.04E-002,2,No,No
+Surface Convection Parameters,Z02_S01_E04,2,187.45,78.83,5.86,2,3.10,11.11,0.80,1.04E-002,4,No,No
+Surface Convection Parameters,Z02_S01_E04_G1,2,187.45,78.83,5.86,2,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,Z02_S01_E04_G2,2,187.45,78.83,5.86,2,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,Z02_S02_E05,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,Z02_S01_TB03 FS,2,258.53,268.58,17.76,2,3.10,11.11,0.80,1.04E-002,3,No,No
+Surface Convection Parameters,Z02_S01_TB04 FF,2,258.53,268.58,17.76,2,3.10,11.11,0.80,1.04E-002,3,No,No
+Surface Convection Parameters,Z02_S02_E03_G1_TB1_INFERIOR V,2,258.53,268.58,17.76,2,3.10,11.11,0.80,1.04E-002,3,No,No
+Surface Convection Parameters,iz-Z01_S05_E11,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S05_E15,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S05_E17,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,Z02_S01_E01,2,0.00,0.00,0.00,2,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,iz-Z01_S07_E02,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+Surface Convection Parameters,Z02_S01_E05 FURNITURE,1,0.00,0.00,0.00,1,3.10,11.11,0.80,1.04E-002,0,No,No
+! <Building Convection Parameters:North Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:North Facade, 34.02,3.35,-11.88,0.00,0.00,6.75,0.00,3.35
+! <Building Convection Parameters:Northeast Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:Northeast Facade, 78.83,5.86,-9.43,19.41,0.00,17.15,0.00,5.86
+! <Building Convection Parameters:East Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:East Facade, 0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+! <Building Convection Parameters:Southeast Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:Southeast Facade, 68.47,6.85,0.00,19.51,-17.05,2.17,0.00,6.85
+! <Building Convection Parameters:South Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:South Facade, 0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+! <Building Convection Parameters:Southwest Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:Southwest Facade, 268.58,17.76,-14.61,92.06,-46.91,0.00,-11.90,5.86
+! <Building Convection Parameters:West Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:West Facade, 66.10,6.85,-14.73,0.00,-4.66,17.01,0.00,6.85
+! <Building Convection Parameters:Northwest Facade>, Perimeter, Height, Xmin, Xmax, Ymin, Ymax, Zmin, Zmax 
+Building Convection Parameters:NorthwWest Facade, 0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+! <Building Convection Parameters:Roof>, Area [m2], Perimeter [m], Height [m], Tilt [deg], Azimuth [deg]
+Building Convection Parameters:Roof,642.60,162.67,0.99,5.25,112.93! <ZoneInfiltration Airflow Stats Nominal>,Name,Schedule Name,Zone Name, Zone Floor Area {m2}, # Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/Exterior Surface Area {m3/s-m2},ACH - Air Changes per Hour,Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m}, Equation D - Velocity Squared Term Coefficient {s2/m2}
+ ZoneInfiltration Airflow Stats Nominal, Z01_GRUPO_IG10 INFIL,SCHED2_FLOW_RATE_FRACTION,Z01_GRUPO,792.43,85.9,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000
+! <ZoneVentilation Airflow Stats Nominal>,Name,Schedule Name,Zone Name, Zone Floor Area {m2}, # Zone Occupants,Design Volume Flow Rate {m3/s},Volume Flow Rate/Floor Area {m3/s-m2},Volume Flow Rate/person Area {m3/s-person},ACH - Air Changes per Hour,Fan Type {Exhaust;Intake;Natural},Fan Pressure Rise {Pa},Fan Efficiency {},Equation A - Constant Term Coefficient {},Equation B - Temperature Term Coefficient {1/C},Equation C - Velocity Term Coefficient {s/m}, Equation D - Velocity Squared Term Coefficient {s2/m2},Minimum Indoor Temperature{C}/Schedule,Maximum Indoor Temperature{C}/Schedule,Delta Temperature{C}/Schedule,Minimum Outdoor Temperature{C}/Schedule,Maximum Outdoor Temperature{C}/Schedule,Maximum WindSpeed{m/s}
+ ZoneVentilation Airflow Stats Nominal, Z02_LOCALES_TECNICOS_IG1 VENTIL,SCHED2_FLOW_RATE_FRACTION,Z02_LOCALES_TECNICOS,16.63,0.0,3.326E-002,2.000E-003,N/A,2.323,Natural,0.000,1.0,1.000,0.000,0.000,0.000,-50.00,100.00,-50.00,-50.00,100.00,40.00
+! <AirFlow Model>, Simple
+ AirFlow Model, Simple
+! <RoomAir Model>, Zone Name, Mixing/Mundt/UCSDDV/UCSDCV/UCSDUFI/UCSDUFE/User Defined
+RoomAir Model,Z01_GRUPO,Mixing/Well-Stirred
+RoomAir Model,Z02_LOCALES_TECNICOS,Mixing/Well-Stirred
+! <AirflowNetwork Model:Control>, No Multizone or Distribution/Multizone with Distribution/Multizone without Distribution/Multizone with Distribution only during Fan Operation
+AirflowNetwork Model:Control,NoMultizoneOrDistribution
+! <Zone Volume Capacitance Multiplier>, Sensible Heat Capacity Multiplier, Moisture Capacity Multiplier, Carbon Dioxide Capacity Multiplier, Generic Contaminant Capacity Multiplier
+Zone Volume Capacitance Multiplier,   1.000 ,   1.000,   1.000,   1.000
+! <Load Timesteps in Zone Design Calculation Averaging Window>, Value
+ Load Timesteps in Zone Design Calculation Averaging Window,    4
+! <Heating Sizing Factor Information>, Sizing Factor ID, Value
+ Heating Sizing Factor Information, Global,   1.0000    
+! <Cooling Sizing Factor Information>, Sizing Factor ID, Value
+ Cooling Sizing Factor Information, Global,   1.0000    
+! <Zone Sizing Information>, Zone Name, Load Type, Calc Des Load {W}, User Des Load {W}, Calc Des Air Flow Rate {m3/s}, User Des Air Flow Rate {m3/s}, Design Day Name, Date/Time of Peak, Temperature at Peak {C}, Humidity Ratio at Peak {kgWater/kgDryAir}, Floor Area {m2}, # Occupants, Calc Outdoor Air Flow Rate {m3/s}, Calc DOAS Heat Addition Rate {W}
+ Zone Sizing Information, Z01_GRUPO, Cooling, 26111.70456, 26111.70456, 1.92030, 2.47389, SUMMER, 7/22 17:30:00, 34.85000, 9.74324E-003, 792.42600, 85.92080, 2.47389, 0.00000
+ Zone Sizing Information, Z01_GRUPO, Heating, 10646.53773, 10646.53773, 0.29960, 2.47389, WINTER, 12/27 07:00:00, 6.70000, 5.22504E-003, 792.42600, 85.92080, 2.47389, 0.00000
+! <System Sizing Information>, System Name, Load Type, Peak Load Kind, User Design Capacity, Calc Des Air Flow Rate [m3/s], User Des Air Flow Rate [m3/s], Design Day Name, Date/Time of Peak
+ System Sizing Information, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Cooling, Sensible, 38288.46, 2.47389, 2.47389, SUMMER, 7/21 00:00:00
+ System Sizing Information, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Heating, Sensible, 36767.98, 2.47389, 2.47389, WINTER, 12/25 08:00:00
+! <Component Sizing Information>, Component Type, Component Name, Input Field Description, Value
+ Component Sizing Information, AirTerminal:SingleDuct:ConstantVolume:NoReheat, Z01_GRUPO_UT0, Design Size Maximum Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, ZoneHVAC:IdealLoadsAirSystem, Z01_GRUPO-UT2_ZONE1_IDEALLOADSAIRSYSTEM, User-Specified Maximum Heating Air Flow Rate [m3/s], 0.00000
+ Component Sizing Information, ZoneHVAC:IdealLoadsAirSystem, Z01_GRUPO-UT2_ZONE1_IDEALLOADSAIRSYSTEM, User-Specified Maximum Cooling Air Flow Rate [m3/s], 0.00000
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Sum of Air Terminal Maximum Heating Flow Rates [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Sum of Air Terminal Minimum Heating Flow Rates [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Sum of Air Terminal Maximum Flow Rates [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Adjusted Heating Design Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Adjusted Cooling Design Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Adjusted Main Design Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, User Heating Air Flow Ratio [], 1.00000
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Calculated Heating Air Flow Ratio [], 1.00000
+ Component Sizing Information, AirLoopHVAC, LOOP_VENT_UT1_ZONE1_Z01_GRUPO, Design Supply Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, Controller:OutdoorAir, LOOP_VENT_UT1_ZONE1_Z01_GRUPO OA CONTROLLER, Maximum Outdoor Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, Controller:OutdoorAir, LOOP_VENT_UT1_ZONE1_Z01_GRUPO OA CONTROLLER, Minimum Outdoor Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, HeatExchanger:AirToAir:SensibleAndLatent, LOOP_VENT_UT1_ZONE1_Z01_GRUPO HEAT RECOVERY, Design Size Nominal Supply Air Flow Rate [m3/s], 2.47389
+ Component Sizing Information, Fan:VariableVolume, LOOP_VENT_UT1_ZONE1_Z01_GRUPO RETURN FAN, Design Size Maximum Flow Rate [m3/s], 2.47389
+ Component Sizing Information, Fan:VariableVolume, LOOP_VENT_UT1_ZONE1_Z01_GRUPO SUPPLY FAN, Design Size Maximum Flow Rate [m3/s], 2.47389
+! <Zone Surfaces>,Zone Name,# Surfaces
+! <Shading Surfaces>,Number of Shading Surfaces,# Surfaces
+! <HeatTransfer Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Construction,Nominal U (w/o film coefs) {W/m2-K},Nominal U (with film coefs) {W/m2-K},Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m},ExtBoundCondition,ExtConvCoeffCalc,IntConvCoeffCalc,SunExposure,WindExposure,ViewFactorToGround,ViewFactorToSky,ViewFactorToGround-IR,ViewFactorToSky-IR,#Sides
+! <Shading Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Transmittance Schedule,Min Schedule Value,Max Schedule Value,Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m},ExtBoundCondition,ExtConvCoeffCalc,IntConvCoeffCalc,SunExposure,WindExposure,ViewFactorToGround,ViewFactorToSky,ViewFactorToGround-IR,ViewFactorToSky-IR,#Sides
+! <Frame/Divider Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Construction,Nominal U (w/o film coefs) {W/m2-K},Nominal U (with film coefs) {W/m2-K},Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m}
+Shading Surfaces,Number of Shading Surfaces,20
+Shading Surface,SHDW_B_01-1,Detached Shading:Building,,None,,0.0,0.0, ,5.86,5.86,5.86,102.80,0.00,3.85,3.05,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_01-1,Detached Shading:Building,,None,,0.0,0.0, ,5.86,5.86,5.86,13.27,180.00,3.05,3.85,,,,,,,,,,,3
+Shading Surface,SHDW_B_01-2,Detached Shading:Building,,None,,0.0,0.0, ,1.89E-002,1.89E-002,1.89E-002,207.00,0.00,6.00E-002,0.64,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_01-2,Detached Shading:Building,,None,,0.0,0.0, ,1.89E-002,1.89E-002,1.89E-002,107.82,180.00,0.64,6.00E-002,,,,,,,,,,,3
+Shading Surface,SHDW_B_01-3,Detached Shading:Building,,None,,0.0,0.0, ,6.75,6.75,6.75,24.41,0.00,3.10,4.89,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_01-3,Detached Shading:Building,,None,,0.0,0.0, ,6.75,6.75,6.75,321.35,180.00,4.89,3.10,,,,,,,,,,,3
+Shading Surface,SHDW_B_01-4,Detached Shading:Building,,None,,0.0,0.0, ,0.21,0.21,0.21,239.72,0.00,0.87,0.65,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_01-4,Detached Shading:Building,,None,,0.0,0.0, ,0.21,0.21,0.21,192.60,180.00,0.65,0.87,,,,,,,,,,,3
+Shading Surface,SHDW_B_01-5,Detached Shading:Building,,None,,0.0,0.0, ,0.78,0.78,0.78,12.59,0.00,2.44,0.87,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_01-5,Detached Shading:Building,,None,,0.0,0.0, ,0.78,0.78,0.78,239.72,180.00,0.87,2.44,,,,,,,,,,,3
+Shading Surface,SHDW_B_02-1,Detached Shading:Building,,None,,0.0,0.0, ,5.86,5.86,5.86,102.80,0.00,3.85,3.05,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_02-1,Detached Shading:Building,,None,,0.0,0.0, ,5.86,5.86,5.86,13.27,180.00,3.05,3.85,,,,,,,,,,,3
+Shading Surface,SHDW_B_02-2,Detached Shading:Building,,None,,0.0,0.0, ,1.89E-002,1.89E-002,1.89E-002,207.00,0.00,6.00E-002,0.64,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_02-2,Detached Shading:Building,,None,,0.0,0.0, ,1.89E-002,1.89E-002,1.89E-002,107.82,180.00,0.64,6.00E-002,,,,,,,,,,,3
+Shading Surface,SHDW_B_02-3,Detached Shading:Building,,None,,0.0,0.0, ,6.75,6.75,6.75,24.41,0.00,3.10,4.89,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_02-3,Detached Shading:Building,,None,,0.0,0.0, ,6.75,6.75,6.75,321.35,180.00,4.89,3.10,,,,,,,,,,,3
+Shading Surface,SHDW_B_02-4,Detached Shading:Building,,None,,0.0,0.0, ,0.21,0.21,0.21,239.72,0.00,0.87,0.65,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_02-4,Detached Shading:Building,,None,,0.0,0.0, ,0.21,0.21,0.21,192.60,180.00,0.65,0.87,,,,,,,,,,,3
+Shading Surface,SHDW_B_02-5,Detached Shading:Building,,None,,0.0,0.0, ,0.78,0.78,0.78,12.59,0.00,2.44,0.87,,,,,,,,,,,3
+Shading Surface,Mir-SHDW_B_02-5,Detached Shading:Building,,None,,0.0,0.0, ,0.78,0.78,0.78,239.72,180.00,0.87,2.44,,,,,,,,,,,3
+Zone Surfaces,Z01_GRUPO,53
+HeatTransfer Surface,Z01_S01_E04,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,89.86,90.58,89.86,207.00,90.00,9.52,9.52,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,6
+HeatTransfer Surface,Z01_S04_E03_G1,Window,Z01_S01_E04,Window5 Detailed Fenestration,H08_WINDOW,N/A,2.302,No,0.72,0.72,0.72,207.00,90.00,1.20,0.60,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.61,0.39,4
+HeatTransfer Surface,Z01_S01_E05,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,51.61,53.71,51.61,27.00,90.00,7.33,7.33,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,6
+HeatTransfer Surface,Z01_S01_E05_G1,Door,Z01_S01_E05,CTF - ConductionTransferFunction,H01_DOOR,3.030,3.030,,2.10,2.10,2.10,27.00,90.00,1.00,2.10,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.57,0.43,4
+HeatTransfer Surface,Z01_S01_E06,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,70.92,70.92,70.92,117.00,90.00,8.42,8.42,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,8
+HeatTransfer Surface,Z01_S01_E11,Wall,,CTF - ConductionTransferFunction,C04_MAMPARA_RECIBIDOR_DOBLE,3.511,2.302,,1.70E-003,9.85,1.70E-003,13.28,90.00,2.94,3.35,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.77,0.23,4
+HeatTransfer Surface,Z01_S01_E11_G1,Window,Z01_S01_E11,Window5 Detailed Fenestration,H05_WINDOW,N/A,2.302,No,9.84,9.84,9.84,13.28,90.00,2.94,3.35,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.61,0.39,4
+HeatTransfer Surface,Z01_S01_E12,Wall,,CTF - ConductionTransferFunction,C04_MAMPARA_RECIBIDOR_DOBLE,3.511,2.302,,2.43E-003,12.51,2.43E-003,282.80,90.00,3.73,3.35,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.76,0.24,4
+HeatTransfer Surface,Z01_S01_E12_G1,Window,Z01_S01_E12,Window5 Detailed Fenestration,H06_WINDOW,N/A,2.302,No,12.50,12.50,12.50,282.80,90.00,3.73,3.35,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S01_E13,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,35.63,36.83,35.63,282.96,90.00,6.07,6.07,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,6
+HeatTransfer Surface,Z01_S03_E03_G1,Window,Z01_S01_E13,Window5 Detailed Fenestration,H07_WINDOW,N/A,2.302,No,1.20,1.20,1.20,282.96,90.00,1.20,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S01_E25,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,66.63,66.63,66.63,282.99,90.00,8.16,8.16,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,9
+HeatTransfer Surface,Z01_S05_E03,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,116.50,120.30,116.50,27.00,90.00,10.97,10.97,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,8
+HeatTransfer Surface,Z01_S05_E06_G1,Window,Z01_S05_E03,Window5 Detailed Fenestration,H09_WINDOW,N/A,2.302,No,0.40,0.40,0.40,27.00,90.00,0.80,0.50,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.64,0.36,4
+HeatTransfer Surface,Z01_S06_E03_G1,Window,Z01_S05_E03,Window5 Detailed Fenestration,H09_WINDOW,N/A,2.302,No,0.40,0.40,0.40,27.00,90.00,0.80,0.50,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.64,0.36,4
+HeatTransfer Surface,Z01_S07_E16_G1,Window,Z01_S05_E03,Window5 Detailed Fenestration,H10_WINDOW,N/A,2.302,No,1.50,1.50,1.50,27.00,90.00,1.50,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S07_E16_G2,Window,Z01_S05_E03,Window5 Detailed Fenestration,H10_WINDOW,N/A,2.302,No,1.50,1.50,1.50,27.00,90.00,1.50,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S05_E07,Wall,,CTF - ConductionTransferFunction,C10_TABIQUE_PYL_100,0.535,0.495,,1.93,1.93,1.93,192.59,90.00,0.62,3.10,0.00,Z01_S05_E07,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S05_E08,Wall,,CTF - ConductionTransferFunction,C10_TABIQUE_PYL_100,0.535,0.495,,2.01,2.01,2.01,282.60,90.00,0.65,3.10,0.00,Z01_S05_E08,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S05_E11,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,10.59,10.59,10.59,296.97,90.00,3.42,3.10,0.00,iz-Z01_S05_E11,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S05_E15,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,1.94,1.94,1.94,27.00,90.00,0.63,3.10,0.00,iz-Z01_S05_E15,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S05_E17,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,4.75,4.75,4.75,297.00,90.00,1.53,3.10,0.00,iz-Z01_S05_E17,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S07_E17,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,61.85,66.35,61.85,207.00,90.00,26.98,2.46,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S07_E17_G1,Window,Z01_S07_E17,Window5 Detailed Fenestration,H10_WINDOW,N/A,2.302,No,1.50,1.50,1.50,207.00,90.00,1.50,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S07_E17_G2,Window,Z01_S07_E17,Window5 Detailed Fenestration,H10_WINDOW,N/A,2.302,No,1.50,1.50,1.50,207.00,90.00,1.50,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S07_E17_G3,Window,Z01_S07_E17,Window5 Detailed Fenestration,H10_WINDOW,N/A,2.302,No,1.50,1.50,1.50,207.00,90.00,1.50,1.00,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z01_S07_E18,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,63.73,63.73,63.73,117.00,90.00,7.98,7.98,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,5
+HeatTransfer Surface,Z01_S01_TB02 EF,Wall,,CTF - ConductionTransferFunction,C09_TBW_1_522U_,0.657,0.598,,4.45,4.45,4.45,207.00,90.00,0.30,14.82,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S01_TB03 FS,Wall,,CTF - ConductionTransferFunction,C07_TBW_0_45U_,2.222,1.668,,26.12,26.12,26.12,207.00,90.00,0.30,87.07,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S02_TB04 FF,Wall,,CTF - ConductionTransferFunction,C08_TBW_0_4888U_,2.046,1.566,,21.72,21.72,21.72,207.00,90.00,0.30,72.42,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S03_E03_G1_TB1_INFERIOR V,Wall,,CTF - ConductionTransferFunction,C07_TBW_0_45U_,2.222,1.668,,11.46,11.46,11.46,207.00,90.00,0.30,38.20,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S07_TB08 FC,Wall,,CTF - ConductionTransferFunction,C07_TBW_0_45U_,2.222,1.668,,31.00,31.00,31.00,207.00,90.00,0.30,103.32,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z01_S01_E01,Floor,,CTF - ConductionTransferFunction,C05_SOLERA_HORMIGON_SIN_AISL (INV),0.436,0.394,,576.33,576.33,576.33,116.95,180.00,24.01,24.01,0.00,Ground,N/A-Ground,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,51
+HeatTransfer Surface,Z01_S06_E01,Floor,,CTF - ConductionTransferFunction,C05_SOLERA_HORMIGON_SIN_AISL (INV),0.436,0.394,,28.49,28.49,28.49,117.00,180.00,5.34,5.34,0.00,Ground,N/A-Ground,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,44
+HeatTransfer Surface,Z01_S07_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,16.94,16.94,16.94,207.00,180.00,4.12,4.12,0.00,iz-Z01_S07_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.00,1.00,0.00,6
+HeatTransfer Surface,Z01_S07_E05,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,14.04,14.04,14.04,117.00,180.00,2.17,6.47,0.00,iz-Z01_S07_E05,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.00,1.00,0.00,4
+HeatTransfer Surface,Z01_S07_E11,Floor,,CTF - ConductionTransferFunction,C11_TECHO_RECIBIDOR_R2_PANEL,0.800,0.670,,13.14,13.14,13.14,192.59,180.00,3.62,3.62,0.00,Z01_S07_E11,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.00,1.00,0.00,6
+HeatTransfer Surface,iz-Z01_S01_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,2.83,2.83,2.83,27.00,180.00,2.29,1.24,0.00,Z01_S01_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,4
+HeatTransfer Surface,iz-Z01_S02_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,56.32,56.32,56.32,27.00,180.00,7.18,7.85,0.00,Z01_S02_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,4
+HeatTransfer Surface,iz-Z01_S03_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,27.65,27.65,27.65,102.97,180.00,7.29,3.67,0.00,Z01_S03_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,4
+HeatTransfer Surface,iz-Z01_S05_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,27.03,27.03,27.03,205.51,180.00,5.20,5.20,0.00,Z01_S05_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,36
+HeatTransfer Surface,iz-Z01_S06_E02,Floor,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,2.678,,28.77,28.77,28.77,207.00,180.00,5.36,5.36,0.00,Z01_S06_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,33
+HeatTransfer Surface,Z01_S01_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,2.83,2.83,2.83,207.00,0.00,2.29,1.24,0.00,iz-Z01_S01_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,4
+HeatTransfer Surface,Z01_S02_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,56.32,56.32,56.32,207.00,0.00,7.18,7.85,0.00,iz-Z01_S02_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,4
+HeatTransfer Surface,Z01_S03_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,27.65,27.65,27.65,282.97,0.00,7.29,3.59,0.00,iz-Z01_S03_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,4
+HeatTransfer Surface,Z01_S05_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,27.03,27.03,27.03,296.97,0.00,5.20,5.20,0.00,iz-Z01_S05_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,36
+HeatTransfer Surface,Z01_S06_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,28.77,28.77,28.77,297.00,0.00,5.36,5.36,0.00,iz-Z01_S06_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,33
+HeatTransfer Surface,Z01_S07_E13,Roof,,CTF - ConductionTransferFunction,C01_CUBIERTA_PANEL_SANDWICH,0.460,0.423,,306.77,306.77,306.77,207.00,5.25,26.98,11.16,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.00,1.00,2.09E-003,1.00,4
+HeatTransfer Surface,Z01_S07_E14,Roof,,CTF - ConductionTransferFunction,C01_CUBIERTA_PANEL_SANDWICH,0.460,0.423,,335.83,335.83,335.83,27.00,5.25,32.37,10.83,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.00,1.00,2.10E-003,1.00,4
+HeatTransfer Surface,iz-Z01_S07_E05,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,14.04,14.04,14.04,297.00,0.00,2.17,6.47,0.00,Z01_S07_E05,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,4
+HeatTransfer Surface,Z01_GRUPO FURNITURE,Internal Mass,,CTF - ConductionTransferFunction,FURNIT_INTERNALMASS,3.600,3.600,,396.21,396.21,396.21,0.00,90.00,396.21,1.00,0.00,Z01_GRUPO FURNITURE,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,1.00,0.00,0
+HeatTransfer Surface,Z01_S01_E08 FURNITURE,Internal Mass,,CTF - ConductionTransferFunction,C10_TABIQUE_PYL_100,0.535,0.535,,235.26,235.26,235.26,0.00,90.00,235.26,1.00,0.00,Z01_S01_E08 FURNITURE,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,1.00,0.00,0
+HeatTransfer Surface,Z01_S01_E18 FURNITURE,Internal Mass,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.503,,290.45,290.45,290.45,0.00,90.00,290.45,1.00,0.00,Z01_S01_E18 FURNITURE,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,1.00,0.00,0
+Zone Surfaces,Z02_LOCALES_TECNICOS,15
+HeatTransfer Surface,Z02_S01_E03,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,17.82,18.22,17.82,282.96,90.00,5.88,3.10,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S02_E03_G1,Window,Z02_S01_E03,Window5 Detailed Fenestration,H09_WINDOW,N/A,2.302,No,0.40,0.40,0.40,282.97,90.00,0.80,0.50,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.64,0.36,4
+HeatTransfer Surface,Z02_S01_E04,Wall,,CTF - ConductionTransferFunction,C02_FACHADA_ENFOSCADO_BLOQUE,0.645,0.588,,11.31,13.44,11.31,27.00,90.00,4.34,3.10,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S01_E04_G1,Door,Z02_S01_E04,CTF - ConductionTransferFunction,H02_DOOR,414.286,414.286,,1.89,1.89,1.89,27.00,90.00,0.90,2.10,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.58,0.42,4
+HeatTransfer Surface,Z02_S01_E04_G2,Door,Z02_S01_E04,CTF - ConductionTransferFunction,H04_OPENING,183.871,183.871,,0.24,0.24,0.24,27.00,90.00,0.60,0.40,0.11,ExternalEnvironment,User Supplied Value,User Supplied Value,SunExposed,WindExposed,0.50,0.50,0.67,0.33,4
+HeatTransfer Surface,Z02_S02_E05,Wall,,CTF - ConductionTransferFunction,C10_TABIQUE_PYL_100,0.535,0.495,,6.90,6.90,6.90,192.59,90.00,2.23,3.10,0.00,Z02_S02_E05,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S01_TB03 FS,Wall,,CTF - ConductionTransferFunction,C07_TBW_0_45U_,2.222,1.668,,3.03,3.03,3.03,207.00,90.00,0.30,10.11,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S01_TB04 FF,Wall,,CTF - ConductionTransferFunction,C08_TBW_0_4888U_,2.046,1.566,,3.03,3.03,3.03,207.00,90.00,0.30,10.11,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S02_E03_G1_TB1_INFERIOR V,Wall,,CTF - ConductionTransferFunction,C07_TBW_0_45U_,2.222,1.668,,0.78,0.78,0.78,207.00,90.00,0.30,2.60,0.00,ExternalEnvironment,User Supplied Value,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,iz-Z01_S05_E11,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,10.59,10.59,10.59,116.97,90.00,3.42,3.10,0.00,Z01_S05_E11,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,iz-Z01_S05_E15,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,1.94,1.94,1.94,207.00,90.00,0.63,3.10,0.00,Z01_S05_E15,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,iz-Z01_S05_E17,Wall,,CTF - ConductionTransferFunction,C06_T3_TABIQUE_ACUSTICO_PYL,0.503,0.467,,4.75,4.75,4.75,117.00,90.00,1.53,3.10,0.00,Z01_S05_E17,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.50,0.50,0.50,0.50,4
+HeatTransfer Surface,Z02_S01_E01,Floor,,CTF - ConductionTransferFunction,C05_SOLERA_HORMIGON_SIN_AISL (INV),0.436,0.394,,16.94,16.94,16.94,207.00,180.00,4.12,4.12,0.00,Ground,N/A-Ground,User Supplied Value,NoSun,NoWind,1.00,0.00,1.00,0.00,6
+HeatTransfer Surface,iz-Z01_S07_E02,Roof,,CTF - ConductionTransferFunction,C03_FORJADO_BLOQUE_INTERIOR,7.667,3.136,,16.94,16.94,16.94,206.99,0.00,4.12,4.12,0.00,Z01_S07_E02,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,1.00,0.00,1.00,6
+HeatTransfer Surface,Z02_S01_E05 FURNITURE,Internal Mass,,CTF - ConductionTransferFunction,C10_TABIQUE_PYL_100,0.535,0.535,,18.70,18.70,18.70,0.00,90.00,18.70,1.00,0.00,Z02_S01_E05 FURNITURE,Other/Same Surface Int Conv,User Supplied Value,NoSun,NoWind,0.00,0.50,1.00,0.00,0
+! <Environment>,Environment Name,Environment Type, Start Date, End Date, Start DayOfWeek, Duration {#days}, Source:Start DayOfWeek,  Use Daylight Saving, Use Holidays, Apply Weekend Holiday Rule,  Use Rain Values, Use Snow Values, Sky Temperature Model
+! <Environment:Special Days>, Special Day Name, Special Day Type, Source, Start Date, Duration {#days}
+! <Environment:Daylight Saving>, Daylight Saving Indicator, Source, Start Date, End Date
+! <Environment:WarmupDays>, NumberofWarmupDays
+Environment,RUNPERIOD 1,WeatherFileRunPeriod,07/01/2007,07/31/2007,Sunday,31,Use RunPeriod Specified Day,Yes,Yes,No,Yes,Yes,Clark and Allen
+Environment:Daylight Saving,Yes,WeatherFile,03/25,10/28
+Environment:WarmupDays,  6
+! <Warmup Convergence Information>,Zone Name,Environment Type/Name,Average Warmup Temperature Difference {deltaC},Std Dev Warmup Temperature Difference {deltaC},Max Temperature Pass/Fail Convergence,Min Temperature Pass/Fail Convergence,Average Warmup Load Difference {W},Std Dev Warmup Load Difference {W},Heating Load Pass/Fail Convergence,Cooling Load Pass/Fail Convergence
+ Warmup Convergence Information,Z01_GRUPO,RunPeriod: RUNPERIOD 1,4.8330979482E-002,1.9678901261E-002,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+ Warmup Convergence Information,Z02_LOCALES_TECNICOS,RunPeriod: RUNPERIOD 1,6.3652685977E-002,2.0427333605E-002,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+! <Program Control Information:Threads/Parallel Sims>, Threading Supported,Maximum Number of Threads, Env Set Threads (OMP_NUM_THREADS), EP Env Set Threads (EP_OMP_NUM_THREADS), IDF Set Threads, Number of Threads Used (Interior Radiant Exchange), Number Nominal Surfaces, Number Parallel Sims
+Program Control:Threads/Parallel Sims, No,1, N/A, N/A, N/A, N/A, N/A, N/A
+End of Data

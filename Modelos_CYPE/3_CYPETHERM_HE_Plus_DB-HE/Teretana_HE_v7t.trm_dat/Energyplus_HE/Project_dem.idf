@@ -1,0 +1,3476 @@
+
+VERSION,
+  23.1;
+
+! ======================= SIMULATION PARAMETERS =======================
+
+Building,
+  Gimnasio Teretana - DB-HE 0 y HE 1 (modelo termico IFC Builder v7 segun plano 002), ! Name
+  27,              ! North Axis
+  Country,         ! Terrain (*)
+  0.04,            ! Loads Convergence Tolerance Value (*)
+  0.4,             ! Temperature Convergence Tolerance Value {deltaC} (*)
+  FullExterior,    ! Solar Distribution (*)
+  25,              ! Maximum Number of Warmup Days (*)
+  6;               ! Minimum Number of Warmup Days (*)
+
+Timestep,
+  4;               ! Time Step in Hour (*)
+
+SurfaceProperty:ConvectionCoefficients:MultipleSurface,
+  AllInteriorSurfaces, ! Surface Types (*)
+  Inside,          ! Convection Coefficient 1 Location (*)
+  Value,           ! Convection Coefficient 1 Type (*)
+  2,               ! Convection Coefficient 1 (*)
+  ,                ! Convection Coefficient 1 Schedule Name (*)
+  ,                ! Convection Coefficient 1 User Curve Name (*)
+  Outside,         ! Convection Coefficient 2 Location (*)
+  Value,           ! Convection Coefficient 2 Type (*)
+  2,               ! Convection Coefficient 2 (*)
+  ,                ! Convection Coefficient 2 Schedule Name (*)
+  ;                ! Convection Coefficient 2 User Curve Name (*)
+
+SurfaceProperty:ConvectionCoefficients:MultipleSurface,
+  AllExteriorSurfaces, ! Surface Types (*)
+  Inside,          ! Convection Coefficient 1 Location (*)
+  Value,           ! Convection Coefficient 1 Type (*)
+  2,               ! Convection Coefficient 1 (*)
+  ,                ! Convection Coefficient 1 Schedule Name (*)
+  ,                ! Convection Coefficient 1 User Curve Name (*)
+  Outside,         ! Convection Coefficient 2 Location (*)
+  Value,           ! Convection Coefficient 2 Type (*)
+  20,              ! Convection Coefficient 2 (*)
+  ,                ! Convection Coefficient 2 Schedule Name (*)
+  ;                ! Convection Coefficient 2 User Curve Name (*)
+
+HeatBalanceAlgorithm,
+  ConductionTransferFunction; ! SolutionAlgo (*)
+
+SimulationControl,
+  Yes,             ! Do Zone Sizing Calculation (*)
+  Yes,             ! Do System Sizing Calculation (*)
+  No,              ! Do Plant Sizing Calculation (*)
+  No,              ! Run Simulation for Sizing Periods (*)
+  Yes,             ! Run Simulation for Weather File Run Periods (*)
+  No,              ! Do HVAC Sizing Simulation for Sizing Periods (*)
+  1;               ! Maximum Number of HVAC Sizing Simulation Passes (*)
+
+RunPeriod,
+  RunPeriod 1,     ! Name (*)
+  1,               ! Begin Month (*)
+  1,               ! Begin Day Of Month (*)
+  ,                ! Begin Year (*)
+  12,              ! End Month (*)
+  31,              ! End Day Of Month (*)
+  ,                ! End Year (*)
+  Monday,          ! Day of Week for Start Day (*)
+  Yes,             ! Use Weather File Holidays and Special Days (*)
+  Yes,             ! Use Weather File Daylight Saving Period (*)
+  No,              ! Apply Weekend Holiday Rule (*)
+  Yes,             ! Use Weather File Rain Indicators (*)
+  Yes;             ! Use Weather File Snow Indicators (*)
+
+SizingPeriod:WeatherFileConditionType,
+  Summer,          ! Name
+  SummerExtreme,   ! Period Selection (*)
+  Monday,          ! Day of Week for Start Day (*)
+  Yes,             ! Use Weather File Daylight Saving Period (*)
+  Yes;             ! Use Weather File Rain and Snow Indicators (*)
+
+SizingPeriod:WeatherFileConditionType,
+  Winter,          ! Name
+  WinterExtreme,   ! Period Selection (*)
+  Monday,          ! Day of Week for Start Day (*)
+  Yes,             ! Use Weather File Daylight Saving Period (*)
+  Yes;             ! Use Weather File Rain and Snow Indicators (*)
+
+OutputControl:ReportingTolerances,
+  1,               ! Tolerance for Heating Setpoint Not Met Time
+  1;               ! Tolerance for Cooling Setpoint Not Met Time
+
+! ============================= LOCATION =============================
+
+Site:Location,
+  Malaga,          ! LocationName
+  36.72,           ! Latitude {deg}
+  -4.44,           ! Longitude {deg}
+  0,               ! TimeZone {hr} (*)
+  40;              ! Elevation {m}
+
+Site:GroundTemperature:BuildingSurface,
+  18,              ! January Ground Temperature {C} (*)
+  18,              ! February Ground Temperature {C} (*)
+  18,              ! March Ground Temperature {C} (*)
+  18,              ! April Ground Temperature {C} (*)
+  18,              ! May Ground Temperature {C} (*)
+  18,              ! June Ground Temperature {C} (*)
+  18,              ! July Ground Temperature {C} (*)
+  18,              ! August Ground Temperature {C} (*)
+  18,              ! September Ground Temperature {C} (*)
+  18,              ! October Ground Temperature {C} (*)
+  18,              ! November Ground Temperature {C} (*)
+  18;              ! December Ground Temperature {C} (*)
+
+Site:GroundReflectance,
+  0.2,             ! January Ground Reflectance (*)
+  0.2,             ! February Ground Reflectance (*)
+  0.2,             ! March Ground Reflectance (*)
+  0.2,             ! April Ground Reflectance (*)
+  0.2,             ! May Ground Reflectance (*)
+  0.2,             ! June Ground Reflectance (*)
+  0.2,             ! July Ground Reflectance (*)
+  0.2,             ! August Ground Reflectance (*)
+  0.2,             ! September Ground Reflectance (*)
+  0.2,             ! October Ground Reflectance (*)
+  0.2,             ! November Ground Reflectance (*)
+  0.2;             ! December Ground Reflectance (*)
+
+Site:WaterMainsTemperature,
+  Schedule,        ! Calculation Method
+  Sched6_water_mains_temp, ! Temperature Schedule Name
+  0,               ! Annual Average Outdoor Air Temperature
+  0;               ! Maximum Difference In Monthly Average Outdoor Air Temperatures
+
+GlobalGeometryRules,
+  LowerLeftCorner, ! Starting Vertex Position (*)
+  Counterclockwise, ! Vertex Entry Direction (*)
+  Relative;        ! CoordinateSystem (*)
+
+! =============================== ZONES ===============================
+
+! -------------------------- ZONE: Z01_Grupo --------------------------
+! [ZONE=Z01_Grupo]
+! [SURFACES=47]
+! [THERMAL BRIDGES=5]
+
+Zone,
+  Z01_Grupo,       ! Name
+  0,               ! Direction of Relative North {deg}
+  0,               ! X Origin {m}
+  0,               ! Y Origin {m}
+  0,               ! Z Origin {m}
+  1,               ! Type
+  1,               ! Multiplier
+  4.897,           ! Ceiling Height {m}
+  3880.88,         ! Volume {m3}
+  792.426;         ! Floor Area {m2}
+
+! ----------------------------- Surfaces -----------------------------
+
+BuildingSurface:Detailed,
+  Z01_S01_E01,     ! Name
+  Floor,           ! Surface Type
+  C05_Solera_hormigon_sin_aisl (Inv), ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Ground,          ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  1,               ! View Factor to Ground to Ground
+  51,              ! NVertex [AREA=576.33]
+  -12.478, 8.43504, 0,
+  -12.4786, 9.08804, 0,
+  -11.7226, 9.08804, 0,
+  -11.7226, 9.20304, 0,
+  -11.6375, 9.20304, 0,
+  -11.6375, 9.25304, 0,
+  -11.7226, 9.25304, 0,
+  -11.7226, 10.785, 0,
+  -9.65755, 10.785, 0,
+  -9.65755, 9.25304, 0,
+  -9.79355, 9.25304, 0,
+  -9.79355, 9.20304, 0,
+  -9.60755, 9.20304, 0,
+  -9.60755, 10.785, 0,
+  -8.65755, 10.785, 0,
+  -8.65755, 9.90304, 0,
+  -8.60755, 9.90304, 0,
+  -8.60755, 10.785, 0,
+  -7.65755, 10.785, 0,
+  -7.65755, 9.90304, 0,
+  -7.60755, 9.90304, 0,
+  -7.60755, 10.785, 0,
+  -5.70355, 10.785, 0,
+  -5.70355, 9.77704, 0,
+  -6.68855, 9.77704, 0,
+  -6.68855, 9.72704, 0,
+  -5.70355, 9.72704, 0,
+  -5.70355, 8.71504, 0,
+  -5.57355, 8.58504, 0,
+  -2.40355, 8.58504, 0,
+  -2.40355, 6.41504, 0,
+  -4.49855, 6.41504, 0,
+  -4.49855, 4.98504, 0,
+  1.33145, 4.98504, 0,
+  1.33145, 10.785, 0,
+  16.1815, 10.785, 0,
+  16.1815, -10.785, 0,
+  -10.7956, -10.785, 0,
+  -13.6476, 0.622543, 0,
+  -10.7431, 1.33154, 0,
+  -11.671, 5.00004, 0,
+  -11.5846, 5.10004, 0,
+  -11.7775, 5.85104, 0,
+  -12.4765, 5.67104, 0,
+  -12.4776, 7.50504, 0,
+  -12.1136, 7.50504, 0,
+  -12.1136, 7.53504, 0,
+  -12.4776, 7.53504, 0,
+  -12.478, 8.40504, 0,
+  -12.0936, 8.40504, 0,
+  -12.0936, 8.43504, 0;
+
+BuildingSurface:Detailed,
+  Z01_S01_E02,     ! Name
+  Ceiling,         ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=2.83]
+  -6.78855, 5.05, 3.1,
+  -4.49855, 5.05, 3.1,
+  -4.49855, 6.285, 3.1,
+  -6.78855, 6.285, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S01_E04,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=90.58]
+  -10.7956, -11, 0,
+  16.1814, -11, 0,
+  16.1814, -11, 3.4,
+  -6.99219, -11, 3.4,
+  -6.99219, -11, 3.1,
+  -10.7956, -11, 3.1;
+
+FenestrationSurface:Detailed,
+  Z01_S04_E03_G1,  ! Name
+  Window,          ! Surface Type
+  H08_Window,      ! Construction Name
+  Z01_S01_E04,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=0.72]
+  -9.39355, -10.8925, 1.6,
+  -8.19355, -10.8925, 1.6,
+  -8.19355, -10.8925, 2.2,
+  -9.39355, -10.8925, 2.2;
+
+BuildingSurface:Detailed,
+  Z01_S01_E05,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=53.71]
+  16.1815, 11, 0,
+  0.29145, 11, 0,
+  0.29145, 11, 3.1,
+  1.33145, 11, 3.1,
+  1.33145, 11, 3.4,
+  16.1815, 11, 3.4;
+
+FenestrationSurface:Detailed,
+  Z01_S01_E05_G1,  ! Name
+  Door,            ! Surface Type
+  H01_Door,        ! Construction Name
+  Z01_S01_E05,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=2.10]
+  8.60645, 10.8925, 0,
+  7.60645, 10.8925, 0,
+  7.60645, 10.8925, 2.1,
+  8.60645, 10.8925, 2.1;
+
+BuildingSurface:Detailed,
+  Z01_S01_E06,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  8,               ! NVertex [AREA=70.92]
+  16.3965, -10.785, 0,
+  16.3965, 10.785, 0,
+  16.3965, 10.785, 3.4,
+  16.3965, 4.36, 3.4,
+  16.3965, 4.36, 3.1,
+  16.3965, -3.69, 3.1,
+  16.3965, -3.69, 3.4,
+  16.3965, -10.785, 3.4;
+
+BuildingSurface:Detailed,
+  Z01_S01_E11,     ! Name
+  Wall,            ! Surface Type
+  C04_Mampara_recibidor_doble, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=9.85]
+  -10.792, 1.31976, 0,
+  -13.6471, 0.622693, 0,
+  -13.6471, 0.622693, 3.35,
+  -10.792, 1.31976, 3.35;
+
+FenestrationSurface:Detailed,
+  Z01_S01_E11_G1,  ! Name
+  Window,          ! Surface Type
+  H05_Window,      ! Construction Name
+  Z01_S01_E11,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=9.84]
+  -10.7921, 1.31973, 0.000168,
+  -13.647, 0.622728, 0.000168,
+  -13.647, 0.622728, 3.34983,
+  -10.7921, 1.31973, 3.34983;
+
+BuildingSurface:Detailed,
+  Z01_S01_E12,     ! Name
+  Wall,            ! Surface Type
+  C04_Mampara_recibidor_doble, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=12.51]
+  -11.6711, 4.99989, 0,
+  -10.7555, 1.38042, 0,
+  -10.7555, 1.38042, 3.35,
+  -11.6711, 4.99989, 3.35;
+
+FenestrationSurface:Detailed,
+  Z01_S01_E12_G1,  ! Name
+  Window,          ! Surface Type
+  H06_Window,      ! Construction Name
+  Z01_S01_E12,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=12.50]
+  -11.6711, 4.99971, 0.000168,
+  -10.7555, 1.3806, 0.000168,
+  -10.7555, 1.3806, 3.34983,
+  -11.6711, 4.99971, 3.34983;
+
+BuildingSurface:Detailed,
+  Z01_S01_E13,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=36.83]
+  -13.7893, 0.303807, 0,
+  -11.0042, -10.8371, 0,
+  -11.0042, -10.8371, 3.1,
+  -12.7965, -3.66758, 3.1,
+  -12.7965, -3.66758, 3.4,
+  -13.7893, 0.303807, 3.4;
+
+FenestrationSurface:Detailed,
+  Z01_S03_E03_G1,  ! Name
+  Window,          ! Surface Type
+  H07_Window,      ! Construction Name
+  Z01_S01_E13,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.20]
+  -12.3852, -4.86988, 1.1,
+  -12.0941, -6.03405, 1.1,
+  -12.0941, -6.03405, 2.1,
+  -12.3852, -4.86988, 2.1;
+
+BuildingSurface:Detailed,
+  Z01_S01_E25,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  9,               ! NVertex [AREA=66.63]
+  -13.8559, 0.570505, 0,
+  -13.7894, 0.303894, 0,
+  -13.7894, 0.303894, 3.4,
+  -11.0068, -10.8378, 3.4,
+  -11.0068, -10.8378, 5.8597,
+  -13.7017, -0.047222, 6.8498,
+  -16.3941, 10.7335, 5.8597,
+  -16.3941, 10.7335, 3.4,
+  -13.8559, 0.570505, 3.4;
+
+BuildingSurface:Detailed,
+  Z01_S02_E02,     ! Name
+  Ceiling,         ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=56.32]
+  9.00645, -3.59, 3.1,
+  16.1815, -3.59, 3.1,
+  16.1815, 4.26, 3.1,
+  9.00645, 4.26, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S03_E02,     ! Name
+  Ceiling,         ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=27.65]
+  -12.5636, -3.71234, 3.1,
+  -10.7958, -10.7849, 3.1,
+  -7.12619, -10.7849, 3.1,
+  -9.07983, -2.84552, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E02,     ! Name
+  Ceiling,         ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  36,              ! NVertex [AREA=27.03]
+  -12.4775, 7.51496, 3.1,
+  -12.4765, 5.67096, 3.1,
+  -11.7775, 5.85096, 3.1,
+  -11.5845, 5.09996, 3.1,
+  -10.3035, 5.09996, 3.1,
+  -10.3035, 7.49996, 3.1,
+  -10.1735, 7.49996, 3.1,
+  -10.1735, 5.09996, 3.1,
+  -6.79846, 5.09996, 3.1,
+  -6.79846, 6.28496, 3.1,
+  -9.00346, 6.28496, 3.1,
+  -9.00346, 8.71496, 3.1,
+  -5.70346, 8.71496, 3.1,
+  -5.70346, 9.74696, 3.1,
+  -6.68846, 9.74696, 3.1,
+  -5.70346, 9.75696, 3.1,
+  -5.70346, 10.785, 3.1,
+  -7.62746, 10.785, 3.1,
+  -7.62746, 9.90296, 3.1,
+  -7.63746, 10.785, 3.1,
+  -8.62746, 10.785, 3.1,
+  -8.62746, 9.90296, 3.1,
+  -8.63746, 10.785, 3.1,
+  -9.62746, 10.785, 3.1,
+  -9.62746, 9.22296, 3.1,
+  -9.79346, 9.22296, 3.1,
+  -9.63746, 9.23296, 3.1,
+  -9.63746, 10.785, 3.1,
+  -11.7225, 10.785, 3.1,
+  -11.7225, 9.08796, 3.1,
+  -12.4785, 9.08796, 3.1,
+  -12.478, 8.42496, 3.1,
+  -12.0935, 8.42496, 3.1,
+  -12.478, 8.41496, 3.1,
+  -12.4775, 7.52496, 3.1,
+  -12.1135, 7.52496, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E03,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  8,               ! NVertex [AREA=120.30]
+  0.24145, 11, 0,
+  -11.7226, 11, 0,
+  -11.7226, 11, 3.4,
+  -16.1879, 11, 3.4,
+  -16.1879, 11, 5.8597,
+  16.1815, 11, 5.8597,
+  16.1815, 11, 3.4,
+  0.24145, 11, 3.4;
+
+FenestrationSurface:Detailed,
+  Z01_S05_E06_G1,  ! Name
+  Window,          ! Surface Type
+  H09_Window,      ! Construction Name
+  Z01_S05_E03,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=0.40]
+  -6.74355, 10.8925, 1.9,
+  -7.54355, 10.8925, 1.9,
+  -7.54355, 10.8925, 2.4,
+  -6.74355, 10.8925, 2.4;
+
+FenestrationSurface:Detailed,
+  Z01_S06_E03_G1,  ! Name
+  Window,          ! Surface Type
+  H09_Window,      ! Construction Name
+  Z01_S05_E03,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=0.40]
+  -3.73355, 10.8925, 1.9,
+  -4.53355, 10.8925, 1.9,
+  -4.53355, 10.8925, 2.4,
+  -3.73355, 10.8925, 2.4;
+
+FenestrationSurface:Detailed,
+  Z01_S07_E16_G1,  ! Name
+  Window,          ! Surface Type
+  H10_Window,      ! Construction Name
+  Z01_S05_E03,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.50]
+  6.05645, 10.8925, 3.5,
+  4.55645, 10.8925, 3.5,
+  4.55645, 10.8925, 4.5,
+  6.05645, 10.8925, 4.5;
+
+FenestrationSurface:Detailed,
+  Z01_S07_E16_G2,  ! Name
+  Window,          ! Surface Type
+  H10_Window,      ! Construction Name
+  Z01_S05_E03,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.50]
+  13.2264, 10.8925, 3.5,
+  11.7264, 10.8925, 3.5,
+  11.7264, 10.8925, 4.5,
+  13.2264, 10.8925, 4.5;
+
+BuildingSurface:Detailed,
+  Z01_S05_E07,     ! Name
+  Wall,            ! Surface Type
+  C10_Tabique_PYL_100, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Adiabatic,       ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=1.93]
+  -12.477, 5.67116, 0,
+  -11.8746, 5.82595, 0,
+  -11.8746, 5.82595, 3.1,
+  -12.477, 5.67116, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E08,     ! Name
+  Wall,            ! Surface Type
+  C10_Tabique_PYL_100, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Adiabatic,       ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=2.01]
+  -11.7527, 5.75389, 0,
+  -11.5912, 5.12479, 0,
+  -11.5912, 5.12479, 3.1,
+  -11.7527, 5.75389, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E11,     ! Name
+  Wall,            ! Surface Type
+  C06_T3_tabique_acustico_PYL, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z02_Locales_tecnicos, ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=10.59]
+  -12.4785, 9.08786, 0,
+  -12.4767, 5.67096, 0,
+  -12.4767, 5.67096, 3.1,
+  -12.4785, 9.08786, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E15,     ! Name
+  Wall,            ! Surface Type
+  C06_T3_tabique_acustico_PYL, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z02_Locales_tecnicos, ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=1.94]
+  -11.8524, 9.088, 0,
+  -12.4784, 9.088, 0,
+  -12.4784, 9.088, 3.1,
+  -11.8524, 9.088, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S05_E17,     ! Name
+  Wall,            ! Surface Type
+  C06_T3_tabique_acustico_PYL, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z02_Locales_tecnicos, ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=4.75]
+  -11.7226, 10.7852, 0,
+  -11.7226, 9.2532, 0,
+  -11.7226, 9.2532, 3.1,
+  -11.7226, 10.7852, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S06_E01,     ! Name
+  Floor,           ! Surface Type
+  C05_Solera_hormigon_sin_aisl (Inv), ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Ground,          ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  1,               ! View Factor to Ground to Ground
+  44,              ! NVertex [AREA=28.49]
+  -5.57355, 8.715, 0,
+  -5.57355, 9.727, 0,
+  -4.58856, 9.727, 0,
+  -4.58856, 9.777, 0,
+  -5.57355, 9.777, 0,
+  -5.57355, 10.785, 0,
+  -3.68856, 10.785, 0,
+  -3.68856, 9.903, 0,
+  -3.63856, 9.903, 0,
+  -3.63856, 10.785, 0,
+  -2.73855, 10.785, 0,
+  -2.73855, 9.903, 0,
+  -2.68856, 9.903, 0,
+  -2.68856, 10.785, 0,
+  -0.708555, 10.785, 0,
+  -0.708555, 9.253, 0,
+  -0.808555, 9.253, 0,
+  -0.808555, 9.203, 0,
+  -0.558555, 9.203, 0,
+  -0.558555, 9.253, 0,
+  -0.658555, 9.253, 0,
+  -0.658555, 10.785, 0,
+  0.241445, 10.785, 0,
+  0.241445, 9.253, 0,
+  0.141445, 9.253, 0,
+  0.141445, 9.203, 0,
+  0.416445, 9.203, 0,
+  0.416445, 9.253, 0,
+  0.291445, 9.253, 0,
+  0.291445, 10.785, 0,
+  1.20145, 10.785, 0,
+  1.20145, 9.253, 0,
+  1.11644, 9.253, 0,
+  1.11644, 9.203, 0,
+  1.20145, 9.203, 0,
+  1.20145, 5.115, 0,
+  -0.973555, 5.115, 0,
+  -0.973555, 7.5, 0,
+  -1.10356, 7.5, 0,
+  -1.10356, 5.115, 0,
+  -4.48855, 5.115, 0,
+  -4.48855, 6.285, 0,
+  -2.27355, 6.285, 0,
+  -2.27355, 8.715, 0;
+
+BuildingSurface:Detailed,
+  Z01_S06_E02,     ! Name
+  Ceiling,         ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  33,              ! NVertex [AREA=28.77]
+  -5.57378, 9.74714, 3.1,
+  -5.57378, 8.71514, 3.1,
+  -2.27378, 8.71514, 3.1,
+  -2.27378, 6.28514, 3.1,
+  -4.48878, 6.28514, 3.1,
+  -4.48878, 5.11514, 3.1,
+  -1.10378, 5.11514, 3.1,
+  -1.10378, 7.50014, 3.1,
+  -0.973777, 7.50014, 3.1,
+  -0.973777, 5.11514, 3.1,
+  1.20122, 5.11514, 3.1,
+  1.20122, 10.7851, 3.1,
+  0.271223, 10.7851, 3.1,
+  0.271223, 9.23314, 3.1,
+  0.416223, 9.23314, 3.1,
+  0.141223, 9.22314, 3.1,
+  0.261223, 9.23314, 3.1,
+  0.261223, 10.7851, 3.1,
+  -0.678777, 10.7851, 3.1,
+  -0.678777, 9.23314, 3.1,
+  -0.558777, 9.23314, 3.1,
+  -0.808777, 9.22314, 3.1,
+  -0.688777, 9.23314, 3.1,
+  -0.688777, 10.7851, 3.1,
+  -2.70878, 10.7851, 3.1,
+  -2.70878, 9.90314, 3.1,
+  -2.71878, 10.7851, 3.1,
+  -3.65878, 10.7851, 3.1,
+  -3.65878, 9.90314, 3.1,
+  -3.66878, 10.7851, 3.1,
+  -5.57378, 10.7851, 3.1,
+  -5.57378, 9.75714, 3.1,
+  -4.58878, 9.75714, 3.1;
+
+BuildingSurface:Detailed,
+  Z01_S07_E02,     ! Name
+  Floor,           ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z02_Locales_tecnicos, ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=16.94]
+  -16.1882, 10.7848, 3.4,
+  -11.8528, 10.7849, 3.4,
+  -11.8525, 9.21795, 3.4,
+  -12.6084, 9.21786, 3.4,
+  -12.6063, 5.63806, 3.4,
+  -14.7628, 5.08397, 3.4;
+
+BuildingSurface:Detailed,
+  Z01_S07_E05,     ! Name
+  Floor,           ! Surface Type
+  C03_Forjado_bloque_interior, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Zone,            ! Outside Boundary Condition
+  Z01_Grupo,       ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=14.04]
+  -8.87355, 6.415, 3.4,
+  -8.87355, 8.585, 3.4,
+  -2.40355, 8.585, 3.4,
+  -2.40355, 6.415, 3.4;
+
+BuildingSurface:Detailed,
+  Z01_S07_E11,     ! Name
+  Floor,           ! Surface Type
+  C11_Techo_recibidor_R2_panel, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Adiabatic,       ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=13.14]
+  -14.7383, 4.98707, 3.4,
+  -11.8494, 5.72927, 3.4,
+  -11.688, 5.1001, 3.4,
+  -11.7482, 5.09981, 3.4,
+  -10.8038, 1.36834, 3.4,
+  -13.6593, 0.67083, 3.4;
+
+BuildingSurface:Detailed,
+  Z01_S07_E13,     ! Name
+  Roof,            ! Surface Type
+  C01_Cubierta_panel_sandwich, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=306.77]
+  -10.7956, -10.7896, 5.90945,
+  16.1814, -10.7896, 5.90945,
+  16.1814, -0.004568, 6.89958,
+  -13.4918, -0.004568, 6.89958;
+
+BuildingSurface:Detailed,
+  Z01_S07_E14,     ! Name
+  Roof,            ! Surface Type
+  C01_Cubierta_panel_sandwich, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=335.82]
+  16.1815, 10.7896, 5.90945,
+  -16.1881, 10.7896, 5.90945,
+  -13.4931, 0.009571, 6.89958,
+  16.1815, 0.009571, 6.89958;
+
+BuildingSurface:Detailed,
+  Z01_S07_E17,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=66.35]
+  -10.7956, -11, 3.4,
+  16.1815, -11, 3.4,
+  16.1815, -11, 5.85966,
+  -10.7956, -11, 5.85966;
+
+FenestrationSurface:Detailed,
+  Z01_S07_E17_G1,  ! Name
+  Window,          ! Surface Type
+  H10_Window,      ! Construction Name
+  Z01_S07_E17,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.50]
+  -5.27355, -10.8925, 3.5,
+  -3.77355, -10.8925, 3.5,
+  -3.77355, -10.8925, 4.5,
+  -5.27355, -10.8925, 4.5;
+
+FenestrationSurface:Detailed,
+  Z01_S07_E17_G2,  ! Name
+  Window,          ! Surface Type
+  H10_Window,      ! Construction Name
+  Z01_S07_E17,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.50]
+  2.05645, -10.8925, 3.5,
+  3.55645, -10.8925, 3.5,
+  3.55645, -10.8925, 4.5,
+  2.05645, -10.8925, 4.5;
+
+FenestrationSurface:Detailed,
+  Z01_S07_E17_G3,  ! Name
+  Window,          ! Surface Type
+  H10_Window,      ! Construction Name
+  Z01_S07_E17,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.50]
+  11.0465, -10.8925, 3.5,
+  12.5465, -10.8925, 3.5,
+  12.5465, -10.8925, 4.5,
+  11.0465, -10.8925, 4.5;
+
+BuildingSurface:Detailed,
+  Z01_S07_E18,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  5,               ! NVertex [AREA=63.73]
+  16.3965, -10.785, 3.4,
+  16.3965, 10.785, 3.4,
+  16.3965, 10.785, 5.85966,
+  16.3965, 0.005, 6.84979,
+  16.3965, -10.785, 5.85966;
+
+! -------------------------- Thermal Bridges --------------------------
+
+BuildingSurface:Detailed,
+  Z01_S01_TB02 EF, ! Name
+  Wall,            ! Surface Type
+  C09_TBW_1_522U_, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -7.59958,
+  0, 0, -7.89958,
+  14.8193, 0, -7.89958,
+  14.8193, 0, -7.59958;
+
+BuildingSurface:Detailed,
+  Z01_S01_TB03 FS, ! Name
+  Wall,            ! Surface Type
+  C07_TBW_0_45U_,  ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -8.59958,
+  0, 0, -8.89958,
+  87.066, 0, -8.89958,
+  87.066, 0, -8.59958;
+
+BuildingSurface:Detailed,
+  Z01_S02_TB04 FF, ! Name
+  Wall,            ! Surface Type
+  C08_TBW_0_4888U_, ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -9.59958,
+  0, 0, -9.89958,
+  72.4166, 0, -9.89958,
+  72.4166, 0, -9.59958;
+
+BuildingSurface:Detailed,
+  Z01_S03_E03_G1_TB1_Inferior V, ! Name
+  Wall,            ! Surface Type
+  C07_TBW_0_45U_,  ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -10.5996,
+  0, 0, -10.8996,
+  38.2, 0, -10.8996,
+  38.2, 0, -10.5996;
+
+BuildingSurface:Detailed,
+  Z01_S07_TB08 FC, ! Name
+  Wall,            ! Surface Type
+  C07_TBW_0_45U_,  ! Construction Name
+  Z01_Grupo,       ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -11.5996,
+  0, 0, -11.8996,
+  103.324, 0, -11.8996,
+  103.324, 0, -11.5996;
+
+! -------------------------- Internal Gains --------------------------
+
+People,
+  Z01_Grupo_IG1 People, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Number of People Schedule Name
+  people,          ! Number of People Calculation Method
+  85.9208,         ! Number of People
+  ,                ! People per Zone Floor Area {person/m2}
+  ,                ! Zone area per person {m2/person}
+  0.6,             ! Fraction Radiant
+  0.613,           ! Sensible Heat Fraction (*)
+  Z01_Grupo_IG1 ActivityLevel, ! Activity level Schedule Name
+  0,               ! Carbon Dioxide Generation Rate {m3/s-W} (*)
+  No,              ! Enable ASHRAE 55 Comfort Warnings (*)
+  ,                ! Mean Radiant Temperature Calculation Type (*)
+  ,                ! Surface Name/Angle Factor List Name (*)
+  Work Eff Sch;    ! Work Efficiency Schedule Name
+
+Schedule:Compact,
+  Z01_Grupo_IG1 ActivityLevel, ! Name
+  Activity,        ! Schedule Type Limits Name
+  Through:12/31,   !  (*)
+  For:AllDays,     !  (*)
+  Until:24:00, 100;
+
+Lights,
+  Z01_Grupo_IG2 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  3566.62,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG3 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  450.59,          ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG4 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  95.3742,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG5 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  82.0241,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG6 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  159.842,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG7 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  169.963,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+Lights,
+  Z01_Grupo_IG8 Lights, ! Name
+  Z01_Grupo,       ! Zone or ZoneList Name
+  Sched5,          ! Schedule Name
+  LightingLevel,   ! Design Level calculation method
+  82.5468,         ! Lighting Level {W}
+  ,                ! Watts per Zone Floor Area {W/m2}
+  ,                ! Watts per Person {W/person}
+  0,               ! Return Air Fraction (*)
+  0.656,           ! Fraction Radiant (*)
+  0.18,            ! Fraction Visible (*)
+  0,               ! Fraction Replaceable (*)
+  1;               ! End-Use Subcategory (*)
+
+OtherEquipment,
+  Z01_Grupo_IG9 ElecEq, ! Name
+  Electricity,     ! Fuel Use Type
+  Z01_Grupo,       ! Zone Name
+  Sched5,          ! SCHEDULE Name
+  Watts/Area,      ! Design Level calculation method
+  ,                ! Design Level {W}
+  4.986,           ! Power per Zone Area {watts/m2}
+  ,                ! Power per Person {watts/person}
+  0,               ! Fraction Latent
+  0.7,             ! Fraction Radiant (*)
+  0,               ! Fraction Lost (*)
+  ,                ! Carbon Dioxide Generation Rate
+  ;                ! End -Use Subcategory
+
+ZoneInfiltration:FlowCoefficient,
+  Z01_Grupo_IG10 Infil, ! Name
+  Z01_Grupo,       ! Zone Name
+  Sched2_flow_rate_fraction, ! Schedule Name
+  0.452852,        ! Flow Coefficient
+  0.078,           ! Stack Coefficient
+  0.67,            ! Pressure Exponent
+  0.142,           ! Wind Coefficient
+  0.5;             ! Shelter Factor
+
+ZoneAirBalance:OutdoorAir,
+  Z01_Grupo Balance, ! Name
+  Z01_Grupo,       ! Zone Name
+  Quadrature,      ! Air Balance Method (*)
+  0,               ! Induced Outdoor Air Due to Unbalanced Duct Leakage (*)
+  Sched2_flow_rate_fraction; ! Induced Outdoor Air Schedule Name
+
+InternalMass,
+  Z01_Grupo Furniture, ! Name
+  FURNIT_InternalMass, ! Construction name
+  Z01_Grupo,       ! Zone
+  ,                ! Space or SpaceList Name (*)
+  396.213;         ! Surface Area {m2}
+
+! ----------------------- InternalMass - Walls -----------------------
+
+InternalMass,
+  Z01_S01_E08 Furniture, ! Name
+  C10_Tabique_PYL_100, ! Construction name
+  Z01_Grupo,       ! Zone
+  ,                ! Space or SpaceList Name (*)
+  235.259;         ! Surface Area {m2}
+
+InternalMass,
+  Z01_S01_E18 Furniture, ! Name
+  C06_T3_tabique_acustico_PYL, ! Construction name
+  Z01_Grupo,       ! Zone
+  ,                ! Space or SpaceList Name (*)
+  290.452;         ! Surface Area {m2}
+
+! -------------------------------- DHW --------------------------------
+
+WaterUse:Equipment,
+  Z01_Grupo DHW,   ! Name
+  General,         ! End-Use Subcategory
+  0,               ! Peak Flow Rate
+  Sched2_flow_rate_fraction, ! Flow Rate Fraction Schedule Name
+  Sched3_hot_water_supply_temperature, ! Target Temperature Schedule Name
+  Sched3_hot_water_supply_temperature; ! Hot Water Supply Temperature Schedule Name
+
+! ---------------------------- Thermostat ----------------------------
+
+ZoneControl:Thermostat,
+  Thermostat_Z01_Grupo, ! Name
+  Z01_Grupo,       ! Zone Name
+  Thermostat_Z01_Grupo Type Schedule, ! Control Type Schedule
+  ThermostatSetpoint:DualSetpoint, ! Control Object Type (*)
+  Thermostat_Z01_Grupo Setpoint; ! Control Type Schedule
+
+ThermostatSetpoint:DualSetpoint,
+  Thermostat_Z01_Grupo Setpoint, ! Name
+  Sched0_cte,      ! Heating Setpoint Temperature Schedule Name
+  Sched1_cte;      ! Cooling Setpoint Temperature Schedule Name
+
+Schedule:Constant,
+  Thermostat_Z01_Grupo Type Schedule, ! Name
+  Control Type,    ! Type
+  4;               ! Value
+
+ZoneHVAC:IdealLoadsAirSystem,
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem, ! Name
+  ,                ! Availability Schedule Name (*)
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem Air Supply Node, ! Zone Supply Air Node Name
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem Air Return Node, ! Zone Exhaust Air Node Name
+  ,                ! System Inlet Air Node Name (*)
+  50,              ! Maximum Heating Supply Air Temperature
+  13,              ! Minimum Cooling Supply Air Temperature
+  0.0156,          ! Maximum Heating Supply Air Humidity Ratio
+  0.0077,          ! Minimum Cooling Supply Air Humidity Ratio
+  NoLimit,         ! Heating Limit
+  ,                ! Maximum Heating Air Flow Rate (*)
+  ,                ! Maximum Sensible Heating Capacity
+  NoLimit,         ! Cooling Limit
+  ,                ! Maximum Cooling Air Flow Rate (*)
+  ,                ! Maximum Total Cooling Capacity
+  ,                ! Heating Availability Schedule Name
+  ,                ! Cooling Availability Schedule Name
+  ConstantSensibleHeatRatio, ! Dehumidification Control Type (*)
+  0.7,             ! Cooling Sensible Heat Ratio
+  None,            ! Humidification Control Type (*)
+  ,                ! Design Specification Outdoor Air Object Name (*)
+  ,                ! Outdoor Air Inlet Node Name (*)
+  None,            ! Demand Controlled Ventilation Type (*)
+  NoEconomizer,    ! Outdoor Air Economizer Type (*)
+  None,            ! Heat Recovery Type (*)
+  0,               ! Sensible Heat Recovery Effectiveness
+  0;               ! Latent Heat Recovery Effectiveness
+
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,
+  Z01_Grupo_UT0,   ! Name
+  ,                ! Availability Schedule Name (*)
+  Z01_Grupo_UT0 Air Terminal Inlet, ! Air Inlet Node Name
+  Z01_Grupo_UT0 Air Supply Node, ! Air Outlet Node Name
+  autosize,        ! Maximum Air Flow Rate (*)
+  Z01_Grupo DSOA,  ! Design Specification Outdoor Air Object Name
+  ;                ! Per Person Ventilation Rate Mode (*)
+
+ZoneHVAC:AirDistributionUnit,
+  Z01_Grupo_UT0 ADU, ! Name
+  Z01_Grupo_UT0 Air Supply Node, ! Air Distribution Unit Outlet Node Name
+  AirTerminal:SingleDuct:ConstantVolume:NoReheat, ! Air Terminal Object Type
+  Z01_Grupo_UT0,   ! Air Terminal Name
+  ,                ! Nominal Upstream Leakage Fraction (*)
+  ,                ! Constant Downstream Leakage Fraction (*)
+  ;                ! Design Specification Air Terminal Sizing Object Name (*)
+
+Sizing:System,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo, ! Name
+  VentilationRequirement, ! Type of Load to Size On (*)
+  autosize,        ! Design Outdoor Air Flow Rate (*)
+  1,               ! Central Heating Maximum System Air Flow Ratio (*)
+  2,               ! Preheat Design Temperature (*)
+  0.008,           ! Preheat Design Humidity Ratio (*)
+  11,              ! Precool Design Temperature (*)
+  0.008,           ! Precool Design Humidity Ratio {kg-H2O/kg-air} (*)
+  21,              ! Central Cooling Design Supply Air Temperature {C} (*)
+  20,              ! Central Heating Design Supply Air Temperature {C} (*)
+  NonCoincident,   ! Type of Zone Sum to Use (*)
+  Yes,             ! 100% Outdoor Air in Cooling (*)
+  Yes,             ! 100% Outdoor Air in Heating (*)
+  0.0125,          ! Central Cooling Design Supply Air Humidity Ratio {kg-H2O/kg-air}
+  0.003,           ! Central Heating Design Supply Air Humidity Ratio {kg-H2O/kg-air}
+  DesignDay,       ! Cooling Supply Air Flow Rate Method (*)
+  0,               ! Cooling Supply Air Flow Rate {m3/s} (*)
+  ,                ! Cooling Supply Air Flow Rate Per Floor Area {m3/s-m2} (*)
+  ,                ! Cooling Fraction of Autosized Cooling Supply Air Flow Rate (*)
+  ,                ! Cooling Supply Air Flow Rate Per Unit Cooling Capacity {m3/s-W} (*)
+  DesignDay,       ! Heating Supply Air Flow Rate Method (*)
+  0,               ! Heating Supply Air Flow Rate {m3/s} (*)
+  ,                ! Heating Supply Air Flow Rate Per Floor Area {m3/s-m2} (*)
+  ,                ! Heating Fraction of Autosized Heating Supply Air Flow Rate (*)
+  ,                ! Heating Fraction of Autosized Cooling Supply Air Flow Rate (*)
+  ,                ! Heating Supply Air Flow Rate Per Unit Heating Capacity {m3/s-W} (*)
+  ZoneSum,         ! System Outdoor Air Method (*)
+  1,               ! Zone Maximum Outdoor Air Fraction (*)
+  CoolingDesignCapacity, ! Cooling Design Capacity Method (*)
+  autosize,        ! Cooling Design Capacity {W} (*)
+  ,                ! Cooling Design Capacity Per Floor Area {W/m2} (*)
+  ,                ! Fraction of Autosized Cooling Design Capacity (*)
+  HeatingDesignCapacity, ! Heating Design Capacity Method (*)
+  autosize,        ! Heating Design Capacity {W} (*)
+  ,                ! Heating Design Capacity Per Floor Area {W/m2} (*)
+  ,                ! Fraction of Autosized Heating Design Capacity (*)
+  OnOff;           ! Central Cooling Capacity Control Method (*)
+
+AirLoopHVAC,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo, ! Name
+  ,                ! Controller List Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager List, ! Availability Manager List Name
+  autosize,        ! Design Supply Air Flow Rate {m3/s} (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Branch List, ! Branch List Name
+  ,                ! Connector List Name (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Air Loop Inlet, ! Supply Side Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Air Outlet, ! Demand Side Outlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Path Inlet, ! Demand Side Inlet Node Names
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet, ! Supply Side Outlet Node Names
+  1;               ! Design Return Air Flow Fraction of Supply Air Flow (*)
+
+AvailabilityManagerAssignmentList,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager List, ! Name
+  AvailabilityManager:Scheduled, ! Availability Manager Object Type (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager; ! Availability Manager Name
+
+AvailabilityManager:Scheduled,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager Sched; ! Availability Manager Name
+
+Schedule:Compact,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Availability Manager Sched, ! Name
+  Temperature,     ! Type
+  Through: 12/31,  !  (*)
+  For:AllDays,     !  (*)
+  Until: 24:00,    !  (*)
+  1;               ! Value
+
+BranchList,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Branch List, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Branch; ! Branch Name
+
+Branch,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Branch, ! Name
+  ,                ! Pressure Drop Curve Name
+  AirLoopHVAC:OutdoorAirSystem, ! Component Object Type
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System, ! Component Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Air Loop Inlet, ! Component Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Component Outlet Node Name
+  Fan:VariableVolume, ! Component Object Type
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan, ! Component Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Component Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet; ! Component Outlet Node Name
+
+AirLoopHVAC:SupplyPath,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Path, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Path Inlet, ! Supply Air Path Inlet Node Name
+  AirLoopHVAC:ZoneSplitter, ! Component Object Type (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Zone Splitter; ! Component Name
+
+AirLoopHVAC:ZoneSplitter,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Zone Splitter, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Path Inlet, ! Inlet Node Name
+  Z01_Grupo_UT0 Air Terminal Inlet; ! Outlet Node Name
+
+AirLoopHVAC:ReturnPath,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Path, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Air Outlet, ! Return Air Path Outlet Node Name
+  AirLoopHVAC:ZoneMixer, ! Component Object Type (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Zone Mixer; ! Component Name
+
+AirLoopHVAC:ZoneMixer,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Zone Mixer, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Air Outlet, ! Outlet Node Name
+  Z01_Grupo Zone Return Outlet Node; ! Inlet Node Name
+
+Fan:VariableVolume,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan, ! Name
+  ,                ! Availability Schedule Name (*)
+  0.7,             ! Fan Efficiency
+  0,               ! Pressure Rise {Pa}
+  autosize,        ! Maximum Flow Rate {m3/s}
+  Fraction,        ! Fan Minimum Flow Rate Input Method For Fan Power (*)
+  0,               ! Minimum Flow Fraction For Fan Power
+  ,                ! Minimum Air Flow Rate For Fan Power {m3/s} (*)
+  1,               ! Motor Efficiency
+  0,               ! Motor in Airstream Fraction
+  0,               ! Fan Power Coefficient 1
+  1,               ! Fan Power Coefficient 2
+  0,               ! Fan Power Coefficient 3
+  0,               ! Fan Power Coefficient 4
+  0,               ! Fan Power Coefficient 5
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Comp Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet; ! Comp Outlet Node Name
+
+AirLoopHVAC:OutdoorAirSystem,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System Controller List, ! Controller List Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System Equipment List; ! Outdoor Air Equipment List Name
+
+AirLoopHVAC:ControllerList,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System Controller List, ! Name
+  Controller:OutdoorAir, ! Controller Object Type (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA Controller; ! Controller Name
+
+Controller:OutdoorAir,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA Controller, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Relief Air Outlet, ! Relief Air Outlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Air Loop Inlet, ! Return Air Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Mixed Air Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Outdoor Air Inlet, ! Actuator Node Name
+  autosize,        ! Minimum Outdoor Air Flow Rate {m3/s} (*)
+  autosize,        ! Maximum Outdoor Air Flow Rate {m3/s} (*)
+  DifferentialDryBulb, ! Economizer Control Type
+  MinimumFlowWithBypass, ! Economizer Control Action Type
+  ,                ! Economizer Maximum Limit Dry-Bulb Temperature {C} (*)
+  ,                ! Economizer Maximum Limit Enthalpy {J/kg}
+  ,                ! Economizer Maximum Limit Dewpoint Temperature (C)
+  ,                ! Electronic Enthalpy Limit Curve Name (*)
+  10,              ! Economizer Minimum Limit Dry-Bulb Temperature {C}
+  LockoutWithHeating, ! Lockout Type
+  FixedMinimum,    ! Minimum Limit Type
+  ,                ! Minimum Outdoor Air Schedule Name (*)
+  ,                ! Minimum Fraction of Outdoor Air Schedule Name (*)
+  ,                ! Maximum Fraction of Outdoor Air Schedule Name (*)
+  ;                ! Mechanical Ventilation Controller Name (*)
+
+OutdoorAir:NodeList,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Outdoor Air Inlet; ! Name
+
+AirLoopHVAC:OutdoorAirSystem:EquipmentList,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA System Equipment List, ! Name
+  HeatExchanger:AirToAir:SensibleAndLatent, ! Component Object Type
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery, ! Component Name
+  OutdoorAir:Mixer, ! Component Object Type
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA Mixing Box, ! Component Name
+  Fan:VariableVolume, ! Component Object Type
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Fan; ! Component Name
+
+HeatExchanger:AirToAir:SensibleAndLatent,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery, ! Name
+  ,                ! Availability Schedule Name (*)
+  autosize,        ! Nominal supply air flow rate {m3/s}
+  0.75,            ! Sensible Effectiveness at 100% Heating Air Flow
+  0,               ! Latent Effectiveness at 100% Heating Air Flow (*)
+  0.75,            ! Sensible Effectiveness at 75% Heating Air Flow
+  0,               ! Latent Effectiveness at 75% Heating Air Flow (*)
+  0.75,            ! Sensible Effectiveness at 100% Cooling Air Flow
+  0,               ! Latent Effectiveness at 100% Cooling Air Flow (*)
+  0.75,            ! Sensible Effectiveness at 75% Cooling Air Flow
+  0,               ! Latent Effectiveness at 75% Cooling Air Flow (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Outdoor Air Inlet, ! Supply Air Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery Supply Outlet, ! Supply Air Outlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Relief Air Outlet, ! Exhaust Air Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery Relief Outlet, ! Exhaust Air Outlet Node Name
+  0,               ! Nominal electric power {W}
+  No,              ! Supply Air Outlet Temperature Control
+  Plate,           ! Heat Exchanger Type
+  None,            ! Frost Control Type
+  1.7,             ! Threshold Temperature
+  0.083,           ! Initial Defrost Time Fraction
+  0.012,           ! Rate of Defrost Time Fraction Increase
+  Yes;             ! Economizer Lockout
+
+SetpointManager:SystemNodeReset:Temperature,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Temp Manager, ! Name
+  Temperature,     ! Control Variable (*)
+  30,              ! Setpoint at Low Reference Temperature {C} (*)
+  10,              ! Setpoint at High Reference Temperature {C} (*)
+  22,              ! Low Reference Temperature {C} (*)
+  23,              ! High Reference Temperature {C} (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Air Loop Inlet, ! Reference Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet; ! Setpoint Node or NodeList Name
+
+SetpointManager:MixedAir,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery Economizer Temp Manager, ! Name
+  Temperature,     ! Control Variable (*)
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet, ! Reference Setpoint Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Fan Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan Outlet, ! Fan Outlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet; ! Setpoint Node or NodeList Name
+
+OutdoorAir:Mixer,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo OA Mixing Box, ! Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Mixed Air Outlet, ! Mixed Air Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery Supply Outlet, ! Outdoor Air Stream Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Relief Air Outlet, ! Relief Air Stream Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Air Loop Inlet; ! Return Air Stream Node Name
+
+Fan:VariableVolume,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Fan, ! Name
+  ,                ! Availability Schedule Name
+  0.7,             ! Fan Efficiency
+  0,               ! Pressure Rise {Pa}
+  autosize,        ! Maximum Flow Rate {m3/s}
+  Fraction,        ! Fan Power Minimum Flow Rate Input Method (*)
+  0,               ! Fan Power Minimum Flow Fraction
+  ,                ! Fan Power Minimum Air Flow Rate {m3/s}
+  1,               ! Motor Efficiency
+  0,               ! Motor in Airstream Fraction
+  0,               ! Fan Power Coefficient 1
+  1,               ! Fan Power Coefficient 2
+  0,               ! Fan Power Coefficient 3
+  0,               ! Fan Power Coefficient 4
+  0,               ! Fan Power Coefficient 5
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Heat Recovery Relief Outlet, ! Air Inlet Node Name
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Fan Outlet; ! Air Outlet Node Name
+
+Sizing:Zone,
+  Z01_Grupo,       ! Name
+  SupplyAirTemperature, ! Zone Cooling Design Supply Air Temperature Input Method
+  13,              ! Zone Cooling Design Supply Air Temperature
+  11,              ! Zone Cooling Design Supply Air Temperature Difference
+  SupplyAirTemperature, ! Zone Heating Design Supply Air Temperature Input Method
+  50,              ! Zone Heating Design Supply Air Temperature
+  30,              ! Zone Heating Design Supply Air Temperature Difference
+  0.0077,          ! Zone Cooling Design Supply Air Humidity Ratio (*)
+  0.0156,          ! Zone Heating Design Supply Air Humidity Ratio (*)
+  Z01_Grupo DSOA,  ! Design Specification Outdoor Air Object Name
+  1,               ! Zone Heating Sizing Factor
+  1,               ! Zone Cooling Sizing Factor
+  DesignDay,       ! Cooling Design Air Flow Method
+  0,               ! Cooling Design Air Flow Rate
+  ,                ! Cooling Minimum Air Flow per Zone Floor Area (*)
+  ,                ! Cooling Minimum Air Flow (*)
+  0,               ! Cooling Minimum Air Flow Fraction (*)
+  DesignDay,       ! Heating Design Air Flow Method
+  0,               ! Heating Design Air Flow Rate
+  ,                ! Heating Maximum Air Flow per Zone Floor Area (*)
+  ,                ! Heating Maximum Air Flow (*)
+  0,               ! Heating Maximum Air Flow Fraction (*)
+  Z01_Grupo DSZAD, ! Design Specification Zone Air Distribution Object Name
+  No,              ! Account for Dedicated Outdoor Air System (*)
+  NeutralSupplyAir, ! Dedicated Outdoor Air System Control Strategy (*)
+  autosize,        ! Dedicated Outdoor Air Low Setpoint Temperature for Design (*)
+  autosize;        ! Dedicated Outdoor Air High Setpoint Temperature for Design (*)
+
+DesignSpecification:OutdoorAir,
+  Z01_Grupo DSOA,  ! Name
+  Flow/Zone,       ! Outdoor Air Method (*)
+  ,                ! Outdoor Air Flow per Person (*)
+  ,                ! Outdoor Air Flow per Zone Floor Area (*)
+  2.47389,         ! Outdoor Air Flow per Zone
+  0,               ! Outdoor Air Flow Air Changes per Hour
+  Sched5;          ! Outdoor Air Schedule Name
+
+DesignSpecification:ZoneAirDistribution,
+  Z01_Grupo DSZAD, ! Name
+  1,               ! Zone Air Distribution Effectiveness in Cooling Mode (*)
+  1;               ! Zone Air Distribution Effectiveness in Heating Mode (*)
+
+ZoneHVAC:EquipmentList,
+  Z01_Grupo Equipment List, ! Name
+  SequentialLoad,  ! Load Distribution Scheme (*)
+  ZoneHVAC:IdealLoadsAirSystem, ! Zone Equipment Object Type
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem, ! Zone Equipment Name
+  2,               ! Zone Equipment Cooling Sequence
+  2,               ! Zone Equipment Heating or No-Load Sequence
+  ,                ! Zone Equipment Sequential Cooling Fraction Schedule Name (*)
+  ,                ! Zone Equipment Sequential Heating Fraction Schedule Name (*)
+  ZoneHVAC:AirDistributionUnit, ! Zone Equipment Object Type
+  Z01_Grupo_UT0 ADU, ! Zone Equipment Name
+  1,               ! Zone Equipment Cooling Sequence
+  1,               ! Zone Equipment Heating or No-Load Sequence
+  ,                ! Zone Equipment Sequential Cooling Fraction Schedule Name (*)
+  ;                ! Zone Equipment Sequential Heating Fraction Schedule Name (*)
+
+ZoneHVAC:EquipmentConnections,
+  Z01_Grupo,       ! Name
+  Z01_Grupo Equipment List, ! Zone Conditioning Equipment List Name
+  Z01_Grupo Air Inlet Node List, ! Zone Air Inlet Node or NodeList Name
+  Z01_Grupo Air Exhaust Node List, ! Zone Air Exhaust Node or NodeList Name
+  Z01_Grupo Zone Air Node, ! Zone Air Node Name
+  Z01_Grupo Zone Return Outlet Node; ! Zone Return Air Node Name
+
+NodeList,
+  Z01_Grupo Air Inlet Node List, ! Name
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem Air Supply Node, ! Node Name
+  Z01_Grupo_UT0 Air Supply Node; ! Node Name
+
+NodeList,
+  Z01_Grupo Air Exhaust Node List, ! Name
+  Z01_Grupo-UT2_Zone1_IdealLoadsAirSystem Air Return Node; ! Node Name
+
+WindowShadingControl,
+  WSC_CTRL_1_1,    ! Name
+  Z01_Grupo,       ! Name
+  ,                ! Shading Control Sequence Number
+  InteriorShade,   ! Shading Type
+  ,                ! Construction with Shading Name
+  OnIfScheduleAllows, ! Shading Control Type
+  Sched4_acc_resid, ! Schedule Name
+  ,                ! Setpoint {W/m2, W or deg C}
+  Yes,             ! Shading Control Is Scheduled
+  ,                ! Glare Control Is Active (*)
+  WSC_MAT_1,       ! Shading Device Material Name
+  ,                ! Type of Slat Angle Control for Blinds (*)
+  ,                ! Slat Angle Schedule Name (*)
+  ,                ! Setpoint 2 (*)
+  ,                ! Daylighting Control Object Name (*)
+  Sequential,      ! Multiple Surface Control Type (*)
+  Z01_S04_E03_G1,  ! Fenestration Surface Name
+  Z01_S03_E03_G1,  ! Fenestration Surface Name
+  Z01_S05_E06_G1,  ! Fenestration Surface Name
+  Z01_S06_E03_G1,  ! Fenestration Surface Name
+  Z01_S07_E16_G1,  ! Fenestration Surface Name
+  Z01_S07_E16_G2,  ! Fenestration Surface Name
+  Z01_S07_E17_G1,  ! Fenestration Surface Name
+  Z01_S07_E17_G2,  ! Fenestration Surface Name
+  Z01_S07_E17_G3;  ! Fenestration Surface Name
+
+! -------------------- ZONE: Z02_Locales_tecnicos --------------------
+! [ZONE=Z02_Locales tecnicos]
+! [SURFACES=5]
+! [THERMAL BRIDGES=3]
+
+Zone,
+  Z02_Locales_tecnicos, ! Name
+  0,               ! Direction of Relative North {deg}
+  0,               ! X Origin {m}
+  0,               ! Y Origin {m}
+  0,               ! Z Origin {m}
+  1,               ! Type
+  1,               ! Multiplier
+  3.1,             ! Ceiling Height {m}
+  51.56,           ! Volume {m3}
+  16.632;          ! Floor Area {m2}
+
+! ----------------------------- Surfaces -----------------------------
+
+BuildingSurface:Detailed,
+  Z02_S01_E01,     ! Name
+  Floor,           ! Surface Type
+  C05_Solera_hormigon_sin_aisl (Inv), ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Ground,          ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  1,               ! View Factor to Ground to Ground
+  6,               ! NVertex [AREA=16.94]
+  -16.1881, 10.785, 0,
+  -11.8526, 10.785, 0,
+  -11.8525, 9.21803, 0,
+  -12.6085, 9.21803, 0,
+  -12.6065, 5.63803, 0,
+  -14.7625, 5.08403, 0;
+
+BuildingSurface:Detailed,
+  Z02_S01_E03,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=18.22]
+  -16.3965, 10.7329, 0,
+  -14.9712, 5.03165, 0,
+  -14.9712, 5.03165, 3.1,
+  -16.3965, 10.7329, 3.1;
+
+FenestrationSurface:Detailed,
+  Z02_S02_E03_G1,  ! Name
+  Window,          ! Surface Type
+  H09_Window,      ! Construction Name
+  Z02_S01_E03,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=0.40]
+  -15.3715, 7.07614, 1.9,
+  -15.1775, 6.30002, 1.9,
+  -15.1775, 6.30002, 2.4,
+  -15.3715, 7.07614, 2.4;
+
+BuildingSurface:Detailed,
+  Z02_S01_E04,     ! Name
+  Wall,            ! Surface Type
+  C02_Fachada_enfoscado_bloque, ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  SunExposed,      ! Sun Exposure
+  WindExposed,     ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=13.44]
+  -11.8526, 11, 0,
+  -16.1879, 11, 0,
+  -16.1879, 11, 3.1,
+  -11.8526, 11, 3.1;
+
+FenestrationSurface:Detailed,
+  Z02_S01_E04_G1,  ! Name
+  Door,            ! Surface Type
+  H02_Door,        ! Construction Name
+  Z02_S01_E04,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=1.89]
+  -14.8935, 10.8925, 0,
+  -15.7935, 10.8925, 0,
+  -15.7935, 10.8925, 2.1,
+  -14.8935, 10.8925, 2.1;
+
+FenestrationSurface:Detailed,
+  Z02_S01_E04_G2,  ! Name
+  Door,            ! Surface Type
+  H04_Opening,     ! Construction Name
+  Z02_S01_E04,     ! Building Surface Name
+  ,                ! Outside Boundary Condition Object
+  0.5,             ! View Factor to Ground
+  ,                ! WindowFrameAndDivider Name
+  1,               ! Multiplier
+  4,               ! NVertex [AREA=0.24]
+  -13.7935, 10.8925, 2.3,
+  -14.3935, 10.8925, 2.3,
+  -14.3935, 10.8925, 2.7,
+  -13.7935, 10.8925, 2.7;
+
+BuildingSurface:Detailed,
+  Z02_S02_E05,     ! Name
+  Wall,            ! Surface Type
+  C10_Tabique_PYL_100, ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Adiabatic,       ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0,               ! View Factor to Ground to Ground
+  4,               ! NVertex [AREA=6.90]
+  -14.7627, 5.08375, 0,
+  -12.6068, 5.63781, 0,
+  -12.6068, 5.63781, 3.1,
+  -14.7627, 5.08375, 3.1;
+
+! -------------------------- Thermal Bridges --------------------------
+
+BuildingSurface:Detailed,
+  Z02_S01_TB03 FS, ! Name
+  Wall,            ! Surface Type
+  C07_TBW_0_45U_,  ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -7.59958,
+  0, 0, -7.89958,
+  10.1091, 0, -7.89958,
+  10.1091, 0, -7.59958;
+
+BuildingSurface:Detailed,
+  Z02_S01_TB04 FF, ! Name
+  Wall,            ! Surface Type
+  C08_TBW_0_4888U_, ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -8.59958,
+  0, 0, -8.89958,
+  10.1091, 0, -8.89958,
+  10.1091, 0, -8.59958;
+
+BuildingSurface:Detailed,
+  Z02_S02_E03_G1_TB1_Inferior V, ! Name
+  Wall,            ! Surface Type
+  C07_TBW_0_45U_,  ! Construction Name
+  Z02_Locales_tecnicos, ! Zone Name
+  ,                ! Space Name (*)
+  Outdoors,        ! Outside Boundary Condition
+  ,                ! Outside Boundary Condition Object
+  NoSun,           ! Sun Exposure
+  NoWind,          ! Wind Exposure
+  0.5,             ! View Factor to Ground to Ground
+  4,
+  0, 0, -9.59958,
+  0, 0, -9.89958,
+  2.6, 0, -9.89958,
+  2.6, 0, -9.59958;
+
+! -------------------------- Internal Gains --------------------------
+
+ZoneVentilation:DesignFlowRate,
+  Z02_Locales_tecnicos_IG1 Ventil, ! Name
+  Z02_Locales_tecnicos, ! Zone or ZoneList Name
+  Sched2_flow_rate_fraction, ! Schedule Name
+  Flow/Zone,       ! Design Flow Rate Calculation Method
+  0.0332646,       ! Design Flow Rate {m3/s}
+  ,                ! Flow Rate per Zone Floor Area {m3/s-m2} (*)
+  ,                ! Flow Rate per Person {m3/s-person} (*)
+  0,               ! Air Changes Per Hour
+  Natural,         ! Ventilation Type
+  0,               ! Fan Pressure Rise {Pa}
+  0.7,             ! Fan Total Efficiency
+  1,               ! Constant Term Coefficient (*)
+  0,               ! Temperature Term Coefficient (*)
+  0,               ! Velocity Term Coefficient (*)
+  0,               ! Velocity Squared Term Coefficient (*)
+  -50,             ! Minimum Indoor Temperature {C} (*)
+  ,                ! Minimum Indoor Temperature Schedule Name (*)
+  100,             ! Maximum Indoor Temperature {C} (*)
+  ,                ! Maximum Indoor Temperature Schedule Name (*)
+  -50,             ! Delta Temperature {deltaC} (*)
+  ,                ! Delta Temperature Schedule Name (*)
+  -50,             ! Minimum Outdoor Temperature {C} (*)
+  ,                ! Minimum Outdoor Temperature Schedule Name (*)
+  100,             ! Maximum Outdoor Temperature {C} (*)
+  ,                ! Maximum Outdoor Temperature Schedule Name (*)
+  40;              ! Maximum Wind Speed {m/s} (*)
+
+ZoneAirBalance:OutdoorAir,
+  Z02_Locales_tecnicos Balance, ! Name
+  Z02_Locales_tecnicos, ! Zone Name
+  Quadrature,      ! Air Balance Method (*)
+  0,               ! Induced Outdoor Air Due to Unbalanced Duct Leakage (*)
+  Sched2_flow_rate_fraction; ! Induced Outdoor Air Schedule Name
+
+! ----------------------- InternalMass - Walls -----------------------
+
+InternalMass,
+  Z02_S01_E05 Furniture, ! Name
+  C10_Tabique_PYL_100, ! Construction name
+  Z02_Locales_tecnicos, ! Zone
+  ,                ! Space or SpaceList Name (*)
+  18.6992;         ! Surface Area {m2}
+
+! ---------------------------- Thermostat ----------------------------
+
+WindowShadingControl,
+  WSC_CTRL_2_1,    ! Name
+  Z02_Locales_tecnicos, ! Name
+  ,                ! Shading Control Sequence Number
+  InteriorShade,   ! Shading Type
+  ,                ! Construction with Shading Name
+  OnIfScheduleAllows, ! Shading Control Type
+  Sched4_acc_resid, ! Schedule Name
+  ,                ! Setpoint {W/m2, W or deg C}
+  Yes,             ! Shading Control Is Scheduled
+  ,                ! Glare Control Is Active (*)
+  WSC_MAT_1,       ! Shading Device Material Name
+  ,                ! Type of Slat Angle Control for Blinds (*)
+  ,                ! Slat Angle Schedule Name (*)
+  ,                ! Setpoint 2 (*)
+  ,                ! Daylighting Control Object Name (*)
+  Sequential,      ! Multiple Surface Control Type (*)
+  Z02_S02_E03_G1;  ! Fenestration Surface Name
+
+! ========================= BUILDING SHADOWS =========================
+
+Shading:Building:Detailed,
+  SHDW_B_01-1,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=5.86]
+  -10.804, 1.3685, -0.3,
+  -11.748, 5.1, -0.3,
+  -13.7639, 0.645553, -0.3;
+
+Shading:Building:Detailed,
+  SHDW_B_01-2,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.02]
+  -11.748, 5.1, -0.3,
+  -11.688, 5.1, -0.3,
+  -11.8496, 5.729, -0.3;
+
+Shading:Building:Detailed,
+  SHDW_B_01-3,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=6.75]
+  -11.748, 5.1, -0.3,
+  -14.8425, 4.9602, -0.3,
+  -13.7639, 0.645553, -0.3;
+
+Shading:Building:Detailed,
+  SHDW_B_01-4,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.21]
+  -12.4765, 5.568, -0.3,
+  -11.748, 5.1, -0.3,
+  -11.8496, 5.729, -0.3;
+
+Shading:Building:Detailed,
+  SHDW_B_01-5,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.78]
+  -12.4765, 5.568, -0.3,
+  -14.8425, 4.9602, -0.3,
+  -11.748, 5.1, -0.3;
+
+Shading:Building:Detailed,
+  SHDW_B_02-1,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=5.86]
+  -10.804, 1.3685, 0,
+  -11.748, 5.1, 0,
+  -13.7639, 0.645553, 0;
+
+Shading:Building:Detailed,
+  SHDW_B_02-2,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.02]
+  -11.748, 5.1, 0,
+  -11.688, 5.1, 0,
+  -11.8496, 5.729, 0;
+
+Shading:Building:Detailed,
+  SHDW_B_02-3,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=6.75]
+  -11.748, 5.1, 0,
+  -14.8425, 4.9602, 0,
+  -13.7639, 0.645553, 0;
+
+Shading:Building:Detailed,
+  SHDW_B_02-4,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.21]
+  -12.4765, 5.568, 0,
+  -11.748, 5.1, 0,
+  -11.8496, 5.729, 0;
+
+Shading:Building:Detailed,
+  SHDW_B_02-5,     ! Name
+  ,                ! TransSchedShadowSurf (*)
+  3,               ! NVertex [AREA=0.78]
+  -12.4765, 5.568, 0,
+  -14.8425, 4.9602, 0,
+  -11.748, 5.1, 0;
+
+! ========================== REMOTE SHADOWS ==========================
+
+! ======================== SYSTEMS - TEMPLATES ========================
+
+! -------------------------- Terminal Units --------------------------
+
+! ------------------------------ Systems ------------------------------
+
+! =================================  =================================
+
+! ======================= GAP - MATERIAL GLASS =======================
+
+Material:NoMass,
+  V04_Puerta_acero_aislada_1_0 (10mm), ! Name
+  Rough,           ! Roughness (*)
+  0.33,            ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material:NoMass,
+  V03_P4_chapa_acero_sala_bomb (10mm), ! Name
+  Rough,           ! Roughness (*)
+  0.00241379,      ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material:NoMass,
+  V02_P3_madera_hidrofuga_ACS (10mm), ! Name
+  Rough,           ! Roughness (*)
+  0.33,            ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material:NoMass,
+  V01_Opening (1mm), ! Name
+  VerySmooth,      ! Roughness (*)
+  0.0054386,       ! Thermal Resistance {m2-K/W}
+  0.001,           ! Thermal Absorptance (*)
+  0.001,           ! Solar Absorptance
+  0.001;           ! Visible Absorptance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V09_Z01_S01_E11 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V10_Z01_S01_E12 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V08_V5_1_20x1_00 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V07_V4_1_20x0_60 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V06_V2_0_80x0_50 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+WindowMaterial:SimpleGlazingSystem,
+  V05_V1_1_50x1_00 (10mm), ! Name
+  2.3,             ! U-Factor
+  0.55,            ! Solar Heat Gain Coefficient
+  ;                ! Visible Transmittance (*)
+
+! ======================= GAP - MATERIAL FRAME =======================
+
+! ========================= GAP - CONSTRUCION =========================
+
+Construction,
+  H01_Door,        ! Name
+  V04_Puerta_acero_aislada_1_0 (10mm); ! Outside Layer
+
+Construction,
+  H02_Door,        ! Name
+  V03_P4_chapa_acero_sala_bomb (10mm); ! Outside Layer
+
+Construction,
+  H03_Door,        ! Name
+  V02_P3_madera_hidrofuga_ACS (10mm); ! Outside Layer
+
+Construction,
+  H04_Opening,     ! Name
+  V01_Opening (1mm); ! Outside Layer
+
+Construction,
+  H05_Window,      ! Name
+  V09_Z01_S01_E11 (10mm); ! Outside Layer
+
+Construction,
+  H06_Window,      ! Name
+  V10_Z01_S01_E12 (10mm); ! Outside Layer
+
+Construction,
+  H07_Window,      ! Name
+  V08_V5_1_20x1_00 (10mm); ! Outside Layer
+
+Construction,
+  H08_Window,      ! Name
+  V07_V4_1_20x0_60 (10mm); ! Outside Layer
+
+Construction,
+  H09_Window,      ! Name
+  V06_V2_0_80x0_50 (10mm); ! Outside Layer
+
+Construction,
+  H10_Window,      ! Name
+  V05_V1_1_50x1_00 (10mm); ! Outside Layer
+
+! ========================== WALL - MATERIAL ==========================
+
+Material,
+  M09_Panel_sandwich_nucleo_PU (50mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.05,            ! Thickness {m}
+  0.0229991,       ! Conductivity {W/m-K}
+  40,              ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M03_Enfoscado_mortero_15_mm (15mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.015,           ! Thickness {m}
+  1.3,             ! Conductivity {W/m-K}
+  1900,            ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M02_Bloque_hormigon_celular (200mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.2,             ! Thickness {m}
+  0.13,            ! Conductivity {W/m-K}
+  500,             ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M04_Forjado_hormigon_30_cm (300mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.3,             ! Thickness {m}
+  2.3,             ! Conductivity {W/m-K}
+  2400,            ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M07_Mampara_recibidor_doble (100mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.1,             ! Thickness {m}
+  0.351145,        ! Conductivity {W/m-K}
+  2500,            ! Density {kg/m3}
+  750,             ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M05_Hormigon_armado_solera_e (150mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.15,            ! Thickness {m}
+  2.3,             ! Conductivity {W/m-K}
+  2400,            ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material:NoMass,
+  M01_Aislamiento_ficticio (0.6), ! Name
+  Rough,           ! Roughness (*)
+  2.2306,          ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material,
+  M11_Placa_yeso_laminado_2x15 (30mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.03,            ! Thickness {m}
+  0.25,            ! Conductivity {W/m-K}
+  825,             ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M06_Lana_mineral_70_mm (70mm), ! Name
+  Rough,           ! Roughness (*)
+  0.07,            ! Thickness {m}
+  0.04,            ! Conductivity {W/m-K}
+  40,              ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0,               ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material:NoMass,
+  M12_TBW_0_45U_ (0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.45,            ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material:NoMass,
+  M13_TBW_0_4888U_ (0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.488805,        ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material:NoMass,
+  M14_TBW_1_522U_ (0.6), ! Name
+  Rough,           ! Roughness (*)
+  1.522,           ! Thermal Resistance {m2-K/W}
+  0.65,            ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.65;            ! Visible Absorptance (*)
+
+Material,
+  M10_Placa_yeso_laminado_15 (15mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.015,           ! Thickness {m}
+  0.25,            ! Conductivity {W/m-K}
+  825,             ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+Material,
+  M08_Panel_sandwich_lana_mine (50mm 0.6), ! Name
+  Rough,           ! Roughness (*)
+  0.05,            ! Thickness {m}
+  0.04,            ! Conductivity {W/m-K}
+  100,             ! Density {kg/m3}
+  1000,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance
+  0.6;             ! Visible Absorptance (*)
+
+! ======================== WALL - CONSTRUCTION ========================
+
+Construction,
+  C05_Solera_hormigon_sin_aisl (Inv), ! Name
+  M01_Aislamiento_ficticio (0.6), ! Outside Layer
+  M05_Hormigon_armado_solera_e (150mm 0.6);
+
+Construction,
+  C03_Forjado_bloque_interior, ! Name
+  M04_Forjado_hormigon_30_cm (300mm 0.6); ! Outside Layer
+
+Construction,
+  C02_Fachada_enfoscado_bloque, ! Name
+  M03_Enfoscado_mortero_15_mm (15mm 0.6), ! Outside Layer
+  M02_Bloque_hormigon_celular (200mm 0.6);
+
+Construction,
+  C10_Tabique_PYL_100, ! Name
+  M10_Placa_yeso_laminado_15 (15mm 0.6), ! Outside Layer
+  M06_Lana_mineral_70_mm (70mm),
+  M10_Placa_yeso_laminado_15 (15mm 0.6);
+
+Construction,
+  C04_Mampara_recibidor_doble, ! Name
+  M07_Mampara_recibidor_doble (100mm 0.6); ! Outside Layer
+
+Construction,
+  C06_T3_tabique_acustico_PYL, ! Name
+  M11_Placa_yeso_laminado_2x15 (30mm 0.6), ! Outside Layer
+  M06_Lana_mineral_70_mm (70mm),
+  M11_Placa_yeso_laminado_2x15 (30mm 0.6);
+
+Construction,
+  C11_Techo_recibidor_R2_panel, ! Name
+  M08_Panel_sandwich_lana_mine (50mm 0.6); ! Outside Layer
+
+Construction,
+  C01_Cubierta_panel_sandwich, ! Name
+  M09_Panel_sandwich_nucleo_PU (50mm 0.6); ! Outside Layer
+
+Construction,
+  C09_TBW_1_522U_, ! Name
+  M14_TBW_1_522U_ (0.6); ! Outside Layer
+
+Construction,
+  C07_TBW_0_45U_,  ! Name
+  M12_TBW_0_45U_ (0.6); ! Outside Layer
+
+Construction,
+  C08_TBW_0_4888U_, ! Name
+  M13_TBW_0_4888U_ (0.6); ! Outside Layer
+
+! ================= WINDOW SHADING CONTROL - MATERIAL =================
+
+WindowMaterial:Shade,
+  WSC_MAT_1,       ! Name
+  0.7,             ! Solar Transmittance (*)
+  0.299,           ! Solar Reflectance (*)
+  0.7,             ! Visible Transmittance (*)
+  0.299,           ! Visible Reflectance (*)
+  0.9,             ! Thermal Hemispherical Emissivity (*)
+  0,               ! Thermal Transmittance (*)
+  0.005,           ! Thickness {m}
+  0.127843,        ! Conductivity {W/m-K}
+  ,                ! Shade to Glass Distance {m} (*)
+  ,                ! Top Opening Multiplier (*)
+  ,                ! Bottom Opening Multiplier (*)
+  ,                ! Left-Side Opening Multiplier (*)
+  ,                ! Right-Side Opening Multiplier (*)
+  ;                ! Airflow Permeability (*)
+
+! ============================= FURNITURE =============================
+
+Material,
+  FURNIT_Material, ! Name
+  MediumSmooth,    ! Roughness (*)
+  0.05,            ! Thickness {m}
+  0.18,            ! Conductivity {W/m-K}
+  600,             ! Density {kg/m3}
+  1200,            ! Specific Heat {J/kg-K}
+  0.9,             ! Thermal Absorptance (*)
+  0.6,             ! Solar Absorptance (*)
+  0.6;             ! Visible Absorptance (*)
+
+Construction,
+  FURNIT_InternalMass, ! Name
+  FURNIT_Material;
+
+! ============================= SCHEDULES =============================
+
+! ------------------------------- Type -------------------------------
+
+ScheduleTypeLimits,
+  Activity,        ! Name
+  0,               ! Lower Limit Value (*)
+  ,                ! Upper Limit Value (*)
+  CONTINUOUS,      ! Numeric Type (*)
+  ActivityLevel;   ! Unit Type (*)
+
+ScheduleTypeLimits,
+  Fraction,        ! Name
+  0,               ! Lower Limit Value (*)
+  1,               ! Upper Limit Value (*)
+  CONTINUOUS;      ! Numeric Type (*)
+
+ScheduleTypeLimits,
+  Temperature,     ! Name
+  -60,             ! Lower Limit Value (*)
+  200,             ! Upper Limit Value (*)
+  CONTINUOUS;      ! Numeric Type (*)
+
+ScheduleTypeLimits,
+  Control Type,    ! Name
+  0,               ! Lower Limit Value (*)
+  4,               ! Upper Limit Value (*)
+  DISCRETE;        ! Numeric Type (*)
+
+ScheduleTypeLimits,
+  On/Off,          ! Name
+  0,               ! Lower Limit Value (*)
+  1,               ! Upper Limit Value (*)
+  DISCRETE;        ! Numeric Type (*)
+
+ScheduleTypeLimits,
+  FlowRate,        ! Name
+  0,               ! Lower Limit Value (*)
+  10,              ! Upper Limit Value (*)
+  CONTINUOUS;      ! Numeric Type (*)
+
+! ----------------------------- Schedules -----------------------------
+
+Schedule:Compact,
+  Work Eff Sch,    ! Name
+  Fraction,        ! Type
+  Through:12/31,   !  (*)
+  For:AllDays,     !  (*)
+  Until:24:00, 0;  !  (*)
+
+Schedule:Compact,
+  Clothing Sch,    ! Name
+  Fraction,        ! Type
+  Through:12/31,   !  (*)
+  For:AllDays,     !  (*)
+  Until:24:00, 1;  !  (*)
+
+Schedule:Compact,
+  Air Velo Sch,    ! Name
+  Fraction,        ! Type
+  Through: 12/31,  !  (*)
+  For: AllDays,    !  (*)
+  Until: 24:00, 0.137; !  (*)
+
+Schedule:Compact,
+  SummerNightVentilation Sch, ! Name
+  Fraction,        ! Type
+  Through:5/31,    !  (*)
+  For:AllDays,     !  (*)
+  Until: 24:00, 0, !  (*)
+  Through:9/30,    !  (*)
+  For:AllDays,     !  (*)
+  Until: 08:00, 1, !  (*)
+  Until: 24:00, 0, !  (*)
+  Through:12/31,   !  (*)
+  For:AllDays,     !  (*)
+  Until: 24:00, 0; !  (*)
+
+Schedule:Day:Interval,
+  Sched_Day_1,     ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  06:00,           ! Time
+  -50,             ! Value
+  22:00,           ! Time
+  20,              ! Value
+  24:00,           ! Time
+  -50;             ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_2,     ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  -50;             ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_3,     ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  06:00,           ! Time
+  100,             ! Value
+  22:00,           ! Time
+  25,              ! Value
+  24:00,           ! Time
+  100;             ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_4,     ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  100;             ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_5,     ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  1;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_6,     ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  60;              ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_7,     ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  08:00,           ! Time
+  1,               ! Value
+  24:00,           ! Time
+  0;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_8,     ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  08:00,           ! Time
+  0,               ! Value
+  24:00,           ! Time
+  1;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_9,     ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  06:00,           ! Time
+  0,               ! Value
+  22:00,           ! Time
+  1,               ! Value
+  24:00,           ! Time
+  0;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_10,    ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  06:00,           ! Time
+  0,               ! Value
+  14:00,           ! Time
+  1,               ! Value
+  24:00,           ! Time
+  0;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_11,    ! Name
+  Fraction,        ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  0;               ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_12,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  11.7888;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_13,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  12.7888;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_14,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  13.8944;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_15,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  15.8944;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_16,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  17.8944;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_17,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  19.8944;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_18,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  18.8944;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_19,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  15.7888;         ! Value
+
+Schedule:Day:Interval,
+  Sched_Day_20,    ! Name
+  Temperature,     ! Schedule Type Limits Name
+  No,              ! Interpolate to Timestep (*)
+  24:00,           ! Time
+  13.7888;         ! Value
+
+Schedule:Week:Daily,
+  Sched_Week_1,    ! Name
+  Sched_Day_2,     ! Sunday
+  Sched_Day_1,     ! Monday
+  Sched_Day_1,     ! Tuesday
+  Sched_Day_1,     ! Wednesday
+  Sched_Day_1,     ! Thursday
+  Sched_Day_1,     ! Friday
+  Sched_Day_1,     ! Saturday
+  Sched_Day_2,     ! Holiday
+  Sched_Day_2,     ! SummerDesignDay
+  Sched_Day_2,     ! WinterDesignDay
+  Sched_Day_2,     ! CustomDay1
+  Sched_Day_2;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_2,    ! Name
+  Sched_Day_4,     ! Sunday
+  Sched_Day_3,     ! Monday
+  Sched_Day_3,     ! Tuesday
+  Sched_Day_3,     ! Wednesday
+  Sched_Day_3,     ! Thursday
+  Sched_Day_3,     ! Friday
+  Sched_Day_3,     ! Saturday
+  Sched_Day_4,     ! Holiday
+  Sched_Day_4,     ! SummerDesignDay
+  Sched_Day_4,     ! WinterDesignDay
+  Sched_Day_4,     ! CustomDay1
+  Sched_Day_4;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_3,    ! Name
+  Sched_Day_5,     ! Sunday
+  Sched_Day_5,     ! Monday
+  Sched_Day_5,     ! Tuesday
+  Sched_Day_5,     ! Wednesday
+  Sched_Day_5,     ! Thursday
+  Sched_Day_5,     ! Friday
+  Sched_Day_5,     ! Saturday
+  Sched_Day_5,     ! Holiday
+  Sched_Day_5,     ! SummerDesignDay
+  Sched_Day_5,     ! WinterDesignDay
+  Sched_Day_5,     ! CustomDay1
+  Sched_Day_5;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_4,    ! Name
+  Sched_Day_6,     ! Sunday
+  Sched_Day_6,     ! Monday
+  Sched_Day_6,     ! Tuesday
+  Sched_Day_6,     ! Wednesday
+  Sched_Day_6,     ! Thursday
+  Sched_Day_6,     ! Friday
+  Sched_Day_6,     ! Saturday
+  Sched_Day_6,     ! Holiday
+  Sched_Day_6,     ! SummerDesignDay
+  Sched_Day_6,     ! WinterDesignDay
+  Sched_Day_6,     ! CustomDay1
+  Sched_Day_6;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_5,    ! Name
+  Sched_Day_7,     ! Sunday
+  Sched_Day_7,     ! Monday
+  Sched_Day_7,     ! Tuesday
+  Sched_Day_7,     ! Wednesday
+  Sched_Day_7,     ! Thursday
+  Sched_Day_7,     ! Friday
+  Sched_Day_7,     ! Saturday
+  Sched_Day_7,     ! Holiday
+  Sched_Day_7,     ! SummerDesignDay
+  Sched_Day_7,     ! WinterDesignDay
+  Sched_Day_7,     ! CustomDay1
+  Sched_Day_7;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_6,    ! Name
+  Sched_Day_8,     ! Sunday
+  Sched_Day_7,     ! Monday
+  Sched_Day_7,     ! Tuesday
+  Sched_Day_7,     ! Wednesday
+  Sched_Day_7,     ! Thursday
+  Sched_Day_8,     ! Friday
+  Sched_Day_8,     ! Saturday
+  Sched_Day_8,     ! Holiday
+  Sched_Day_8,     ! SummerDesignDay
+  Sched_Day_8,     ! WinterDesignDay
+  Sched_Day_8,     ! CustomDay1
+  Sched_Day_8;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_7,    ! Name
+  Sched_Day_8,     ! Sunday
+  Sched_Day_8,     ! Monday
+  Sched_Day_8,     ! Tuesday
+  Sched_Day_8,     ! Wednesday
+  Sched_Day_8,     ! Thursday
+  Sched_Day_8,     ! Friday
+  Sched_Day_8,     ! Saturday
+  Sched_Day_8,     ! Holiday
+  Sched_Day_8,     ! SummerDesignDay
+  Sched_Day_8,     ! WinterDesignDay
+  Sched_Day_8,     ! CustomDay1
+  Sched_Day_8;     ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_8,    ! Name
+  Sched_Day_11,    ! Sunday
+  Sched_Day_9,     ! Monday
+  Sched_Day_9,     ! Tuesday
+  Sched_Day_9,     ! Wednesday
+  Sched_Day_9,     ! Thursday
+  Sched_Day_9,     ! Friday
+  Sched_Day_10,    ! Saturday
+  Sched_Day_11,    ! Holiday
+  Sched_Day_11,    ! SummerDesignDay
+  Sched_Day_11,    ! WinterDesignDay
+  Sched_Day_11,    ! CustomDay1
+  Sched_Day_11;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_9,    ! Name
+  Sched_Day_12,    ! Sunday
+  Sched_Day_12,    ! Monday
+  Sched_Day_12,    ! Tuesday
+  Sched_Day_12,    ! Wednesday
+  Sched_Day_12,    ! Thursday
+  Sched_Day_12,    ! Friday
+  Sched_Day_12,    ! Saturday
+  Sched_Day_12,    ! Holiday
+  Sched_Day_12,    ! SummerDesignDay
+  Sched_Day_12,    ! WinterDesignDay
+  Sched_Day_12,    ! CustomDay1
+  Sched_Day_12;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_10,   ! Name
+  Sched_Day_13,    ! Sunday
+  Sched_Day_12,    ! Monday
+  Sched_Day_12,    ! Tuesday
+  Sched_Day_12,    ! Wednesday
+  Sched_Day_13,    ! Thursday
+  Sched_Day_13,    ! Friday
+  Sched_Day_13,    ! Saturday
+  Sched_Day_13,    ! Holiday
+  Sched_Day_13,    ! SummerDesignDay
+  Sched_Day_13,    ! WinterDesignDay
+  Sched_Day_13,    ! CustomDay1
+  Sched_Day_13;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_11,   ! Name
+  Sched_Day_13,    ! Sunday
+  Sched_Day_13,    ! Monday
+  Sched_Day_13,    ! Tuesday
+  Sched_Day_13,    ! Wednesday
+  Sched_Day_13,    ! Thursday
+  Sched_Day_13,    ! Friday
+  Sched_Day_13,    ! Saturday
+  Sched_Day_13,    ! Holiday
+  Sched_Day_13,    ! SummerDesignDay
+  Sched_Day_13,    ! WinterDesignDay
+  Sched_Day_13,    ! CustomDay1
+  Sched_Day_13;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_12,   ! Name
+  Sched_Day_14,    ! Sunday
+  Sched_Day_13,    ! Monday
+  Sched_Day_13,    ! Tuesday
+  Sched_Day_13,    ! Wednesday
+  Sched_Day_13,    ! Thursday
+  Sched_Day_13,    ! Friday
+  Sched_Day_13,    ! Saturday
+  Sched_Day_14,    ! Holiday
+  Sched_Day_14,    ! SummerDesignDay
+  Sched_Day_14,    ! WinterDesignDay
+  Sched_Day_14,    ! CustomDay1
+  Sched_Day_14;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_13,   ! Name
+  Sched_Day_14,    ! Sunday
+  Sched_Day_14,    ! Monday
+  Sched_Day_14,    ! Tuesday
+  Sched_Day_14,    ! Wednesday
+  Sched_Day_14,    ! Thursday
+  Sched_Day_14,    ! Friday
+  Sched_Day_14,    ! Saturday
+  Sched_Day_14,    ! Holiday
+  Sched_Day_14,    ! SummerDesignDay
+  Sched_Day_14,    ! WinterDesignDay
+  Sched_Day_14,    ! CustomDay1
+  Sched_Day_14;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_14,   ! Name
+  Sched_Day_15,    ! Sunday
+  Sched_Day_14,    ! Monday
+  Sched_Day_15,    ! Tuesday
+  Sched_Day_15,    ! Wednesday
+  Sched_Day_15,    ! Thursday
+  Sched_Day_15,    ! Friday
+  Sched_Day_15,    ! Saturday
+  Sched_Day_15,    ! Holiday
+  Sched_Day_15,    ! SummerDesignDay
+  Sched_Day_15,    ! WinterDesignDay
+  Sched_Day_15,    ! CustomDay1
+  Sched_Day_15;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_15,   ! Name
+  Sched_Day_15,    ! Sunday
+  Sched_Day_15,    ! Monday
+  Sched_Day_15,    ! Tuesday
+  Sched_Day_15,    ! Wednesday
+  Sched_Day_15,    ! Thursday
+  Sched_Day_15,    ! Friday
+  Sched_Day_15,    ! Saturday
+  Sched_Day_15,    ! Holiday
+  Sched_Day_15,    ! SummerDesignDay
+  Sched_Day_15,    ! WinterDesignDay
+  Sched_Day_15,    ! CustomDay1
+  Sched_Day_15;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_16,   ! Name
+  Sched_Day_16,    ! Sunday
+  Sched_Day_15,    ! Monday
+  Sched_Day_15,    ! Tuesday
+  Sched_Day_15,    ! Wednesday
+  Sched_Day_15,    ! Thursday
+  Sched_Day_16,    ! Friday
+  Sched_Day_16,    ! Saturday
+  Sched_Day_16,    ! Holiday
+  Sched_Day_16,    ! SummerDesignDay
+  Sched_Day_16,    ! WinterDesignDay
+  Sched_Day_16,    ! CustomDay1
+  Sched_Day_16;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_17,   ! Name
+  Sched_Day_16,    ! Sunday
+  Sched_Day_16,    ! Monday
+  Sched_Day_16,    ! Tuesday
+  Sched_Day_16,    ! Wednesday
+  Sched_Day_16,    ! Thursday
+  Sched_Day_16,    ! Friday
+  Sched_Day_16,    ! Saturday
+  Sched_Day_16,    ! Holiday
+  Sched_Day_16,    ! SummerDesignDay
+  Sched_Day_16,    ! WinterDesignDay
+  Sched_Day_16,    ! CustomDay1
+  Sched_Day_16;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_18,   ! Name
+  Sched_Day_17,    ! Sunday
+  Sched_Day_16,    ! Monday
+  Sched_Day_16,    ! Tuesday
+  Sched_Day_16,    ! Wednesday
+  Sched_Day_16,    ! Thursday
+  Sched_Day_16,    ! Friday
+  Sched_Day_16,    ! Saturday
+  Sched_Day_17,    ! Holiday
+  Sched_Day_17,    ! SummerDesignDay
+  Sched_Day_17,    ! WinterDesignDay
+  Sched_Day_17,    ! CustomDay1
+  Sched_Day_17;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_19,   ! Name
+  Sched_Day_17,    ! Sunday
+  Sched_Day_17,    ! Monday
+  Sched_Day_17,    ! Tuesday
+  Sched_Day_17,    ! Wednesday
+  Sched_Day_17,    ! Thursday
+  Sched_Day_17,    ! Friday
+  Sched_Day_17,    ! Saturday
+  Sched_Day_17,    ! Holiday
+  Sched_Day_17,    ! SummerDesignDay
+  Sched_Day_17,    ! WinterDesignDay
+  Sched_Day_17,    ! CustomDay1
+  Sched_Day_17;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_20,   ! Name
+  Sched_Day_18,    ! Sunday
+  Sched_Day_17,    ! Monday
+  Sched_Day_17,    ! Tuesday
+  Sched_Day_17,    ! Wednesday
+  Sched_Day_17,    ! Thursday
+  Sched_Day_17,    ! Friday
+  Sched_Day_18,    ! Saturday
+  Sched_Day_18,    ! Holiday
+  Sched_Day_18,    ! SummerDesignDay
+  Sched_Day_18,    ! WinterDesignDay
+  Sched_Day_18,    ! CustomDay1
+  Sched_Day_18;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_21,   ! Name
+  Sched_Day_18,    ! Sunday
+  Sched_Day_18,    ! Monday
+  Sched_Day_18,    ! Tuesday
+  Sched_Day_18,    ! Wednesday
+  Sched_Day_18,    ! Thursday
+  Sched_Day_18,    ! Friday
+  Sched_Day_18,    ! Saturday
+  Sched_Day_18,    ! Holiday
+  Sched_Day_18,    ! SummerDesignDay
+  Sched_Day_18,    ! WinterDesignDay
+  Sched_Day_18,    ! CustomDay1
+  Sched_Day_18;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_22,   ! Name
+  Sched_Day_19,    ! Sunday
+  Sched_Day_19,    ! Monday
+  Sched_Day_19,    ! Tuesday
+  Sched_Day_19,    ! Wednesday
+  Sched_Day_19,    ! Thursday
+  Sched_Day_19,    ! Friday
+  Sched_Day_19,    ! Saturday
+  Sched_Day_19,    ! Holiday
+  Sched_Day_19,    ! SummerDesignDay
+  Sched_Day_19,    ! WinterDesignDay
+  Sched_Day_19,    ! CustomDay1
+  Sched_Day_19;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_23,   ! Name
+  Sched_Day_20,    ! Sunday
+  Sched_Day_19,    ! Monday
+  Sched_Day_19,    ! Tuesday
+  Sched_Day_19,    ! Wednesday
+  Sched_Day_20,    ! Thursday
+  Sched_Day_20,    ! Friday
+  Sched_Day_20,    ! Saturday
+  Sched_Day_20,    ! Holiday
+  Sched_Day_20,    ! SummerDesignDay
+  Sched_Day_20,    ! WinterDesignDay
+  Sched_Day_20,    ! CustomDay1
+  Sched_Day_20;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_24,   ! Name
+  Sched_Day_20,    ! Sunday
+  Sched_Day_20,    ! Monday
+  Sched_Day_20,    ! Tuesday
+  Sched_Day_20,    ! Wednesday
+  Sched_Day_20,    ! Thursday
+  Sched_Day_20,    ! Friday
+  Sched_Day_20,    ! Saturday
+  Sched_Day_20,    ! Holiday
+  Sched_Day_20,    ! SummerDesignDay
+  Sched_Day_20,    ! WinterDesignDay
+  Sched_Day_20,    ! CustomDay1
+  Sched_Day_20;    ! CustomDay2
+
+Schedule:Week:Daily,
+  Sched_Week_25,   ! Name
+  Sched_Day_12,    ! Sunday
+  Sched_Day_20,    ! Monday
+  Sched_Day_20,    ! Tuesday
+  Sched_Day_20,    ! Wednesday
+  Sched_Day_20,    ! Thursday
+  Sched_Day_20,    ! Friday
+  Sched_Day_12,    ! Saturday
+  Sched_Day_12,    ! Holiday
+  Sched_Day_12,    ! SummerDesignDay
+  Sched_Day_12,    ! WinterDesignDay
+  Sched_Day_12,    ! CustomDay1
+  Sched_Day_12;    ! CustomDay2
+
+Schedule:Year,
+  Sched0_cte,      ! Name
+  Temperature,     ! Schedule Type Limits Name
+  Sched_Week_1,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched1_cte,      ! Name
+  Temperature,     ! Schedule Type Limits Name
+  Sched_Week_2,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched2_flow_rate_fraction, ! Name
+  Fraction,        ! Schedule Type Limits Name
+  Sched_Week_3,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched3_hot_water_supply_temperature, ! Name
+  Temperature,     ! Schedule Type Limits Name
+  Sched_Week_4,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched4_acc_resid, ! Name
+  Fraction,        ! Schedule Type Limits Name
+  Sched_Week_5,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  5,               ! End Month
+  27,              ! End Day
+  Sched_Week_6,    ! Schedule Week Name
+  5,               ! Start Month
+  28,              ! Start Day
+  6,               ! End Month
+  3,               ! End Day
+  Sched_Week_7,    ! Schedule Week Name
+  6,               ! Start Month
+  4,               ! Start Day
+  9,               ! End Month
+  30,              ! End Day
+  Sched_Week_5,    ! Schedule Week Name
+  10,              ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched5,          ! Name
+  Fraction,        ! Schedule Type Limits Name
+  Sched_Week_8,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+Schedule:Year,
+  Sched6_water_mains_temp, ! Name
+  Temperature,     ! Schedule Type Limits Name
+  Sched_Week_9,    ! Schedule Week Name
+  1,               ! Start Month
+  1,               ! Start Day
+  2,               ! End Month
+  25,              ! End Day
+  Sched_Week_10,   ! Schedule Week Name
+  2,               ! Start Month
+  26,              ! Start Day
+  3,               ! End Month
+  4,               ! End Day
+  Sched_Week_11,   ! Schedule Week Name
+  3,               ! Start Month
+  5,               ! Start Day
+  3,               ! End Month
+  25,              ! End Day
+  Sched_Week_12,   ! Schedule Week Name
+  3,               ! Start Month
+  26,              ! Start Day
+  4,               ! End Month
+  1,               ! End Day
+  Sched_Week_13,   ! Schedule Week Name
+  4,               ! Start Month
+  2,               ! Start Day
+  4,               ! End Month
+  29,              ! End Day
+  Sched_Week_14,   ! Schedule Week Name
+  4,               ! Start Month
+  30,              ! Start Day
+  5,               ! End Month
+  6,               ! End Day
+  Sched_Week_15,   ! Schedule Week Name
+  5,               ! Start Month
+  7,               ! Start Day
+  5,               ! End Month
+  27,              ! End Day
+  Sched_Week_16,   ! Schedule Week Name
+  5,               ! Start Month
+  28,              ! Start Day
+  6,               ! End Month
+  3,               ! End Day
+  Sched_Week_17,   ! Schedule Week Name
+  6,               ! Start Month
+  4,               ! Start Day
+  6,               ! End Month
+  24,              ! End Day
+  Sched_Week_18,   ! Schedule Week Name
+  6,               ! Start Month
+  25,              ! Start Day
+  7,               ! End Month
+  1,               ! End Day
+  Sched_Week_19,   ! Schedule Week Name
+  7,               ! Start Month
+  2,               ! Start Day
+  8,               ! End Month
+  26,              ! End Day
+  Sched_Week_20,   ! Schedule Week Name
+  8,               ! Start Month
+  27,              ! Start Day
+  9,               ! End Month
+  2,               ! End Day
+  Sched_Week_21,   ! Schedule Week Name
+  9,               ! Start Month
+  3,               ! Start Day
+  9,               ! End Month
+  30,              ! End Day
+  Sched_Week_22,   ! Schedule Week Name
+  10,              ! Start Month
+  1,               ! Start Day
+  10,              ! End Month
+  28,              ! End Day
+  Sched_Week_23,   ! Schedule Week Name
+  10,              ! Start Month
+  29,              ! Start Day
+  11,              ! End Month
+  4,               ! End Day
+  Sched_Week_24,   ! Schedule Week Name
+  11,              ! Start Month
+  5,               ! Start Day
+  11,              ! End Month
+  25,              ! End Day
+  Sched_Week_25,   ! Schedule Week Name
+  11,              ! Start Month
+  26,              ! Start Day
+  12,              ! End Month
+  2,               ! End Day
+  Sched_Week_9,    ! Schedule Week Name
+  12,              ! Start Month
+  3,               ! Start Day
+  12,              ! End Month
+  31;              ! End Day
+
+! ============================== REPORTS ==============================
+
+Output:Variable,
+  *,               ! Key_Value
+  Site Outdoor Air Drybulb Temperature, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Site Outdoor Air Relative Humidity, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Operative Temperature, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Mean Air Temperature, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Thermostat Heating Setpoint Temperature, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Thermostat Cooling Setpoint Temperature, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Air Relative Humidity, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Water Use Equipment Heating Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone People Sensible Heating Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Lights Total Heating Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Other Equipment Total Heating Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Combined Outdoor Air Fan Electricity Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Air System Sensible Cooling Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Total Internal Latent Gain Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Air System Sensible Heating Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Combined Outdoor Air Sensible Heat Gain Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Combined Outdoor Air Sensible Heat Loss Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Combined Outdoor Air Changes per Hour, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Opaque Surface Inside Faces Total Conduction Heat Gain Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Opaque Surface Inside Faces Total Conduction Heat Loss Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Windows Total Heat Gain Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Windows Total Heat Loss Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Windows Total Transmitted Solar Radiation Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Air Terminal Sensible Heating Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Air Terminal Sensible Cooling Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Supply Air Sensible Heating Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Supply Air Sensible Cooling Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Zone Sensible Heating Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Zone Sensible Cooling Energy, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Supply Air Sensible Heating Rate, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Supply Air Sensible Cooling Rate, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Ideal Loads Supply Air Total Cooling Rate, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Mechanical Ventilation Standard Density Volume Flow Rate, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Heating Setpoint Not Met Time, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Heating Setpoint Not Met While Occupied Time, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Cooling Setpoint Not Met Time, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone Cooling Setpoint Not Met While Occupied Time, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Facility Heating Setpoint Not Met Time, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Facility Heating Setpoint Not Met While Occupied Time, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Facility Cooling Setpoint Not Met Time, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Facility Cooling Setpoint Not Met While Occupied Time, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Zone People Occupant Count, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Pump Mass Flow Rate, ! Variable_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  *,               ! Key_Value
+  Surface Outside Face Incident Solar Radiation Rate per Area, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:VariableDictionary,
+  Regular;
+
+Output:Surfaces:Drawing,
+  DXF;
+
+Output:Surfaces:List,
+  details;
+
+Output:Table:SummaryReports,
+  AllSummary;      ! ReportName1
+
+OutputControl:Table:Style,
+  HTML,            ! ColumnSeparator
+  JtoKWH;          ! UnitConversion
+
+Output:Diagnostics,
+  DisplayAdvancedReportVariables;
+
+Output:Meter,
+  InteriorEquipment:Electricity:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:NaturalGas:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Propane:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:FuelOilNo1:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:FuelOilNo2:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Coal:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Diesel:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Gasoline:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:OtherFuel1:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:OtherFuel2:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorLights:Electricity:Zone:Z01_Grupo, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  Heating:EnergyTransfer:Zone:Z01_Grupo, ! Meter_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Meter,
+  Cooling:EnergyTransfer:Zone:Z01_Grupo, ! Meter_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Electricity:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:NaturalGas:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Propane:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:FuelOilNo1:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:FuelOilNo2:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Coal:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Diesel:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:Gasoline:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:OtherFuel1:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorEquipment:OtherFuel2:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  InteriorLights:Electricity:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Meter,
+  Heating:EnergyTransfer:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Meter,
+  Cooling:EnergyTransfer:Zone:Z02_Locales_tecnicos, ! Meter_Name
+  Hourly;          ! Reporting_Frequency
+
+Output:Variable,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Supply Fan, ! Key_Value
+  Fan Electricity Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency
+
+Output:Variable,
+  LOOP_VENT_UT1_Zone1_Z01_Grupo Return Fan, ! Key_Value
+  Fan Electricity Energy, ! Variable_Name
+  Monthly;         ! Reporting_Frequency

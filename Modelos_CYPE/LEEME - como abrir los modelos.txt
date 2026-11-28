@@ -1,0 +1,70 @@
+MODELOS CYPE DEL GIMNASIO TERETANA (Equipo 01 - Oficina Técnica 2026/27)
+========================================================================
+Estado: 28/11/2026. Modelo arquitectónico definitivo = versión v9 (geometría sin cambios).
+Obras de cálculo recalculadas el 28/11 (listados v11): valores justificados en el apartado 15
+del Anejo IX; ventanas, mampara y puerta exterior con los materiales del proyecto.
+
+CONTENIDO
+---------
+1_IFC_Builder_modelo_arquitectonico
+   Teretana_Gimnasio_v9.cbim     Modelo del edificio en IFC Builder 2027 (geometría según el plano 002).
+   Planta002_plantilla.dxf       Plantilla DXF usada para dibujar (planta del plano 002).
+2_IFC_exportado
+   Teretana_Gimnasio_v9_Modelo_arquitectonico.ifc   El mismo modelo en IFC (IFC2x3), tal como
+                                 se subió a BIMserver.center. Se abre en cualquier visor IFC.
+3_CYPETHERM_HE_Plus_DB-HE
+   Teretana_HE_v7t.trm (+ carpeta Teretana_HE_v7t.trm_dat)   Obra de CYPETHERM HE Plus:
+                                 verificación DB-HE 0 y DB-HE 1 (ya calculada).
+4_CYPETHERM_cargas_termicas
+   Teretana_Cargas_v9.trm (+ carpeta Teretana_Cargas_v9.trm_dat)   Obra de CYPETHERM:
+                                 cargas térmicas por zona (ya calculada).
+IMPORTANTE: cada .trm necesita su carpeta .trm_dat al lado. Copiadlos siempre juntos.
+
+QUÉ TIENE EL MODELO (lo que verá CYPELEC)
+-----------------------------------------
+- Plantas: Planta baja (0,00 a 3,40), Nave (3,40 a 5,90), Cubierta (dos aguas: aleros
+  +5,90 y cumbrera +6,90 en el eje de la nave).
+- 11 recintos con nombre: Sala de actividades (incluye la zona de acceso y recepción, que
+  está abierta), Zona de máquinas, Administración, Box de masaje, Vestuario masculino,
+  Vestuario femenino, Aseo-ducha accesible VH y VM, Cuarto de ACS, Sala de bombas PCI y
+  "Sala de actividades - volumen superior" (espacio entre +3,40 y la cubierta).
+- El recibidor acristalado es exterior (sin recinto); la envolvente es su mampara de vidrio.
+- Forjado de +3,40 solo sobre las habitaciones (bloque de servicios, administración + masaje,
+  zona de máquinas) y techo de panel sándwich en el recibidor. La sala queda abierta hasta
+  la cubierta.
+- Puertas, ventanas V1 a V5, rejilla R, frente acristalado P6, cabinas de fenólico y
+  mamparas de vestuarios. Norte girado 27° (fachada trasera a SSO, 207°).
+
+CÓMO ABRIRLO EN OTRO ORDENADOR
+------------------------------
+Opción A (recomendada para baja tensión con CYPELEC):
+  1. Copiar Teretana_Gimnasio_v9.cbim a  C:\CYPE Ingenieros\Proyectos\IFC Builder\
+  2. Abrir IFC Builder > Archivo > Abrir > Teretana_Gimnasio_v9.cbim.
+  3. Si avisa de que no encuentra la plantilla DXF, no pasa nada (es solo el dibujo de
+     fondo); se puede volver a enlazar con Planta002_plantilla.dxf de esta carpeta.
+  4. En IFC Builder: BIMserver.center > Compartir, en un proyecto vuestro (nuevo o el del
+     equipo). Así el modelo queda subido con vuestra cuenta.
+  5. En CYPELEC: Nuevo > vincular al mismo proyecto de BIMserver.center > importar el
+     "Modelo arquitectónico". CYPELEC lee las plantas y los recintos para colocar
+     receptores, cuadros y líneas.
+Opción B: la autora del proyecto de BIMserver.center "Teretana Gimnasio - Climatizacion"
+  (cuenta de Paula) puede invitar a tu cuenta desde la web de BIMserver.center; entonces
+  basta con vincular CYPELEC a ese proyecto, sin reabrir IFC Builder.
+Opción C (solo consulta): abrir el .ifc con un visor IFC o importarlo en BIMserver.center
+  (Subir archivo IFC) dentro de un proyecto propio.
+
+Las obras .trm se abren copiándolas (con su carpeta .trm_dat) a
+  C:\CYPE Ingenieros\Proyectos\CYPETHERM HE Plus (CTE 2019)\   y   C:\CYPE Ingenieros\Proyectos\CYPETHERM\
+y abriéndolas desde Archivo > Abrir de cada programa.
+
+DATOS PARA BAJA TENSIÓN (del Dictamen V8)
+-----------------------------------------
+- Climatización y ventilación: Anejo IX, tabla 85 (44,30 kW en total; detalle por equipo:
+  2 VRF de 14,50 kW 400 V III, split SP-ZM 3,60 kW 400 V III, multi-split MS-1 2,80 kW y
+  MS-2 2,40 kW 230 V, UTA-01 4,40 kW 400 V III, 4 unidades interiores 0,45 kW 230 V,
+  control 0,30 kW). Cuadro de climatización junto al recinto exterior de la fachada trasera.
+- ACS: termos eléctricos 2 x 6 kW (400 V III) y cuadro de ACS en el cuarto de ACS (Anejo V).
+- PCI: grupo de bombeo de la sala de bombas (Anejo VII; potencias provisionales).
+- Datos de coordinación de cada especialidad: tablas de "Datos de coordinación" de los
+  Anejos V a IX.
+- Planos de climatización: carpeta Planos_Climatizacion (012, 013 y 014, PDF y DWG).

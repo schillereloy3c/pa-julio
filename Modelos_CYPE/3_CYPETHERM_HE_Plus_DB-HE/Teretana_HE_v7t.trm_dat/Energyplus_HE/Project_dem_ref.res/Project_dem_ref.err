@@ -1,0 +1,72 @@
+Program Version,EnergyPlus, Version 23.1.0-87ed9199d4, YMD=2026.11.28 09:32,
+   ************* Beginning Zone Sizing Calculations
+   ** Warning ** Weather file location will be used rather than entered (IDF) Location object.
+   **   ~~~   ** ..Location object=MALAGA
+   **   ~~~   ** ..Weather File Location=A3_peninsula - ESP CTE_DB_HE WMO#=
+   **   ~~~   ** ..due to location differences, Latitude difference=[3.96] degrees, Longitude difference=[0.31] degrees.
+   **   ~~~   ** ..Time Zone difference=[1.0] hour(s), Elevation difference=[1567.50] percent, [627.00] meters.
+   ** Warning ** GetSurfaceData: CAUTION -- Interspace surfaces are occuring in the same space(s).
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual occurrences.
+   ** Warning ** CalcSurfaceCentroid: 5 Surfaces have the Z coordinate < 0.
+   **   ~~~   ** ...in any calculations, Wind Speed will be 0.0 for these surfaces.
+   **   ~~~   ** ...in any calculations, Outside temperatures will be the outside temperature + 9.750E-003 for these surfaces.
+   **   ~~~   ** ...that is, these surfaces will have conditions as though at ground level.
+   ** Warning ** CalculateZoneVolume: 1 zone is not fully enclosed. For more details use:  Output:Diagnostics,DisplayExtrawarnings; 
+   ** Warning ** GetInternalHeatGains: People="Z01_GRUPO_IG1 PEOPLE" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ** Severe  ** DetermineShadowingCombinations: There are 1 surfaces which are casting surfaces and are non-convex.
+   **   ~~~   ** ...Shadowing values may be inaccurate. Check .shd report file for more surface shading details
+   **   ~~~   ** ...Add Output:Diagnostics,DisplayExtraWarnings; to see individual severes for each surface.
+   ** Warning ** DXFOut: Could not triangulate surface="Z01_S01_E01", type="Floor", check surface vertex order(entry)
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual surfaces.
+   ** Warning ** DXFOut: Could not triangulate surface="Z01_S06_E01", type="Floor", check surface vertex order(entry)
+   ** Warning ** DXFOut: Could not triangulate surface="iz-Z01_S05_E02", type="Floor", check surface vertex order(entry)
+   ** Warning ** DXFOut: Could not triangulate surface="iz-Z01_S06_E02", type="Floor", check surface vertex order(entry)
+   ** Warning ** DXFOut: Could not triangulate surface="Z01_S05_E02", type="Roof", check surface vertex order(entry)
+   ** Warning ** DXFOut: Could not triangulate surface="Z01_S06_E02", type="Roof", check surface vertex order(entry)
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:NATURALGAS:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:PROPANE:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:FUELOILNO1:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:FUELOILNO2:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:COAL:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:DIESEL:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:GASOLINE:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:OTHERFUEL1:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:OTHERFUEL2:ZONE:Z01_GRUPO" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:ELECTRICITY:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:NATURALGAS:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:PROPANE:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:FUELOILNO1:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:FUELOILNO2:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:COAL:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:DIESEL:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:GASOLINE:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:OTHERFUEL1:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIOREQUIPMENT:OTHERFUEL2:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="INTERIORLIGHTS:ELECTRICITY:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="HEATING:ENERGYTRANSFER:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="COOLING:ENERGYTRANSFER:ZONE:Z02_LOCALES_TECNICOS" - not found.
+   ************* Testing Individual Branch Integrity
+   ************* All Branches passed integrity testing
+   ************* Testing Individual Supply Air Path Integrity
+   ************* All Supply Air Paths passed integrity testing
+   ************* Testing Individual Return Air Path Integrity
+   ************* All Return Air Paths passed integrity testing
+   ************* No node connection errors were found.
+   ************* Beginning Simulation
+   ************* Simulation Error Summary *************
+   ** Warning ** The following Report Variables were requested but not generated -- check.rdd file
+   **   ~~~   ** Either the IDF did not contain these elements, the variable name is misspelled,
+   **   ~~~   ** or the requested variable is an advanced output which requires Output : Diagnostics, DisplayAdvancedReportVariables;
+   ************* Key=*, VarName=ZONE AIR TERMINAL SENSIBLE HEATING ENERGY, Frequency=Hourly
+   ************* Key=*, VarName=ZONE AIR TERMINAL SENSIBLE COOLING ENERGY, Frequency=Hourly
+   ************* Key=*, VarName=PUMP MASS FLOW RATE, Frequency=Hourly
+   ************* There are 5 unused schedules in input.
+   ************* There are 3 unused week schedules in input.
+   ************* There are 2 unused day schedules in input.
+   ************* Use Output:Diagnostics,DisplayUnusedSchedules; to see them.
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 5 Warning; 0 Severe Errors.
+   ************* EnergyPlus Completed Successfully-- 34 Warning; 1 Severe Errors; Elapsed Time=00hr 00min  4.62sec
