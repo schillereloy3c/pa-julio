@@ -1,0 +1,28722 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1032
+  9
+$ACADMAINTVER
+ 90
+4
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$REQUIREDVERSIONS
+160
+0
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+OpenSans
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.175
+  9
+$DIMEXO
+ 40
+0.125
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+0.375
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+0.25
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+12
+  9
+$DIMBLK
+  1
+ARCHTICK
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+100.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+EZDXF
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.1
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+1
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+OpenSansCondensed-Light
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+2
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+3
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+2
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461373.9613657407
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461373.9613657407
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+2AE
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+6
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{80B728E4-53D5-4A4D-8831-D06D2DEF004A}
+  9
+$VERSIONGUID
+  2
+{ECA532B4-E92D-4157-96BE-7844B8B96C17}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+21
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+2F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+5.08
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+30
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTERX2
+ 70
+0
+  3
+Center (2x) ________  __  ________  __  ________
+ 72
+65
+ 73
+4
+ 40
+8.89
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+31
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER2
+ 70
+0
+  3
+Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+2.54
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+32
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
+ 72
+65
+ 73
+2
+ 40
+1.524
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+33
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHEDX2
+ 70
+0
+  3
+Dashed (2x) ____  ____  ____  ____  ____  ____
+ 72
+65
+ 73
+2
+ 40
+3.048
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+34
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED2
+ 70
+0
+  3
+Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ 72
+65
+ 73
+2
+ 40
+0.762
+ 49
+0.635
+ 74
+0
+ 49
+-0.127
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM
+ 70
+0
+  3
+Phantom ______  __  __  ______  __  __  ______
+ 72
+65
+ 73
+6
+ 40
+6.35
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOMX2
+ 70
+0
+  3
+Phantom (2x)____________    ____    ____    ____________
+ 72
+65
+ 73
+6
+ 40
+10.795
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM2
+ 70
+0
+  3
+Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
+ 72
+65
+ 73
+6
+ 40
+3.175
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+38
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash dot __ . __ . __ . __ . __ . __ . __ . __
+ 72
+65
+ 73
+4
+ 40
+3.556
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+39
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOTX2
+ 70
+0
+  3
+Dash dot (2x) ____  .  ____  .  ____  .  ____
+ 72
+65
+ 73
+4
+ 40
+6.096
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3A
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT2
+ 70
+0
+  3
+Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+4
+ 40
+1.778
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3B
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT
+ 70
+0
+  3
+Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.508
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTX2
+ 70
+0
+  3
+Dot (2x) .    .    .    .    .    .    .    . 
+ 72
+65
+ 73
+2
+ 40
+1.016
+ 49
+0.0
+ 74
+0
+ 49
+-1.016
+ 74
+0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT2
+ 70
+0
+  3
+Dot (.5) . . . . . . . . . . . . . . . . . . . 
+ 72
+65
+ 73
+2
+ 40
+0.254
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide __ . . __ . . __ . . __ . . __ . . __
+ 72
+65
+ 73
+6
+ 40
+4.064
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDEX2
+ 70
+0
+  3
+Divide (2x) ____  . .  ____  . .  ____  . .  ____
+ 72
+65
+ 73
+6
+ 40
+6.604
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+40
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE2
+ 70
+0
+  3
+Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+6
+ 40
+2.032
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+32
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-FACHADA
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-TABIQUERIA
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-CARPINTERIA
+ 70
+0
+ 62
+9
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-VENTANAS-ALTAS
+ 70
+0
+ 62
+151
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-TEXTOS
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-SUPERFICIES
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+90
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-RECINTO-EXT
+ 70
+0
+ 62
+9
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+91
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-CUADROS
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+92
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-TOMAS
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+93
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-FUERZA
+ 70
+0
+ 62
+214
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+94
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-CIRCUITOS
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+95
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-CIRC-CLIMA
+ 70
+0
+ 62
+134
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+96
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-ALUMBRADO
+ 70
+0
+ 62
+32
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+97
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-EMERGENCIA
+ 70
+0
+ 62
+94
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+98
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-EVACUACION
+ 70
+0
+ 62
+96
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+99
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-BANDEJAS
+ 70
+0
+ 62
+30
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-TUBOS
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-TIERRA
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-EQUIPOT
+ 70
+0
+ 62
+92
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-TEXTOS
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-TABLAS
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+9F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-LEYENDA
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+A0
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-UNIFILAR
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+A1
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-UNIF-PROT
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+A2
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-UNIF-TEXTOS
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+A3
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BT-MARCO
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+115
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ENDG-CAJETIN-LINEA-G.
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+35
+390
+13
+347
+21
+348
+0
+  0
+LAYER
+  5
+116
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ENDG-CAJETIN-LINEA-INS.
+ 70
+0
+ 62
+11
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+348
+0
+  0
+LAYER
+  5
+117
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ENDG-CAJETIN-TEXTO
+ 70
+0
+ 62
+6
+  6
+Continuous
+370
+15
+390
+13
+347
+21
+348
+0
+  0
+LAYER
+  5
+118
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ENDG-CAJETIN-LINEA-F.
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+20
+390
+13
+347
+21
+348
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+27
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+41
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Light.ttf
+  4
+
+  0
+STYLE
+  5
+42
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+43
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+44
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+45
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBold.ttf
+  4
+
+  0
+STYLE
+  5
+46
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+47
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+48
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+49
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBold.ttf
+  4
+
+  0
+STYLE
+  5
+4A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+4C
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Light.ttf
+  4
+
+  0
+STYLE
+  5
+4D
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+4F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+50
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+51
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+52
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+53
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+54
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+55
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+56
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+57
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+58
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+59
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+119
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+FORMATO
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+25.0
+ 71
+0
+ 42
+2.5
+  3
+romans.shx
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+2AB
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+2AC
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+73
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZDXF
+ 70
+0
+ 40
+1.0
+ 41
+0.175
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+74
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7C
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_100_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7D
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_50_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.125
+ 42
+0.0625
+ 43
+3.75
+ 44
+0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.125
+141
+2.5
+142
+0.0625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7E
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_25_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0625
+ 42
+0.03125
+ 43
+3.75
+ 44
+0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0625
+141
+2.5
+142
+0.03125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7F
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_20_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.05
+ 42
+0.025
+ 43
+3.75
+ 44
+0.07500000000000001
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.05
+141
+2.5
+142
+0.025
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.020000000000000004
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+80
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_10_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.025
+ 42
+0.0125
+ 43
+3.75
+ 44
+0.037500000000000006
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.025
+141
+2.5
+142
+0.0125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.010000000000000002
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+81
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_5_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0125
+ 42
+0.00625
+ 43
+3.75
+ 44
+0.018750000000000003
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0125
+141
+2.5
+142
+0.00625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.005000000000000001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+82
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_1_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0025
+ 42
+0.00125
+ 43
+3.75
+ 44
+0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0025
+141
+2.5
+142
+0.00125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+83
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+1
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+88
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS_INSIDE
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+1
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+0
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+89
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_CURVED
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+74
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_ARCHTICK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+78
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+84
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDBLANK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+75
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_ARCHTICK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_ARCHTICK
+  1
+
+  0
+LWPOLYLINE
+  5
+77
+330
+74
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.15
+ 10
+-0.5
+ 20
+-0.5
+ 10
+0.5
+ 20
+0.5
+  0
+ENDBLK
+  5
+76
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+79
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+7B
+330
+78
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+7A
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+85
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDBLANK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDBLANK
+  1
+
+  0
+LWPOLYLINE
+  5
+87
+330
+84
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 10
+0.0
+ 20
+0.0
+ 10
+-1.0
+ 20
+-0.16439898372402537
+  0
+ENDBLK
+  5
+86
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+BT-MARCO
+370
+50
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+32.0
+ 20
+62.0
+ 10
+89.4
+ 20
+62.0
+ 10
+89.4
+ 20
+102.0
+ 10
+32.0
+ 20
+102.0
+  0
+LINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-INS.
+100
+AcDbLine
+ 10
+66.26161799999988
+ 20
+62.300459999999994
+ 30
+0.0
+ 11
+89.09726599999988
+ 21
+62.300459999999994
+ 31
+0.0
+  0
+LINE
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-INS.
+100
+AcDbLine
+ 10
+66.26161799999988
+ 20
+62.300459999999994
+ 30
+0.0
+ 11
+66.26161799999988
+ 21
+71.57744199999999
+ 31
+0.0
+  0
+LINE
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-INS.
+100
+AcDbLine
+ 10
+89.09726599999988
+ 20
+62.300459999999994
+ 30
+0.0
+ 11
+89.09726599999988
+ 21
+71.57744199999999
+ 31
+0.0
+  0
+LINE
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.74045899999987
+ 20
+70.292937
+ 30
+0.0
+ 11
+88.74045899999987
+ 21
+71.077913
+ 31
+0.0
+  0
+ARC
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+70.292937
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+71.077913
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+LINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.74045899999987
+ 20
+68.50890199999999
+ 30
+0.0
+ 11
+88.74045899999987
+ 21
+69.650685
+ 31
+0.0
+  0
+ARC
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+69.650685
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+68.50890199999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+LINE
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.31887399999994
+ 20
+62.728629
+ 30
+0.0
+ 11
+81.31887399999994
+ 21
+64.06070799999999
+ 31
+0.0
+  0
+LINE
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.74045899999987
+ 20
+62.728629
+ 30
+0.0
+ 11
+88.74045899999987
+ 21
+64.06070799999999
+ 31
+0.0
+  0
+LINE
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.59773599999983
+ 20
+66.391847
+ 30
+0.0
+ 11
+81.4615960000001
+ 21
+66.391847
+ 31
+0.0
+  0
+LINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.59773599999983
+ 20
+64.488877
+ 30
+0.0
+ 11
+85.24375099999997
+ 21
+64.488877
+ 31
+0.0
+  0
+LINE
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.59773599999983
+ 20
+66.106402
+ 30
+0.0
+ 11
+86.51854100000003
+ 21
+66.106402
+ 31
+0.0
+  0
+LINE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.4615960000001
+ 20
+68.009372
+ 30
+0.0
+ 11
+81.6043189999998
+ 21
+68.009372
+ 31
+0.0
+  0
+LINE
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.31887399999994
+ 20
+66.53457
+ 30
+0.0
+ 11
+81.31887399999994
+ 21
+67.86664999999999
+ 31
+0.0
+  0
+LINE
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.74045899999987
+ 20
+66.53457
+ 30
+0.0
+ 11
+88.74045899999987
+ 21
+67.86664999999999
+ 31
+0.0
+  0
+LINE
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.31887399999994
+ 20
+64.63159999999999
+ 30
+0.0
+ 11
+81.31887399999994
+ 21
+65.963679
+ 31
+0.0
+  0
+LINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.4615960000001
+ 20
+62.585905999999994
+ 30
+0.0
+ 11
+84.81558200000018
+ 21
+62.585905999999994
+ 31
+0.0
+  0
+LINE
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.59773599999983
+ 20
+64.203431
+ 30
+0.0
+ 11
+86.78140099999985
+ 21
+64.203431
+ 31
+0.0
+  0
+LINE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+88.74045899999987
+ 20
+64.63159999999999
+ 30
+0.0
+ 11
+88.74045899999987
+ 21
+65.963679
+ 31
+0.0
+  0
+ARC
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+66.53457
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+66.53457
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+65.963679
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+64.63159999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+64.06070799999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+88.59773599999983
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+65.963679
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+64.63159999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+64.06070799999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+81.4615960000001
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+TEXT
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+81.74704199999996
+ 20
+67.93801060008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+SITUACION:
+ 51
+25.0
+  7
+FORMATO
+ 11
+81.74704199999996
+ 21
+68.009372
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+81.74704199999996
+ 20
+66.03504060008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+FECHA:
+ 51
+25.0
+  7
+FORMATO
+ 11
+81.74704199999996
+ 21
+66.106402
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+81.74704199999996
+ 20
+64.13206960008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+Nº EXPEDIENTE:
+ 51
+25.0
+  7
+FORMATO
+ 11
+81.74704199999996
+ 21
+64.203431
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+86.59961699999997
+ 20
+66.80098560008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+C.P.: 29004
+ 51
+25.0
+  7
+FORMATO
+ 11
+86.59961699999997
+ 21
+66.87234699999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+84.95830500000011
+ 20
+62.728629
+ 30
+0.0
+ 11
+84.95830500000011
+ 21
+64.06070799999999
+ 31
+0.0
+  0
+LINE
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+85.10102799999993
+ 20
+62.728629
+ 30
+0.0
+ 11
+85.10102799999993
+ 21
+64.06070799999999
+ 31
+0.0
+  0
+LINE
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+84.81558200000018
+ 20
+66.106402
+ 30
+0.0
+ 11
+82.58878200000004
+ 21
+66.106402
+ 31
+0.0
+  0
+LINE
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+84.81558200000018
+ 20
+64.488877
+ 30
+0.0
+ 11
+81.4615960000001
+ 21
+64.488877
+ 31
+0.0
+  0
+LINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+84.81558200000018
+ 20
+64.203431
+ 30
+0.0
+ 11
+83.57421899999997
+ 21
+64.203431
+ 31
+0.0
+  0
+LINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+85.24375099999997
+ 20
+62.585905999999994
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+62.585905999999994
+ 31
+0.0
+  0
+LINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+84.95830500000011
+ 20
+64.63159999999999
+ 30
+0.0
+ 11
+84.95830500000011
+ 21
+65.963679
+ 31
+0.0
+  0
+LINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+85.10102799999993
+ 20
+64.63159999999999
+ 30
+0.0
+ 11
+85.10102799999993
+ 21
+65.963679
+ 31
+0.0
+  0
+ARC
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+84.81558200000018
+ 20
+65.963679
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+85.24375099999997
+ 20
+65.963679
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+84.81558200000018
+ 20
+64.06070799999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+85.24375099999997
+ 20
+64.06070799999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+84.81558200000018
+ 20
+64.63159999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+85.24375099999997
+ 20
+64.63159999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+84.81558200000018
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+85.24375099999997
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+TEXT
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+85.52919600000007
+ 20
+66.03504060008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+ESCALA:
+ 51
+25.0
+  7
+FORMATO
+ 11
+85.52919600000007
+ 21
+66.106402
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+85.52919600000007
+ 20
+64.13206960008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+Nº PLANO:
+ 51
+25.0
+  7
+FORMATO
+ 11
+85.52919600000007
+ 21
+64.203431
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+83.03447300000005
+ 20
+68.009372
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+68.009372
+ 31
+0.0
+  0
+LINE
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.6043189999998
+ 20
+66.106402
+ 30
+0.0
+ 11
+81.4615960000001
+ 21
+66.106402
+ 31
+0.0
+  0
+LINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+81.6043189999998
+ 20
+64.203431
+ 30
+0.0
+ 11
+81.4615960000001
+ 21
+64.203431
+ 31
+0.0
+  0
+LINE
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+85.38647300000002
+ 20
+64.203431
+ 30
+0.0
+ 11
+85.24375099999997
+ 21
+64.203431
+ 31
+0.0
+  0
+LINE
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+85.38647300000002
+ 20
+66.106402
+ 30
+0.0
+ 11
+85.24375099999997
+ 21
+66.106402
+ 31
+0.0
+  0
+TEXT
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+81.6043189999998
+ 20
+67.45751060008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+POBLACION: Málaga
+ 51
+25.0
+  7
+FORMATO
+ 11
+81.6043189999998
+ 21
+67.52887199999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+84.2529669999999
+ 20
+67.45751060008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+LOCALIDAD: Málaga
+ 51
+25.0
+  7
+FORMATO
+ 11
+84.2529669999999
+ 21
+67.52887199999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+81.6043189999998
+ 20
+66.80098560008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+SITA: C/ Esteban Salazar Chapela, 2 
+ 51
+25.0
+  7
+FORMATO
+ 11
+81.6043189999998
+ 21
+66.87234699999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+82.09104895804239
+ 20
+65.20520899629784
+ 30
+0.0
+ 40
+0.2156700086383684
+  1
+28/11/2026
+ 51
+25.0
+  7
+FORMATO
+ 72
+4
+ 11
+83.13858900000025
+ 21
+65.297639
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+85.96925766777179
+ 20
+65.1345272287609
+ 30
+0.0
+ 40
+0.3805941328912384
+  1
+S/E
+ 51
+25.0
+  7
+FORMATO
+ 72
+4
+ 11
+86.9207429999999
+ 21
+65.297639
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+86.43140768628257
+ 20
+63.20437193355437
+ 30
+0.0
+ 40
+0.3805941328912384
+  1
+019-2
+ 51
+25.0
+  7
+FORMATO
+ 72
+4
+ 11
+86.9207429999999
+ 21
+63.39466899999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+82.26261837667903
+ 20
+63.28592781917392
+ 30
+0.0
+ 40
+0.2537294219274923
+  1
+OT.P/001
+ 51
+25.0
+  7
+FORMATO
+ 72
+4
+ 11
+83.13858900000025
+ 21
+63.39466899999999
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+80.96206699999993
+ 20
+62.728629
+ 30
+0.0
+ 11
+80.96206699999993
+ 21
+67.86664999999999
+ 31
+0.0
+  0
+LINE
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+80.819344
+ 20
+62.585905999999994
+ 30
+0.0
+ 11
+76.03813000000014
+ 21
+62.585905999999994
+ 31
+0.0
+  0
+ARC
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+80.819344
+ 20
+62.728629
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+80.819344
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+TEXT
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.15848100000005
+ 20
+63.727688600082885
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+FDO.: 
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.15848100000005
+ 21
+63.799049999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.15848100000005
+ 20
+63.37088160008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+GRUPO: Equipo 01
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.15848100000005
+ 21
+63.44224299999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+66.76114800000005
+ 20
+62.65726699999999
+ 30
+0.0
+ 11
+75.39587699999993
+ 21
+62.65726699999999
+ 31
+0.0
+  0
+LINE
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+66.61842499999989
+ 20
+62.799989999999994
+ 30
+0.0
+ 11
+66.61842499999989
+ 21
+67.86664999999999
+ 31
+0.0
+  0
+ARC
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+66.76114800000005
+ 20
+62.799989999999994
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+66.76114800000005
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+75.39587699999993
+ 20
+62.799989999999994
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+270.0
+ 51
+0.0
+  0
+LINE
+  5
+F4
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+66.9038710000001
+ 20
+68.009372
+ 30
+0.0
+ 11
+66.76114800000005
+ 21
+68.009372
+ 31
+0.0
+  0
+LINE
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-F.
+100
+AcDbLine
+ 10
+67.11795500000005
+ 20
+65.33331999999999
+ 30
+0.0
+ 11
+75.03906999999992
+ 21
+65.33331999999999
+ 31
+0.0
+  0
+LINE
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-F.
+100
+AcDbLine
+ 10
+67.11795500000005
+ 20
+63.995293999999994
+ 30
+0.0
+ 11
+75.03906999999992
+ 21
+63.995293999999994
+ 31
+0.0
+  0
+LINE
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+76.03813000000014
+ 20
+69.793407
+ 30
+0.0
+ 11
+76.18085300000007
+ 21
+69.793407
+ 31
+0.0
+  0
+LINE
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+76.03813000000014
+ 20
+71.22063499999999
+ 30
+0.0
+ 11
+76.18085300000007
+ 21
+71.22063499999999
+ 31
+0.0
+  0
+LINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+75.89540699999998
+ 20
+71.077913
+ 30
+0.0
+ 11
+75.89540699999998
+ 21
+70.292937
+ 31
+0.0
+  0
+LINE
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+76.03813000000014
+ 20
+70.15021399999999
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+70.15021399999999
+ 31
+0.0
+  0
+ARC
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+71.077913
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+70.292937
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+TEXT
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.32357599999989
+ 20
+71.14927360008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+PROYECTO:
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.32357599999989
+ 21
+71.22063499999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+77.62822400000005
+ 20
+71.22063499999999
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+71.22063499999999
+ 31
+0.0
+  0
+TEXT
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.10949100000016
+ 20
+70.55856028903625
+ 30
+0.0
+ 40
+0.2537294219274923
+  1
+Proyecto de Ejecución: adaptación de nave industrial a gimnasio
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.10949100000016
+ 21
+70.685425
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+76.03813000000014
+ 20
+68.36617899999999
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+68.36617899999999
+ 31
+0.0
+  0
+LINE
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+75.89540699999998
+ 20
+69.650685
+ 30
+0.0
+ 11
+75.89540699999998
+ 21
+68.50890199999999
+ 31
+0.0
+  0
+ARC
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+69.650685
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+ARC
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+68.50890199999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+TEXT
+  5
+104
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.32357599999989
+ 20
+69.72204560008288
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+PROMOTOR:
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.32357599999989
+ 21
+69.793407
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+77.91776899999991
+ 20
+69.793407
+ 30
+0.0
+ 11
+88.59773599999983
+ 21
+69.793407
+ 31
+0.0
+  0
+TEXT
+  5
+106
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.10949100000016
+ 20
+68.95292828903624
+ 30
+0.0
+ 40
+0.2537294219274923
+  1
+TERETANA GIMNASIOS
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.10949100000016
+ 21
+69.079793
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+107
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+75.89540699999998
+ 20
+67.86664999999999
+ 30
+0.0
+ 11
+75.89540699999998
+ 21
+62.728629
+ 31
+0.0
+  0
+LINE
+  5
+108
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+80.819344
+ 20
+68.009372
+ 30
+0.0
+ 11
+77.15471999999988
+ 21
+68.009372
+ 31
+0.0
+  0
+ARC
+  5
+109
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+76.03813000000014
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+TEXT
+  5
+10A
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.32357599999989
+ 20
+67.93801060008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+FIRMA:
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.32357599999989
+ 21
+68.009372
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+10B
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+76.18085300000007
+ 20
+68.009372
+ 30
+0.0
+ 11
+76.03813000000014
+ 21
+68.009372
+ 31
+0.0
+  0
+LINE
+  5
+10C
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+75.39587699999993
+ 20
+68.009372
+ 30
+0.0
+ 11
+69.45508300000017
+ 21
+68.009372
+ 31
+0.0
+  0
+LINE
+  5
+10D
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbLine
+ 10
+75.53859999999997
+ 20
+67.86664999999999
+ 30
+0.0
+ 11
+75.53859999999997
+ 21
+62.799989999999994
+ 31
+0.0
+  0
+ARC
+  5
+10E
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-G.
+100
+AcDbCircle
+ 10
+75.39587699999993
+ 20
+67.86664999999999
+ 30
+0.0
+ 40
+0.1427227998342144
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+TEXT
+  5
+10F
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+67.04659400000003
+ 20
+67.93801060008289
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+DESIGNACION PLANO:
+ 51
+25.0
+  7
+FORMATO
+ 11
+67.04659400000003
+ 21
+68.009372
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+110
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-F.
+100
+AcDbLine
+ 10
+67.11795500000005
+ 20
+66.671346
+ 30
+0.0
+ 11
+75.03906999999992
+ 21
+66.671346
+ 31
+0.0
+  0
+TEXT
+  5
+111
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+67.18931600000008
+ 20
+66.90921793355437
+ 30
+0.0
+ 40
+0.3805941328912384
+  1
+Esquemas unifilares (2/2):
+ 51
+25.0
+  7
+FORMATO
+ 11
+67.18931600000008
+ 21
+67.099515
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+112
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+67.18931600000008
+ 20
+65.57119093355438
+ 30
+0.0
+ 40
+0.3805941328912384
+  1
+CS-CLIMA, CS-ACS y C-PCI
+ 51
+25.0
+  7
+FORMATO
+ 11
+67.18931600000008
+ 21
+65.761488
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+113
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-LINEA-INS.
+100
+AcDbLine
+ 10
+66.26161799999988
+ 20
+71.57744199999999
+ 30
+0.0
+ 11
+89.09726599999988
+ 21
+71.57744199999999
+ 31
+0.0
+  0
+TEXT
+  5
+114
+330
+17
+100
+AcDbEntity
+  8
+ENDG-CAJETIN-TEXTO
+100
+AcDbText
+ 10
+76.15848100000005
+ 20
+63.014074600082886
+ 30
+0.0
+ 40
+0.1427227998342144
+  1
+GRADO:
+ 51
+25.0
+  7
+FORMATO
+ 11
+76.15848100000005
+ 21
+63.085435999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+11A
+330
+17
+100
+AcDbEntity
+  8
+BT-TEXTOS
+100
+AcDbText
+ 10
+32.8
+ 20
+101.0
+ 30
+0.0
+ 40
+0.45
+  1
+ESQUEMA UNIFILAR (HOJA 2/2): CUADROS SECUNDARIOS
+ 11
+32.8
+ 21
+101.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+BT-TEXTOS
+100
+AcDbText
+ 10
+32.8
+ 20
+100.4
+ 30
+0.0
+ 40
+0.22
+  1
+CS-CLIMA (recinto exterior) · CS-ACS (cuarto de ACS) · Cuadro del grupo PCI (sala de bombas)
+ 11
+32.8
+ 21
+100.4
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.300000000000004
+ 20
+98.15
+ 30
+0.0
+ 40
+0.18
+  1
+CS-CLIMA · desde el CGMP por L-CLIMA · Icc3 = 4,87 kA · ΔU llegada = 0,82 %
+ 11
+33.300000000000004
+ 21
+98.15
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+11D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+98.0
+ 10
+33.6
+ 20
+97.4
+  0
+LWPOLYLINE
+  5
+11E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+97.4
+ 10
+33.6
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+11F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+97.15
+ 10
+33.82
+ 20
+96.78
+  0
+LWPOLYLINE
+  5
+120
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.52
+ 20
+97.15
+ 10
+33.68
+ 20
+97.15
+  0
+LWPOLYLINE
+  5
+121
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+33.54
+ 20
+96.92
+ 10
+33.660000000000004
+ 20
+96.92
+ 10
+33.660000000000004
+ 20
+97.04
+ 10
+33.54
+ 20
+97.04
+  0
+LWPOLYLINE
+  5
+122
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+96.78
+ 10
+33.6
+ 20
+96.55000000000001
+  0
+TEXT
+  5
+123
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.88
+ 20
+97.0
+ 30
+0.0
+ 40
+0.12
+  1
+Int. general
+ 11
+33.88
+ 21
+97.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+124
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.88
+ 20
+96.82000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 80 A
+ 11
+33.88
+ 21
+96.82000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+125
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+96.55000000000001
+ 10
+33.6
+ 20
+96.25000000000001
+  0
+LWPOLYLINE
+  5
+126
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+70
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.4
+ 20
+96.25000000000001
+ 10
+69.1
+ 20
+96.25000000000001
+  0
+TEXT
+  5
+127
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.4
+ 20
+96.43000000000002
+ 30
+0.0
+ 40
+0.2
+  1
+
+ 11
+33.4
+ 21
+96.43000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+128
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+96.25000000000001
+ 10
+35.6
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+129
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+96.00000000000001
+ 10
+35.82
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+12A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.52
+ 20
+96.00000000000001
+ 10
+35.68
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+12B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+35.54
+ 20
+95.77000000000001
+ 10
+35.660000000000004
+ 20
+95.77000000000001
+ 10
+35.660000000000004
+ 20
+95.89000000000001
+ 10
+35.54
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+95.63000000000001
+ 10
+35.6
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.88
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 32A C
+ 11
+35.88
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+12E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.88
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+10 kA
+ 11
+35.88
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+12F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+35.45
+ 20
+95.40000000000002
+ 10
+35.75
+ 20
+95.40000000000002
+ 10
+35.6
+ 20
+95.10000000000002
+ 10
+35.45
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+130
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.0
+ 20
+94.90000000000002
+ 30
+0.0
+ 40
+0.15
+  1
+Limitador tipo 2 · analizador de redes (RITE IT 1.2.4.4)
+ 50
+90.0
+ 72
+2
+ 11
+35.0
+ 21
+94.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+131
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.25
+ 20
+94.90000000000002
+ 30
+0.0
+ 40
+0.15
+  1
+In 20 kA · Up ≤ 1,5 kV
+ 50
+90.0
+ 72
+2
+ 11
+35.25
+ 21
+94.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+132
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+96.25000000000001
+ 10
+38.9
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+133
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+96.00000000000001
+ 10
+39.12
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+134
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+96.00000000000001
+ 10
+38.98
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+135
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+38.839999999999996
+ 20
+95.77000000000001
+ 10
+38.96
+ 20
+95.77000000000001
+ 10
+38.96
+ 20
+95.89000000000001
+ 10
+38.839999999999996
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+95.63000000000001
+ 10
+38.9
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 32A C
+ 11
+39.18
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+138
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+39.18
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+139
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+95.40000000000002
+ 10
+38.9
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+13A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+38.9
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+13B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+95.20000000000002
+ 10
+38.9
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+13C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+94.90000000000002
+ 10
+38.9
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+13D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+100mA B
+ 11
+39.18
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+13E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+94.70000000000002
+ 10
+38.9
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+13F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+94.52000000000001
+ 10
+38.98
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+140
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+94.45000000000002
+ 10
+38.98
+ 20
+94.53000000000003
+  0
+LWPOLYLINE
+  5
+141
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+94.38000000000001
+ 10
+38.98
+ 20
+94.46000000000002
+  0
+LWPOLYLINE
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+38.6
+ 20
+93.76000000000002
+ 10
+39.199999999999996
+ 20
+93.76000000000002
+ 10
+39.199999999999996
+ 20
+94.20000000000002
+ 10
+38.6
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+143
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.9
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C1
+ 72
+1
+ 11
+38.9
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+144
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.15
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Unidad exterior VRF-A (40 kW frío),
+ 50
+90.0
+ 72
+2
+ 11
+38.15
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+145
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.4
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+compresor inverter
+ 50
+90.0
+ 72
+2
+ 11
+38.4
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+146
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.65
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G6  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+38.65
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+147
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.9
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 5,2 m · P = 14,50 kW
+ 50
+90.0
+ 72
+2
+ 11
+38.9
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+148
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.15
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 27,5 A · Iz = 40,0 A
+ 50
+90.0
+ 72
+2
+ 11
+39.15
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.4
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,21 % · acum. 1,02 %
+ 50
+90.0
+ 72
+2
+ 11
+39.4
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.65
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 4,87 kA / 1.300 A
+ 50
+90.0
+ 72
+2
+ 11
+39.65
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+14B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+96.25000000000001
+ 10
+42.2
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+14C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+96.00000000000001
+ 10
+42.42
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+96.00000000000001
+ 10
+42.28
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+42.14
+ 20
+95.77000000000001
+ 10
+42.260000000000005
+ 20
+95.77000000000001
+ 10
+42.260000000000005
+ 20
+95.89000000000001
+ 10
+42.14
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+14F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+95.63000000000001
+ 10
+42.2
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+150
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 32A C
+ 11
+42.480000000000004
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+151
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+42.480000000000004
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+152
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+95.40000000000002
+ 10
+42.2
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+153
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+42.2
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+154
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+95.20000000000002
+ 10
+42.2
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+94.90000000000002
+ 10
+42.2
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+100mA B
+ 11
+42.480000000000004
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+94.70000000000002
+ 10
+42.2
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+94.52000000000001
+ 10
+42.28
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+159
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+94.45000000000002
+ 10
+42.28
+ 20
+94.53000000000003
+  0
+LWPOLYLINE
+  5
+15A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+94.38000000000001
+ 10
+42.28
+ 20
+94.46000000000002
+  0
+LWPOLYLINE
+  5
+15B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+41.900000000000006
+ 20
+93.76000000000002
+ 10
+42.5
+ 20
+93.76000000000002
+ 10
+42.5
+ 20
+94.20000000000002
+ 10
+41.900000000000006
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+15C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.2
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C2
+ 72
+1
+ 11
+42.2
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+15D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.45
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Unidad exterior VRF-B (40 kW frío),
+ 50
+90.0
+ 72
+2
+ 11
+41.45
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+15E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.7
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+compresor inverter
+ 50
+90.0
+ 72
+2
+ 11
+41.7
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+15F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.95
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G6  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+41.95
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+160
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.2
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 4,1 m · P = 14,50 kW
+ 50
+90.0
+ 72
+2
+ 11
+42.2
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.45
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 27,5 A · Iz = 40,0 A
+ 50
+90.0
+ 72
+2
+ 11
+42.45
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+162
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.7
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,16 % · acum. 0,98 %
+ 50
+90.0
+ 72
+2
+ 11
+42.7
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+163
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.95
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 4,87 kA / 1.375 A
+ 50
+90.0
+ 72
+2
+ 11
+42.95
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+164
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+96.25000000000001
+ 10
+45.5
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+165
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+96.00000000000001
+ 10
+45.72
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+166
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.42
+ 20
+96.00000000000001
+ 10
+45.58
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+167
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+45.44
+ 20
+95.77000000000001
+ 10
+45.56
+ 20
+95.77000000000001
+ 10
+45.56
+ 20
+95.89000000000001
+ 10
+45.44
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+168
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+95.63000000000001
+ 10
+45.5
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+169
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.78
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 10A C
+ 11
+45.78
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+16A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.78
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+45.78
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+16B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+95.40000000000002
+ 10
+45.5
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+16C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+45.5
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+16D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+95.20000000000002
+ 10
+45.5
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+16E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+94.90000000000002
+ 10
+45.5
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+16F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.78
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+100mA B
+ 11
+45.78
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+170
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.5
+ 20
+94.70000000000002
+ 10
+45.5
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+171
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.42
+ 20
+94.52000000000001
+ 10
+45.58
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+172
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.42
+ 20
+94.45000000000002
+ 10
+45.58
+ 20
+94.53000000000003
+  0
+LWPOLYLINE
+  5
+173
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+45.42
+ 20
+94.38000000000001
+ 10
+45.58
+ 20
+94.46000000000002
+  0
+LWPOLYLINE
+  5
+174
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+45.2
+ 20
+93.76000000000002
+ 10
+45.8
+ 20
+93.76000000000002
+ 10
+45.8
+ 20
+94.20000000000002
+ 10
+45.2
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+175
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.5
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C3
+ 72
+1
+ 11
+45.5
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+176
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+44.75
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Split de conductos SP-ZM (10,0 kW) –
+ 50
+90.0
+ 72
+2
+ 11
+44.75
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+177
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.0
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+unidad exterior
+ 50
+90.0
+ 72
+2
+ 11
+45.0
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+178
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.25
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+45.25
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+179
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.5
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 3,2 m · P = 3,60 kW
+ 50
+90.0
+ 72
+2
+ 11
+45.5
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+17A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+45.75
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 6,8 A · Iz = 23,7 A
+ 50
+90.0
+ 72
+2
+ 11
+45.75
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+46.0
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,07 % · acum. 0,89 %
+ 50
+90.0
+ 72
+2
+ 11
+46.0
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+17C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+46.25
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 4,87 kA / 1.151 A
+ 50
+90.0
+ 72
+2
+ 11
+46.25
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+17D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+96.25000000000001
+ 10
+48.8
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+17E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+96.00000000000001
+ 10
+49.019999999999996
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+17F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.72
+ 20
+96.00000000000001
+ 10
+48.879999999999995
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+48.739999999999995
+ 20
+95.77000000000001
+ 10
+48.86
+ 20
+95.77000000000001
+ 10
+48.86
+ 20
+95.89000000000001
+ 10
+48.739999999999995
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+95.63000000000001
+ 10
+48.8
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+182
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.08
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 20A C
+ 11
+49.08
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+183
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.08
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+49.08
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+184
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+95.40000000000002
+ 10
+48.8
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+185
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+48.8
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+186
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+95.20000000000002
+ 10
+48.8
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+187
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+94.90000000000002
+ 10
+48.8
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+188
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.08
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+49.08
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+189
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.8
+ 20
+94.70000000000002
+ 10
+48.8
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+18A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+48.72
+ 20
+94.52000000000001
+ 10
+48.879999999999995
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+18B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+48.5
+ 20
+93.76000000000002
+ 10
+49.099999999999994
+ 20
+93.76000000000002
+ 10
+49.099999999999994
+ 20
+94.20000000000002
+ 10
+48.5
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+18C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+48.8
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C4
+ 72
+1
+ 11
+48.8
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+18D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+48.05
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Multi-split MS-1 (8,0 kW) – unidad
+ 50
+90.0
+ 72
+2
+ 11
+48.05
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+18E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+48.3
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+exterior (alimenta sus 3 UI)
+ 50
+90.0
+ 72
+2
+ 11
+48.3
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+18F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+48.55
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (B2)  L1
+ 50
+90.0
+ 72
+2
+ 11
+48.55
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+190
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+48.8
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 8,4 m · P = 2,80 kW
+ 50
+90.0
+ 72
+2
+ 11
+48.8
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+191
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.05
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 16,0 A · Iz = 27,3 A
+ 50
+90.0
+ 72
+2
+ 11
+49.05
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+192
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.3
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,92 % · acum. 1,73 %
+ 50
+90.0
+ 72
+2
+ 11
+49.3
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+193
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+49.55
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 730 A
+ 50
+90.0
+ 72
+2
+ 11
+49.55
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+194
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+96.25000000000001
+ 10
+52.1
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+195
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+96.00000000000001
+ 10
+52.32
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+196
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.02
+ 20
+96.00000000000001
+ 10
+52.18
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+197
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+52.04
+ 20
+95.77000000000001
+ 10
+52.160000000000004
+ 20
+95.77000000000001
+ 10
+52.160000000000004
+ 20
+95.89000000000001
+ 10
+52.04
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+198
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+95.63000000000001
+ 10
+52.1
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+199
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.38
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 16A C
+ 11
+52.38
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+19A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.38
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+52.38
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+19B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+95.40000000000002
+ 10
+52.1
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+19C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+52.1
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+19D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+95.20000000000002
+ 10
+52.1
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+19E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+94.90000000000002
+ 10
+52.1
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+19F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.38
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+52.38
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1A0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.1
+ 20
+94.70000000000002
+ 10
+52.1
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+1A1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.02
+ 20
+94.52000000000001
+ 10
+52.18
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+1A2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+51.800000000000004
+ 20
+93.76000000000002
+ 10
+52.4
+ 20
+93.76000000000002
+ 10
+52.4
+ 20
+94.20000000000002
+ 10
+51.800000000000004
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+1A3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.1
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C5
+ 72
+1
+ 11
+52.1
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1A4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+51.35
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Multi-split MS-2 (6,8 kW) – unidad
+ 50
+90.0
+ 72
+2
+ 11
+51.35
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1A5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+51.6
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+exterior (alimenta sus 2 UI)
+ 50
+90.0
+ 72
+2
+ 11
+51.6
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1A6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+51.85
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (B2)  L2
+ 50
+90.0
+ 72
+2
+ 11
+51.85
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.1
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 7,2 m · P = 2,40 kW
+ 50
+90.0
+ 72
+2
+ 11
+52.1
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.35
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 13,7 A · Iz = 27,3 A
+ 50
+90.0
+ 72
+2
+ 11
+52.35
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.6
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,66 % · acum. 1,47 %
+ 50
+90.0
+ 72
+2
+ 11
+52.6
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1AA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.85
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 802 A
+ 50
+90.0
+ 72
+2
+ 11
+52.85
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+96.25000000000001
+ 10
+55.4
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+96.00000000000001
+ 10
+55.62
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.32
+ 20
+96.00000000000001
+ 10
+55.48
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+55.339999999999996
+ 20
+95.77000000000001
+ 10
+55.46
+ 20
+95.77000000000001
+ 10
+55.46
+ 20
+95.89000000000001
+ 10
+55.339999999999996
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+1AF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+95.63000000000001
+ 10
+55.4
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.68
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+4P 10A C
+ 11
+55.68
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1B1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.68
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+55.68
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+95.40000000000002
+ 10
+55.4
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+55.4
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+95.20000000000002
+ 10
+55.4
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+1B5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+94.90000000000002
+ 10
+55.4
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+1B6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.68
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+100mA B
+ 11
+55.68
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.4
+ 20
+94.70000000000002
+ 10
+55.4
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+1B8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.32
+ 20
+94.52000000000001
+ 10
+55.48
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+1B9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.32
+ 20
+94.45000000000002
+ 10
+55.48
+ 20
+94.53000000000003
+  0
+LWPOLYLINE
+  5
+1BA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.32
+ 20
+94.38000000000001
+ 10
+55.48
+ 20
+94.46000000000002
+  0
+LWPOLYLINE
+  5
+1BB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+55.1
+ 20
+93.76000000000002
+ 10
+55.699999999999996
+ 20
+93.76000000000002
+ 10
+55.699999999999996
+ 20
+94.20000000000002
+ 10
+55.1
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+1BC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.4
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C6
+ 72
+1
+ 11
+55.4
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1BD
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+54.775
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+UTA-01: 2 ventiladores EC de 2,2 kW
+ 50
+90.0
+ 72
+2
+ 11
+54.775
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1BE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.025
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+55.025
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1BF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.275
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 6,8 m · P = 4,40 kW
+ 50
+90.0
+ 72
+2
+ 11
+55.275
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1C0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.525
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 8,4 A · Iz = 23,7 A
+ 50
+90.0
+ 72
+2
+ 11
+55.525
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1C1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.775
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,19 % · acum. 1,00 %
+ 50
+90.0
+ 72
+2
+ 11
+55.775
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1C2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+56.025
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 4,87 kA / 823 A
+ 50
+90.0
+ 72
+2
+ 11
+56.025
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1C3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+96.25000000000001
+ 10
+58.7
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1C4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+96.00000000000001
+ 10
+58.92
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+1C5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.620000000000005
+ 20
+96.00000000000001
+ 10
+58.78
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1C6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+58.64
+ 20
+95.77000000000001
+ 10
+58.760000000000005
+ 20
+95.77000000000001
+ 10
+58.760000000000005
+ 20
+95.89000000000001
+ 10
+58.64
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+1C7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+95.63000000000001
+ 10
+58.7
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+1C8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.980000000000004
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 6A C
+ 11
+58.980000000000004
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1C9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.980000000000004
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+58.980000000000004
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1CA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+95.40000000000002
+ 10
+58.7
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+1CB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+58.7
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+1CC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+95.20000000000002
+ 10
+58.7
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+1CD
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+94.90000000000002
+ 10
+58.7
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+1CE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.980000000000004
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+58.980000000000004
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1CF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.7
+ 20
+94.70000000000002
+ 10
+58.7
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+1D0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.620000000000005
+ 20
+94.52000000000001
+ 10
+58.78
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+1D1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+58.400000000000006
+ 20
+93.76000000000002
+ 10
+59.0
+ 20
+93.76000000000002
+ 10
+59.0
+ 20
+94.20000000000002
+ 10
+58.400000000000006
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+1D2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.7
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C7
+ 72
+1
+ 11
+58.7
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1D3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+57.95
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Unidades interiores UI-1 y UI-3 de
+ 50
+90.0
+ 72
+2
+ 11
+57.95
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.2
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+la sala (0,45 kW c/u)
+ 50
+90.0
+ 72
+2
+ 11
+58.2
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.45
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (E)  L3
+ 50
+90.0
+ 72
+2
+ 11
+58.45
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.7
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 28,8 m · P = 0,90 kW
+ 50
+90.0
+ 72
+2
+ 11
+58.7
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.95
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 4,6 A · Iz = 23,9 A
+ 50
+90.0
+ 72
+2
+ 11
+58.95
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+59.2
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,77 % · acum. 1,59 %
+ 50
+90.0
+ 72
+2
+ 11
+59.2
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1D9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+59.45
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 298 A
+ 50
+90.0
+ 72
+2
+ 11
+59.45
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1DA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+96.25000000000001
+ 10
+62.0
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1DB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+96.00000000000001
+ 10
+62.22
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+1DC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+61.92
+ 20
+96.00000000000001
+ 10
+62.08
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1DD
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+61.94
+ 20
+95.77000000000001
+ 10
+62.06
+ 20
+95.77000000000001
+ 10
+62.06
+ 20
+95.89000000000001
+ 10
+61.94
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+1DE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+95.63000000000001
+ 10
+62.0
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+1DF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.28
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 6A C
+ 11
+62.28
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1E0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.28
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+62.28
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1E1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+95.40000000000002
+ 10
+62.0
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+1E2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+62.0
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+1E3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+95.20000000000002
+ 10
+62.0
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+1E4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+94.90000000000002
+ 10
+62.0
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+1E5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.28
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+62.28
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1E6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+62.0
+ 20
+94.70000000000002
+ 10
+62.0
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+1E7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+61.92
+ 20
+94.52000000000001
+ 10
+62.08
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+1E8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+61.7
+ 20
+93.76000000000002
+ 10
+62.3
+ 20
+93.76000000000002
+ 10
+62.3
+ 20
+94.20000000000002
+ 10
+61.7
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+1E9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.0
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C8
+ 72
+1
+ 11
+62.0
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1EA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+61.25
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Unidades interiores UI-2 y UI-4 de
+ 50
+90.0
+ 72
+2
+ 11
+61.25
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1EB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+61.5
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+la sala (0,45 kW c/u)
+ 50
+90.0
+ 72
+2
+ 11
+61.5
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1EC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+61.75
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (E)  L3
+ 50
+90.0
+ 72
+2
+ 11
+61.75
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1ED
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.0
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 20,5 m · P = 0,90 kW
+ 50
+90.0
+ 72
+2
+ 11
+62.0
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1EE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.25
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 4,6 A · Iz = 23,9 A
+ 50
+90.0
+ 72
+2
+ 11
+62.25
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1EF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.5
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,56 % · acum. 1,38 %
+ 50
+90.0
+ 72
+2
+ 11
+62.5
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1F0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+62.75
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 394 A
+ 50
+90.0
+ 72
+2
+ 11
+62.75
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1F1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+96.25000000000001
+ 10
+65.3
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1F2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+96.00000000000001
+ 10
+65.52
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+1F3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.22
+ 20
+96.00000000000001
+ 10
+65.38
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+1F4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+65.24
+ 20
+95.77000000000001
+ 10
+65.36
+ 20
+95.77000000000001
+ 10
+65.36
+ 20
+95.89000000000001
+ 10
+65.24
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+1F5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+95.63000000000001
+ 10
+65.3
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+1F6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.58
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 10A C
+ 11
+65.58
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1F7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.58
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+65.58
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1F8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+95.40000000000002
+ 10
+65.3
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+1F9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+65.3
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+1FA
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+95.20000000000002
+ 10
+65.3
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+1FB
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+94.90000000000002
+ 10
+65.3
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+1FC
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.58
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A
+ 11
+65.58
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1FD
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.3
+ 20
+94.70000000000002
+ 10
+65.3
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+1FE
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+65.22
+ 20
+94.52000000000001
+ 10
+65.38
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+1FF
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+65.0
+ 20
+93.76000000000002
+ 10
+65.6
+ 20
+93.76000000000002
+ 10
+65.6
+ 20
+94.20000000000002
+ 10
+65.0
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+200
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.3
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C9
+ 72
+1
+ 11
+65.3
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+201
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+64.55
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Control centralizado, sondas de CO₂
+ 50
+90.0
+ 72
+2
+ 11
+64.55
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+202
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+64.8
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+y compuertas motorizadas
+ 50
+90.0
+ 72
+2
+ 11
+64.8
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+203
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.05
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (B2)  L2
+ 50
+90.0
+ 72
+2
+ 11
+65.05
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+204
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.3
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 0,4 m · P = 0,30 kW
+ 50
+90.0
+ 72
+2
+ 11
+65.3
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+205
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.55
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 1,4 A · Iz = 27,3 A
+ 50
+90.0
+ 72
+2
+ 11
+65.55
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+206
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+65.8
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,00 % · acum. 0,82 %
+ 50
+90.0
+ 72
+2
+ 11
+65.8
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+207
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+66.05
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 1.660 A
+ 50
+90.0
+ 72
+2
+ 11
+66.05
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+208
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+96.25000000000001
+ 10
+68.6
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+209
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+96.00000000000001
+ 10
+68.82
+ 20
+95.63000000000001
+  0
+LWPOLYLINE
+  5
+20A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.52
+ 20
+96.00000000000001
+ 10
+68.67999999999999
+ 20
+96.00000000000001
+  0
+LWPOLYLINE
+  5
+20B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+68.53999999999999
+ 20
+95.77000000000001
+ 10
+68.66
+ 20
+95.77000000000001
+ 10
+68.66
+ 20
+95.89000000000001
+ 10
+68.53999999999999
+ 20
+95.89000000000001
+  0
+LWPOLYLINE
+  5
+20C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+95.63000000000001
+ 10
+68.6
+ 20
+95.40000000000002
+  0
+TEXT
+  5
+20D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.88
+ 20
+95.85000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+2P 16A C
+ 11
+68.88
+ 21
+95.85000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+20E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.88
+ 20
+95.67000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+68.88
+ 21
+95.67000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+20F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+95.40000000000002
+ 10
+68.6
+ 20
+95.20000000000002
+  0
+ELLIPSE
+  5
+210
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+68.6
+ 20
+95.05000000000003
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+211
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+95.20000000000002
+ 10
+68.6
+ 20
+94.90000000000002
+  0
+LWPOLYLINE
+  5
+212
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+94.90000000000002
+ 10
+68.6
+ 20
+94.70000000000002
+  0
+TEXT
+  5
+213
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.88
+ 20
+94.98000000000002
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+68.88
+ 21
+94.98000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+214
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.6
+ 20
+94.70000000000002
+ 10
+68.6
+ 20
+94.20000000000002
+  0
+LWPOLYLINE
+  5
+215
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+68.52
+ 20
+94.52000000000001
+ 10
+68.67999999999999
+ 20
+94.60000000000002
+  0
+LWPOLYLINE
+  5
+216
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+68.3
+ 20
+93.76000000000002
+ 10
+68.89999999999999
+ 20
+93.76000000000002
+ 10
+68.89999999999999
+ 20
+94.20000000000002
+ 10
+68.3
+ 20
+94.20000000000002
+  0
+TEXT
+  5
+217
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.6
+ 20
+93.98000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+C10
+ 72
+1
+ 11
+68.6
+ 21
+93.98000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+218
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+67.85
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Toma de servicio IP65 y proyector
+ 50
+90.0
+ 72
+2
+ 11
+67.85
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+219
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.1
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+del recinto exterior
+ 50
+90.0
+ 72
+2
+ 11
+68.1
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.35
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (B2)  L3
+ 50
+90.0
+ 72
+2
+ 11
+68.35
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.6
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 12,1 m · P = 1,03 kW
+ 50
+90.0
+ 72
+2
+ 11
+68.6
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+68.85
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 4,7 A · Iz = 27,3 A
+ 50
+90.0
+ 72
+2
+ 11
+68.85
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+69.1
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,23 % · acum. 1,05 %
+ 50
+90.0
+ 72
+2
+ 11
+69.1
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+69.35
+ 20
+93.60000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,33 kA / 579 A
+ 50
+90.0
+ 72
+2
+ 11
+69.35
+ 21
+93.60000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+21F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.300000000000004
+ 20
+85.75
+ 30
+0.0
+ 40
+0.18
+  1
+CS-ACS · desde el CGMP por L-ACS · Icc3 = 2,92 kA · ΔU llegada = 0,49 %
+ 11
+33.300000000000004
+ 21
+85.75
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+220
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+85.6
+ 10
+33.6
+ 20
+85.0
+  0
+LWPOLYLINE
+  5
+221
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+85.0
+ 10
+33.6
+ 20
+84.75
+  0
+LWPOLYLINE
+  5
+222
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+84.75
+ 10
+33.82
+ 20
+84.38
+  0
+LWPOLYLINE
+  5
+223
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.52
+ 20
+84.75
+ 10
+33.68
+ 20
+84.75
+  0
+LWPOLYLINE
+  5
+224
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+33.54
+ 20
+84.52
+ 10
+33.660000000000004
+ 20
+84.52
+ 10
+33.660000000000004
+ 20
+84.64
+ 10
+33.54
+ 20
+84.64
+  0
+LWPOLYLINE
+  5
+225
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+84.38
+ 10
+33.6
+ 20
+84.15
+  0
+TEXT
+  5
+226
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.88
+ 20
+84.6
+ 30
+0.0
+ 40
+0.12
+  1
+Int. general
+ 11
+33.88
+ 21
+84.6
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+227
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.88
+ 20
+84.42
+ 30
+0.0
+ 40
+0.12
+  1
+4P 20 A
+ 11
+33.88
+ 21
+84.42
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+228
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.6
+ 20
+84.15
+ 10
+33.6
+ 20
+83.85000000000001
+  0
+LWPOLYLINE
+  5
+229
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+70
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+33.4
+ 20
+83.85000000000001
+ 10
+42.7
+ 20
+83.85000000000001
+  0
+TEXT
+  5
+22A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+33.4
+ 20
+84.03000000000002
+ 30
+0.0
+ 40
+0.2
+  1
+
+ 11
+33.4
+ 21
+84.03000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+22B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+83.85000000000001
+ 10
+35.6
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+22C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+83.60000000000001
+ 10
+35.82
+ 20
+83.23
+  0
+LWPOLYLINE
+  5
+22D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.52
+ 20
+83.60000000000001
+ 10
+35.68
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+22E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+35.54
+ 20
+83.37
+ 10
+35.660000000000004
+ 20
+83.37
+ 10
+35.660000000000004
+ 20
+83.49000000000001
+ 10
+35.54
+ 20
+83.49000000000001
+  0
+LWPOLYLINE
+  5
+22F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+83.23
+ 10
+35.6
+ 20
+83.00000000000001
+  0
+TEXT
+  5
+230
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.88
+ 20
+83.45
+ 30
+0.0
+ 40
+0.12
+  1
+4P 10A C
+ 11
+35.88
+ 21
+83.45
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+231
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.88
+ 20
+83.27000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+35.88
+ 21
+83.27000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+232
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+83.00000000000001
+ 10
+35.6
+ 20
+82.80000000000001
+  0
+ELLIPSE
+  5
+233
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+35.6
+ 20
+82.65000000000002
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+234
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+82.80000000000001
+ 10
+35.6
+ 20
+82.50000000000001
+  0
+LWPOLYLINE
+  5
+235
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+82.50000000000001
+ 10
+35.6
+ 20
+82.30000000000001
+  0
+TEXT
+  5
+236
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.88
+ 20
+82.58000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A
+ 11
+35.88
+ 21
+82.58000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+237
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.6
+ 20
+82.30000000000001
+ 10
+35.6
+ 20
+81.80000000000001
+  0
+LWPOLYLINE
+  5
+238
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.52
+ 20
+82.12
+ 10
+35.68
+ 20
+82.20000000000002
+  0
+LWPOLYLINE
+  5
+239
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.52
+ 20
+82.05000000000001
+ 10
+35.68
+ 20
+82.13000000000002
+  0
+LWPOLYLINE
+  5
+23A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+35.52
+ 20
+81.98
+ 10
+35.68
+ 20
+82.06000000000002
+  0
+LWPOLYLINE
+  5
+23B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+35.300000000000004
+ 20
+81.36000000000001
+ 10
+35.9
+ 20
+81.36000000000001
+ 10
+35.9
+ 20
+81.80000000000001
+ 10
+35.300000000000004
+ 20
+81.80000000000001
+  0
+TEXT
+  5
+23C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.6
+ 20
+81.58000000000001
+ 30
+0.0
+ 40
+0.18
+  1
+T1
+ 72
+1
+ 11
+35.6
+ 21
+81.58000000000001
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+23D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+34.85
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Termo eléctrico ACS-1 (500 l, 3 × 2
+ 50
+90.0
+ 72
+2
+ 11
+34.85
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+23E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.1
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+kW), contactor y programador
+ 50
+90.0
+ 72
+2
+ 11
+35.1
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+23F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.35
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+35.35
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+240
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.6
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 3,3 m · P = 6,00 kW
+ 50
+90.0
+ 72
+2
+ 11
+35.6
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+241
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+35.85
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 8,7 A · Iz = 17,5 A
+ 50
+90.0
+ 72
+2
+ 11
+35.85
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+242
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+36.1
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,10 % · acum. 0,58 %
+ 50
+90.0
+ 72
+2
+ 11
+36.1
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+243
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+36.35
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,92 kA / 733 A
+ 50
+90.0
+ 72
+2
+ 11
+36.35
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+244
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+83.85000000000001
+ 10
+38.9
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+245
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+83.60000000000001
+ 10
+39.12
+ 20
+83.23
+  0
+LWPOLYLINE
+  5
+246
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+83.60000000000001
+ 10
+38.98
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+247
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+38.839999999999996
+ 20
+83.37
+ 10
+38.96
+ 20
+83.37
+ 10
+38.96
+ 20
+83.49000000000001
+ 10
+38.839999999999996
+ 20
+83.49000000000001
+  0
+LWPOLYLINE
+  5
+248
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+83.23
+ 10
+38.9
+ 20
+83.00000000000001
+  0
+TEXT
+  5
+249
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+83.45
+ 30
+0.0
+ 40
+0.12
+  1
+4P 10A C
+ 11
+39.18
+ 21
+83.45
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+24A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+83.27000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+39.18
+ 21
+83.27000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+24B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+83.00000000000001
+ 10
+38.9
+ 20
+82.80000000000001
+  0
+ELLIPSE
+  5
+24C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+38.9
+ 20
+82.65000000000002
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+24D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+82.80000000000001
+ 10
+38.9
+ 20
+82.50000000000001
+  0
+LWPOLYLINE
+  5
+24E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+82.50000000000001
+ 10
+38.9
+ 20
+82.30000000000001
+  0
+TEXT
+  5
+24F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.18
+ 20
+82.58000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A
+ 11
+39.18
+ 21
+82.58000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+250
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.9
+ 20
+82.30000000000001
+ 10
+38.9
+ 20
+81.80000000000001
+  0
+LWPOLYLINE
+  5
+251
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+82.12
+ 10
+38.98
+ 20
+82.20000000000002
+  0
+LWPOLYLINE
+  5
+252
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+82.05000000000001
+ 10
+38.98
+ 20
+82.13000000000002
+  0
+LWPOLYLINE
+  5
+253
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+38.82
+ 20
+81.98
+ 10
+38.98
+ 20
+82.06000000000002
+  0
+LWPOLYLINE
+  5
+254
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+38.6
+ 20
+81.36000000000001
+ 10
+39.199999999999996
+ 20
+81.36000000000001
+ 10
+39.199999999999996
+ 20
+81.80000000000001
+ 10
+38.6
+ 20
+81.80000000000001
+  0
+TEXT
+  5
+255
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.9
+ 20
+81.58000000000001
+ 30
+0.0
+ 40
+0.18
+  1
+T2
+ 72
+1
+ 11
+38.9
+ 21
+81.58000000000001
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+256
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.15
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Termo eléctrico ACS-2 (500 l, 3 × 2
+ 50
+90.0
+ 72
+2
+ 11
+38.15
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+257
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.4
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+kW), contactor y programador
+ 50
+90.0
+ 72
+2
+ 11
+38.4
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+258
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.65
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+38.65
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+259
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+38.9
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 3,4 m · P = 6,00 kW
+ 50
+90.0
+ 72
+2
+ 11
+38.9
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+25A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.15
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 8,7 A · Iz = 17,5 A
+ 50
+90.0
+ 72
+2
+ 11
+39.15
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+25B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.4
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,10 % · acum. 0,59 %
+ 50
+90.0
+ 72
+2
+ 11
+39.4
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+25C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+39.65
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,92 kA / 725 A
+ 50
+90.0
+ 72
+2
+ 11
+39.65
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+25D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+83.85000000000001
+ 10
+42.2
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+25E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+83.60000000000001
+ 10
+42.42
+ 20
+83.23
+  0
+LWPOLYLINE
+  5
+25F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+83.60000000000001
+ 10
+42.28
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+260
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+42.14
+ 20
+83.37
+ 10
+42.260000000000005
+ 20
+83.37
+ 10
+42.260000000000005
+ 20
+83.49000000000001
+ 10
+42.14
+ 20
+83.49000000000001
+  0
+LWPOLYLINE
+  5
+261
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+83.23
+ 10
+42.2
+ 20
+83.00000000000001
+  0
+TEXT
+  5
+262
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+83.45
+ 30
+0.0
+ 40
+0.12
+  1
+2P 6A C
+ 11
+42.480000000000004
+ 21
+83.45
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+263
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+83.27000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+42.480000000000004
+ 21
+83.27000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+264
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+83.00000000000001
+ 10
+42.2
+ 20
+82.80000000000001
+  0
+ELLIPSE
+  5
+265
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbEllipse
+ 10
+42.2
+ 20
+82.65000000000002
+ 30
+0.0
+ 11
+0.2
+ 21
+0.0
+ 31
+0.0
+ 40
+0.6
+ 41
+0.0
+ 42
+6.283185307179586
+  0
+LWPOLYLINE
+  5
+266
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+82.80000000000001
+ 10
+42.2
+ 20
+82.50000000000001
+  0
+LWPOLYLINE
+  5
+267
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+82.50000000000001
+ 10
+42.2
+ 20
+82.30000000000001
+  0
+TEXT
+  5
+268
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.480000000000004
+ 20
+82.58000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+30mA A-SI
+ 11
+42.480000000000004
+ 21
+82.58000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+269
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.2
+ 20
+82.30000000000001
+ 10
+42.2
+ 20
+81.80000000000001
+  0
+LWPOLYLINE
+  5
+26A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+42.120000000000005
+ 20
+82.12
+ 10
+42.28
+ 20
+82.20000000000002
+  0
+LWPOLYLINE
+  5
+26B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+41.900000000000006
+ 20
+81.36000000000001
+ 10
+42.5
+ 20
+81.36000000000001
+ 10
+42.5
+ 20
+81.80000000000001
+ 10
+41.900000000000006
+ 20
+81.80000000000001
+  0
+TEXT
+  5
+26C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.2
+ 20
+81.58000000000001
+ 30
+0.0
+ 40
+0.18
+  1
+T3
+ 72
+1
+ 11
+42.2
+ 21
+81.58000000000001
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+26D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.45
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Circuladores de retorno de ACS (2 ×
+ 50
+90.0
+ 72
+2
+ 11
+41.45
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+26E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.7
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+25 W) y reloj programador
+ 50
+90.0
+ 72
+2
+ 11
+41.7
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+26F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+41.95
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 3G2,5  (B2)  L1
+ 50
+90.0
+ 72
+2
+ 11
+41.95
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+270
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.2
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 3,1 m · P = 0,05 kW
+ 50
+90.0
+ 72
+2
+ 11
+42.2
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+271
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.45
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 0,3 A · Iz = 20,2 A
+ 50
+90.0
+ 72
+2
+ 11
+42.45
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+272
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.7
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,01 % · acum. 0,49 %
+ 50
+90.0
+ 72
+2
+ 11
+42.7
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+273
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+42.95
+ 20
+81.20000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 1,40 kA / 742 A
+ 50
+90.0
+ 72
+2
+ 11
+42.95
+ 21
+81.20000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+274
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.7
+ 20
+85.75
+ 30
+0.0
+ 40
+0.18
+  1
+C-PCI · desde el CGMP por L-PCI · Icc3 = 2,65 kA · ΔU llegada = 0,31 %
+ 11
+52.7
+ 21
+85.75
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+275
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+53.0
+ 20
+85.6
+ 10
+53.0
+ 20
+85.0
+  0
+LWPOLYLINE
+  5
+276
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+53.0
+ 20
+85.0
+ 10
+53.0
+ 20
+84.75
+  0
+LWPOLYLINE
+  5
+277
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+53.0
+ 20
+84.75
+ 10
+53.22
+ 20
+84.38
+  0
+LWPOLYLINE
+  5
+278
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.92
+ 20
+84.75
+ 10
+53.08
+ 20
+84.75
+  0
+LWPOLYLINE
+  5
+279
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+52.94
+ 20
+84.52
+ 10
+53.06
+ 20
+84.52
+ 10
+53.06
+ 20
+84.64
+ 10
+52.94
+ 20
+84.64
+  0
+LWPOLYLINE
+  5
+27A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+53.0
+ 20
+84.38
+ 10
+53.0
+ 20
+84.15
+  0
+TEXT
+  5
+27B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+53.28
+ 20
+84.6
+ 30
+0.0
+ 40
+0.12
+  1
+Seccionador
+ 11
+53.28
+ 21
+84.6
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+27C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+53.28
+ 20
+84.42
+ 30
+0.0
+ 40
+0.12
+  1
+4P 16 A
+ 11
+53.28
+ 21
+84.42
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+27D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+50
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+53.0
+ 20
+84.15
+ 10
+53.0
+ 20
+83.85000000000001
+  0
+LWPOLYLINE
+  5
+27E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+70
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+52.8
+ 20
+83.85000000000001
+ 10
+58.8
+ 20
+83.85000000000001
+  0
+TEXT
+  5
+27F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+52.8
+ 20
+84.03000000000002
+ 30
+0.0
+ 40
+0.2
+  1
+
+ 11
+52.8
+ 21
+84.03000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+280
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.0
+ 20
+83.85000000000001
+ 10
+55.0
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+281
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.0
+ 20
+83.60000000000001
+ 10
+55.22
+ 20
+83.23
+  0
+LWPOLYLINE
+  5
+282
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+54.92
+ 20
+83.60000000000001
+ 10
+55.08
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+283
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+54.94
+ 20
+83.37
+ 10
+55.06
+ 20
+83.37
+ 10
+55.06
+ 20
+83.49000000000001
+ 10
+54.94
+ 20
+83.49000000000001
+  0
+LWPOLYLINE
+  5
+284
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.0
+ 20
+83.23
+ 10
+55.0
+ 20
+83.00000000000001
+  0
+TEXT
+  5
+285
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.28
+ 20
+83.45
+ 30
+0.0
+ 40
+0.12
+  1
+4P 10A D
+ 11
+55.28
+ 21
+83.45
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+286
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.28
+ 20
+83.27000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+55.28
+ 21
+83.27000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+287
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+55.0
+ 20
+83.00000000000001
+ 10
+55.0
+ 20
+82.50000000000001
+  0
+LWPOLYLINE
+  5
+288
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+54.92
+ 20
+82.82000000000001
+ 10
+55.08
+ 20
+82.90000000000002
+  0
+LWPOLYLINE
+  5
+289
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+54.92
+ 20
+82.75000000000001
+ 10
+55.08
+ 20
+82.83000000000003
+  0
+LWPOLYLINE
+  5
+28A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+54.92
+ 20
+82.68
+ 10
+55.08
+ 20
+82.76000000000002
+  0
+LWPOLYLINE
+  5
+28B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+54.7
+ 20
+82.06000000000002
+ 10
+55.3
+ 20
+82.06000000000002
+ 10
+55.3
+ 20
+82.50000000000001
+ 10
+54.7
+ 20
+82.50000000000001
+  0
+TEXT
+  5
+28C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.0
+ 20
+82.28000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+P1
+ 72
+1
+ 11
+55.0
+ 21
+82.28000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+28D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+54.25
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Bomba principal contra incendios 4,0
+ 50
+90.0
+ 72
+2
+ 11
+54.25
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+28E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+54.5
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+kW (arranque estrella-triángulo)
+ 50
+90.0
+ 72
+2
+ 11
+54.5
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+28F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+54.75
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+54.75
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+290
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.0
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 4,4 m · P = 4,65 kW
+ 50
+90.0
+ 72
+2
+ 11
+55.0
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+291
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.25
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 10,0 A · Iz = 20,0 A
+ 50
+90.0
+ 72
+2
+ 11
+55.25
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+292
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.5
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,13 % · acum. 0,44 %
+ 50
+90.0
+ 72
+2
+ 11
+55.5
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+293
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+55.75
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,65 kA / 629 A
+ 50
+90.0
+ 72
+2
+ 11
+55.75
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+294
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.3
+ 20
+83.85000000000001
+ 10
+58.3
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+295
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+35
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.3
+ 20
+83.60000000000001
+ 10
+58.519999999999996
+ 20
+83.23
+  0
+LWPOLYLINE
+  5
+296
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.22
+ 20
+83.60000000000001
+ 10
+58.379999999999995
+ 20
+83.60000000000001
+  0
+LWPOLYLINE
+  5
+297
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-PROT
+370
+13
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+58.239999999999995
+ 20
+83.37
+ 10
+58.36
+ 20
+83.37
+ 10
+58.36
+ 20
+83.49000000000001
+ 10
+58.239999999999995
+ 20
+83.49000000000001
+  0
+LWPOLYLINE
+  5
+298
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.3
+ 20
+83.23
+ 10
+58.3
+ 20
+83.00000000000001
+  0
+TEXT
+  5
+299
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.58
+ 20
+83.45
+ 30
+0.0
+ 40
+0.12
+  1
+4P 6A C
+ 11
+58.58
+ 21
+83.45
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+29A
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.58
+ 20
+83.27000000000001
+ 30
+0.0
+ 40
+0.12
+  1
+6 kA
+ 11
+58.58
+ 21
+83.27000000000001
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+29B
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.3
+ 20
+83.00000000000001
+ 10
+58.3
+ 20
+82.50000000000001
+  0
+LWPOLYLINE
+  5
+29C
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.22
+ 20
+82.82000000000001
+ 10
+58.379999999999995
+ 20
+82.90000000000002
+  0
+LWPOLYLINE
+  5
+29D
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.22
+ 20
+82.75000000000001
+ 10
+58.379999999999995
+ 20
+82.83000000000003
+  0
+LWPOLYLINE
+  5
+29E
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+13
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+58.22
+ 20
+82.68
+ 10
+58.379999999999995
+ 20
+82.76000000000002
+  0
+LWPOLYLINE
+  5
+29F
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIFILAR
+370
+25
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+58.0
+ 20
+82.06000000000002
+ 10
+58.599999999999994
+ 20
+82.06000000000002
+ 10
+58.599999999999994
+ 20
+82.50000000000001
+ 10
+58.0
+ 20
+82.50000000000001
+  0
+TEXT
+  5
+2A0
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.3
+ 20
+82.28000000000002
+ 30
+0.0
+ 40
+0.18
+  1
+P2
+ 72
+1
+ 11
+58.3
+ 21
+82.28000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+2A1
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+57.55
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Bomba jockey 0,75 kW (arranque
+ 50
+90.0
+ 72
+2
+ 11
+57.55
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A2
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+57.8
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+directo)
+ 50
+90.0
+ 72
+2
+ 11
+57.8
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A3
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.05
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+RZ1-K 5G2,5  (B2)  L1-L2-L3
+ 50
+90.0
+ 72
+2
+ 11
+58.05
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A4
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.3
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+L = 5,2 m · P = 0,96 kW
+ 50
+90.0
+ 72
+2
+ 11
+58.3
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A5
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.55
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Ib = 2,2 A · Iz = 20,0 A
+ 50
+90.0
+ 72
+2
+ 11
+58.55
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A6
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+58.8
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+ΔU = 0,03 % · acum. 0,34 %
+ 50
+90.0
+ 72
+2
+ 11
+58.8
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A7
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+59.05
+ 20
+81.90000000000002
+ 30
+0.0
+ 40
+0.16
+  1
+Icc 2,65 kA / 598 A
+ 50
+90.0
+ 72
+2
+ 11
+59.05
+ 21
+81.90000000000002
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A8
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+53.0
+ 20
+74.0
+ 30
+0.0
+ 40
+0.16
+  1
+Cuadro PCI: suministro del fabricante del grupo (UNE 23500); relé diferencial 300 mA solo de señalización;
+ 11
+53.0
+ 21
+74.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2A9
+330
+17
+100
+AcDbEntity
+  8
+BT-UNIF-TEXTOS
+100
+AcDbText
+ 10
+53.0
+ 20
+73.7
+ 30
+0.0
+ 40
+0.16
+  1
+arranque estrella-triángulo de la bomba principal (ITC-BT-47 apdo. 6); sobrecarga solo señalizada (UNE-HD 60364-4-43, 433.3).
+ 11
+53.0
+ 21
+73.7
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+2AA
+330
+17
+100
+AcDbEntity
+  8
+BT-TEXTOS
+100
+AcDbText
+ 10
+32.8
+ 20
+62.6
+ 30
+0.0
+ 40
+0.15
+  1
+Cálculo: rutinas del Anejo X (UNE-HD 60364-5-52; UNE-EN 60909-0). Contrastar con el esquema unifilar exportado de CYPELEC REBT (BT/Guia_CYPELEC_baja_tension.md).
+ 11
+32.8
+ 21
+62.6
+ 31
+0.0
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+5A
+  3
+Basic
+350
+5B
+  3
+Brighten
+350
+5C
+  3
+ColorChange
+350
+5D
+  3
+Conceptual
+350
+5E
+  3
+Dim
+350
+5F
+  3
+EdgeColorOff
+350
+60
+  3
+Facepattern
+350
+61
+  3
+Flat
+350
+62
+  3
+FlatWithEdges
+350
+63
+  3
+Gouraud
+350
+64
+  3
+GouraudWithEdges
+350
+65
+  3
+Hidden
+350
+66
+  3
+JitterOff
+350
+67
+  3
+Linepattern
+350
+68
+  3
+Modeling
+350
+69
+  3
+OverhangOff
+350
+6A
+  3
+Realistic
+350
+6B
+  3
+Shaded
+350
+6C
+  3
+Shaded with edges
+350
+6D
+  3
+Shades of Gray
+350
+6E
+  3
+Sketchy
+350
+6F
+  3
+Thicken
+350
+70
+  3
+Wireframe
+350
+71
+  3
+X-Ray
+350
+72
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+2AD
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-11-28T23:04:22.569566+00:00
+  0
+VISUALSTYLE
+  5
+5A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+5B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+5C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+5D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+5E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+3
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+5F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+60
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+61
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+62
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+63
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+64
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+65
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+66
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+67
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+68
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+69
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+6F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+70
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+177
+3
+291
+1
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+71
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+ 40
+0.6
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+VISUALSTYLE
+  5
+72
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+177
+3
+291
+0
+ 70
+58
+ 90
+2
+176
+1
+ 90
+2
+176
+1
+ 90
+0
+176
+1
+ 90
+2
+176
+1
+ 40
+0.5
+176
+1
+ 40
+30.0
+176
+1
+ 62
+7
+420
+16777215
+176
+1
+ 90
+1
+176
+1
+ 90
+4
+176
+1
+ 62
+7
+176
+1
+ 62
+257
+176
+1
+ 90
+1
+176
+1
+ 90
+1
+176
+1
+ 40
+1.0
+176
+1
+ 90
+8
+176
+1
+ 62
+7
+176
+1
+ 40
+1.0
+176
+1
+ 90
+1
+176
+1
+ 90
+6
+176
+1
+ 90
+2
+176
+1
+ 62
+7
+176
+1
+ 90
+5
+176
+1
+ 90
+0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+ 90
+1
+176
+1
+ 40
+0.0
+176
+1
+ 90
+0
+176
+1
+290
+0
+176
+1
+290
+1
+176
+1
+290
+1
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 40
+0.0
+176
+1
+ 40
+1.0
+176
+1
+ 90
+0
+176
+1
+ 62
+18
+420
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+3
+176
+1
+ 62
+5
+420
+255
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+ 90
+50
+176
+1
+290
+0
+176
+1
+ 90
+50
+176
+1
+ 62
+256
+176
+0
+ 40
+1.0
+176
+0
+ 90
+2
+176
+1
+  1
+strokes_ogs.tif
+176
+1
+290
+0
+176
+1
+ 40
+1.0
+176
+1
+ 40
+1.0
+176
+1
+  0
+DICTIONARYVAR
+  5
+2AD
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-11-28T23:04:22.587066+00:00
+  0
+ENDSEC
+  0
+EOF

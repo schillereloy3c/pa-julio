@@ -1,0 +1,139 @@
+LISTADO DE CÁLCULO – INSTALACIÓN ELÉCTRICA DE BAJA TENSIÓN (Anejo X)
+Generado con: python3 prot.py / lighting.py / emergency.py / elec.py
+
+== ALUMBRADO NORMAL ==
+Sala de actividades          CAMP N=15 A= 425.6 K=1.40 Ed=   368 Er=  108 Em=   381/300 U0=0.58/0.5 P= 1500W  3.5W/m2 VEEI=0.93/4.0 OK
+Zona de acceso y recepción   LIN  N= 3 A=  20.2 K=0.94 Ed=   483 Er=  112 Em=   476/300 U0=0.61/0.6 P=  114W  5.6W/m2 VEEI=1.18/4.0 OK
+Recibidor                    DW   N= 3 A=  14.1 K=0.55 Ed=   108 Er=   28 Em=   109/100 U0=0.82/0.4 P=   45W  3.2W/m2 VEEI=2.92/4.0 OK
+Zona de máquinas             PAN  N= 8 A=  56.3 K=1.50 Ed=   390 Er=  161 Em=   440/300 U0=0.71/0.5 P=  272W  4.8W/m2 VEEI=1.10/4.0 OK
+Administración               PAN  N= 4 A=  13.6 K=1.12 Ed=   585 Er=  243 Em=   662/500 U0=0.92/0.6 P=  136W 10.0W/m2 VEEI=1.51/3.0 OK
+Box de masaje                PAN  N= 2 A=  13.7 K=1.11 Ed=   391 Er=  121 Em=   409/300 U0=0.67/0.6 P=   68W  5.0W/m2 VEEI=1.21/4.0 OK
+Vestuario masculino          DWE  N= 8 A=  26.8 K=0.48 Ed=   278 Er=  121 Em=   318/200 U0=0.78/0.4 P=  144W  5.4W/m2 VEEI=1.69/4.0 OK
+Vestuario femenino           DWE  N= 8 A=  28.5 K=0.49 Ed=   268 Er=  114 Em=   306/200 U0=0.70/0.4 P=  144W  5.1W/m2 VEEI=1.65/4.0 OK
+Aseo-ducha accesible VH      DWE  N= 2 A=   6.9 K=0.52 Ed=   182 Er=  122 Em=   244/200 U0=0.96/0.4 P=   36W  5.2W/m2 VEEI=2.15/4.0 OK
+Aseo-ducha accesible VM      DWE  N= 2 A=   6.9 K=0.52 Ed=   182 Er=  122 Em=   244/200 U0=0.96/0.4 P=   36W  5.2W/m2 VEEI=2.15/4.0 OK
+Cuarto de ACS                EST  N= 1 A=   8.3 K=0.57 Ed=   186 Er=   81 Em=   213/200 U0=0.80/0.4 P=   36W  4.3W/m2 VEEI=2.03/4.0 OK
+Sala de bombas PCI           EST  N= 1 A=   8.3 K=0.53 Ed=   192 Er=   78 Em=   216/200 U0=0.82/0.4 P=   36W  4.3W/m2 VEEI=2.00/4.0 OK
+P total 2567 A 629.3 W/m2 4.08
+
+== ALUMBRADO DE EMERGENCIA ==
+antipanico Sala de actividades {'Emin': 2.79, 'Emax': 27.55, 'Emed': 7.38, 'ratio': 9.88, 'ok': True}
+antipanico Zona de acceso y recepción {'Emin': 10.78, 'Emax': 23.7, 'Emed': 17.72, 'ratio': 2.2, 'ok': True}
+antipanico Zona de máquinas {'Emin': 4.72, 'Emax': 20.13, 'Emed': 12.11, 'ratio': 4.26, 'ok': True}
+antipanico Vestuario masculino {'Emin': 8.5, 'Emax': 27.17, 'Emed': 16.11, 'ratio': 3.19, 'ok': True}
+antipanico Vestuario femenino {'Emin': 9.23, 'Emax': 24.93, 'Emed': 14.12, 'ratio': 2.7, 'ok': True}
+rutas R1 Zona de máquinas → salida de emergencia {'L': 14.41, 'Emin': 4.74, 'Emax': 17.66, 'ratio': 3.72, 'ok': True}
+rutas R2 Fondo de la sala (NNE) → salida de emergencia {'L': 25.88, 'Emin': 4.6, 'Emax': 17.66, 'ratio': 3.84, 'ok': True}
+rutas R3 Box de masaje → recibidor (salida principal) {'L': 12.6, 'Emin': 7.88, 'Emax': 25.32, 'ratio': 3.21, 'ok': True}
+rutas R4 Vestuario masculino → recibidor {'L': 9.55, 'Emin': 12.15, 'Emax': 26.29, 'ratio': 2.16, 'ok': True}
+rutas R5 Vestuario femenino → salida de emergencia {'L': 18.96, 'Emin': 5.18, 'Emax': 23.38, 'ratio': 4.51, 'ok': True}
+puntos BIE-1 {'E': 28.16, 'ok': True}
+puntos BIE-2 {'E': 17.88, 'ok': True}
+puntos CGMP (Administración) {'E': 16.33, 'ok': True}
+puntos CS-ACS (Cuarto de ACS) {'E': 13.45, 'ok': True}
+puntos Cuadro grupo PCI (Sala de bombas) {'E': 11.51, 'ok': True}
+Counter({'E160': 14, 'E300': 9, 'E-K': 6, 'E300X': 3})
+
+== LÍNEAS ==
+CGMP     A1      f1 P=    500 Pc=    900 Ib=  4.12 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.4/ 30.7/ 22.7 θ=41.5 dU=0.33% acum=0.33% L3
+CGMP     A2      f1 P=    500 Pc=    900 Ib=  4.12 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.4/ 35.7/ 29.7 θ=41.5 dU=0.44% acum=0.44% L1
+CGMP     A3      f1 P=    500 Pc=    900 Ib=  4.12 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.4/ 50.7/ 40.7 θ=41.5 dU=0.60% acum=0.60% L3
+CGMP     A4      f1 P=    333 Pc=    599 Ib=  2.74 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 45.5/ 27.9 θ=40.7 dU=0.27% acum=0.27% L1
+CGMP     A5      f1 P=    333 Pc=    599 Ib=  2.74 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 43.7/ 27.4 θ=40.7 dU=0.27% acum=0.27% L2
+CGMP     A6      f1 P=    193 Pc=    347 Ib=  1.59 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 41.9/ 27.6 θ=40.2 dU=0.16% acum=0.16% L1
+CGMP     A7      f1 P=    208 Pc=    374 Ib=  1.71 In= 10 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 16.8/ 35.8/ 28.7 θ=40.3 dU=0.17% acum=0.17% L3
+CGMP     A8      f1 P=    150 Pc=    270 Ib=  1.24 In= 10 S=  2.5 Iz=  27.3 (B2,30,0.91,1.0) L=  1.5/ 37.8/ 15.9 θ=40.1 dU=0.07% acum=0.07% L3
+CGMP     AE1     f1 P=     29 Pc=     29 Ib=  0.14 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L=  4.6/ 37.1/ 23.6 θ=40.0 dU=0.02% acum=0.02% L1
+CGMP     AE2     f1 P=     28 Pc=     28 Ib=  0.14 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L=  4.6/ 41.4/ 24.5 θ=40.0 dU=0.02% acum=0.02% L1
+CGMP     AE3     f1 P=     29 Pc=     29 Ib=  0.14 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 37.8/ 23.4 θ=40.0 dU=0.02% acum=0.02% L2
+CGMP     AE4     f1 P=     22 Pc=     22 Ib=  0.11 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 26.7/ 22.7 θ=40.0 dU=0.01% acum=0.01% L2
+CGMP     F1      f1 P=   2000 Pc=   2000 Ib=  9.15 In= 16 S=    4 Iz=  32.6 (E,49,0.91,0.73) L= 32.7/ 67.2/ 52.6 θ=44.0 dU=1.95% acum=1.95% L3
+CGMP     F2      f1 P=   1500 Pc=   1500 Ib=  6.86 In= 16 S=  2.5 Iz=  20.8 (B1,31,0.96,0.7) L=  3.7/ 28.4/ 18.2 θ=41.0 dU=0.80% acum=0.80% L2
+CGMP     F3      f1 P=   2200 Pc=   2750 Ib= 13.29 In= 16 S=    4 Iz=  32.6 (E,49,0.91,0.73) L= 40.6/ 54.8/ 54.8 θ=48.3 dU=2.85% acum=2.85% L3
+CGMP     F4      f1 P=   2200 Pc=   2750 Ib= 13.29 In= 16 S=    4 Iz=  32.6 (E,49,0.91,0.73) L= 40.6/ 53.2/ 53.2 θ=48.3 dU=2.77% acum=2.77% L3
+CGMP     F5      f1 P=   2200 Pc=   2750 Ib= 13.29 In= 16 S=    4 Iz=  32.6 (E,49,0.91,0.73) L= 40.6/ 51.6/ 51.6 θ=48.3 dU=2.68% acum=2.68% L1
+CGMP     F6      f1 P=   2200 Pc=   2750 Ib= 13.29 In= 16 S=    4 Iz=  32.6 (E,49,0.91,0.73) L= 40.6/ 50.0/ 50.0 θ=48.3 dU=2.60% acum=2.60% L2
+CGMP     F7      f1 P=   1000 Pc=   1000 Ib=  4.58 In= 16 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 40.6/ 53.4/ 47.7 θ=41.8 dU=1.40% acum=1.40% L3
+CGMP     F8      f1 P=   1200 Pc=   1200 Ib=  5.49 In= 16 S=  2.5 Iz=  20.8 (B1,31,0.96,0.7) L=  3.7/ 10.6/  9.0 θ=38.8 dU=0.32% acum=0.32% L2
+CGMP     F9      f1 P=   2000 Pc=   2000 Ib=  9.15 In= 16 S=  2.5 Iz=  20.8 (B1,31,0.96,0.7) L=  1.3/  8.3/  7.6 θ=45.6 dU=0.45% acum=0.45% L1
+CGMP     F10     f1 P=   1000 Pc=   1000 Ib=  4.58 In= 16 S=  2.5 Iz=  20.8 (B1,31,0.96,0.7) L=  8.8/ 13.8/ 13.8 θ=37.7 dU=0.40% acum=0.40% L1
+CGMP     F11     f1 P=   2400 Pc=   2400 Ib= 10.43 In= 16 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 12.5/ 18.1/ 16.8 θ=49.5 dU=1.22% acum=1.22% L1
+CGMP     F12     f1 P=   2400 Pc=   2400 Ib= 10.43 In= 16 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 23.5/ 29.8/ 28.0 θ=49.5 dU=2.03% acum=2.03% L2
+CGMP     F13     f1 P=   1000 Pc=   1000 Ib=  4.58 In= 16 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 16.8/ 24.3/ 22.9 θ=41.8 dU=0.67% acum=0.67% L2
+CS-CLIMA C1      f3 P=  14500 Pc=  18125 Ib= 27.54 In= 32 S=    6 Iz=  40.0 (B2,44,0.91,1.0) L=  5.2/  5.2/  5.2 θ=63.7 dU=0.21% acum=1.02% L1-L2-L3
+CS-CLIMA C2      f3 P=  14500 Pc=  18125 Ib= 27.54 In= 32 S=    6 Iz=  40.0 (B2,44,0.91,1.0) L=  4.1/  4.1/  4.1 θ=63.7 dU=0.16% acum=0.98% L1-L2-L3
+CS-CLIMA C3      f3 P=   3600 Pc=   4500 Ib=  6.84 In= 10 S=  2.5 Iz=  23.7 (B2,26,0.91,1.0) L=  3.2/  3.2/  3.2 θ=44.2 dU=0.07% acum=0.89% L1-L2-L3
+CS-CLIMA C4      f1 P=   2800 Pc=   3500 Ib= 16.02 In= 20 S=  2.5 Iz=  27.3 (B2,30,0.91,1.0) L=  8.4/  8.4/  8.4 θ=57.2 dU=0.92% acum=1.73% L1
+CS-CLIMA C5      f1 P=   2400 Pc=   3000 Ib= 13.73 In= 16 S=  2.5 Iz=  27.3 (B2,30,0.91,1.0) L=  7.2/  7.2/  7.2 θ=52.6 dU=0.66% acum=1.47% L2
+CS-CLIMA C6      f3 P=   4400 Pc=   5500 Ib=  8.36 In= 10 S=  2.5 Iz=  23.7 (B2,26,0.91,1.0) L=  6.8/  6.8/  6.8 θ=46.2 dU=0.19% acum=1.00% L1-L2-L3
+CS-CLIMA C7      f1 P=    900 Pc=   1012 Ib=  4.63 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L= 18.3/ 28.8/ 25.9 θ=41.9 dU=0.77% acum=1.59% L3
+CS-CLIMA C8      f1 P=    900 Pc=   1012 Ib=  4.63 In=  6 S=  2.5 Iz=  23.9 (E,36,0.91,0.73) L=  8.6/ 20.5/ 18.9 θ=41.9 dU=0.56% acum=1.38% L3
+CS-CLIMA C9      f1 P=    300 Pc=    300 Ib=  1.45 In= 10 S=  2.5 Iz=  27.3 (B2,30,0.91,1.0) L=  0.2/  0.4/  0.4 θ=40.1 dU=0.00% acum=0.82% L2
+CS-CLIMA C10     f1 P=   1030 Pc=   1030 Ib=  4.71 In= 16 S=  2.5 Iz=  27.3 (B2,30,0.91,1.0) L=  7.4/ 12.1/  7.7 θ=41.5 dU=0.23% acum=1.05% L3
+CS-ACS   T1      f3 P=   6000 Pc=   6000 Ib=  8.66 In= 10 S=  2.5 Iz=  17.5 (B2,26,0.96,0.7) L=  3.3/  3.3/  3.3 θ=48.5 dU=0.10% acum=0.58% L1-L2-L3
+CS-ACS   T2      f3 P=   6000 Pc=   6000 Ib=  8.66 In= 10 S=  2.5 Iz=  17.5 (B2,26,0.96,0.7) L=  3.4/  3.4/  3.4 θ=48.5 dU=0.10% acum=0.59% L1-L2-L3
+CS-ACS   T3      f1 P=     50 Pc=     62 Ib=  0.32 In=  6 S=  2.5 Iz=  20.2 (B2,30,0.96,0.7) L=  3.1/  3.1/  3.1 θ=35.0 dU=0.01% acum=0.49% L1
+C-PCI    P1      f3 P=   4651 Pc=   5814 Ib=  9.99 In= 10 S=  2.5 Iz=  20.0 (B2,26,0.96,0.8) L=  4.4/  4.4/  4.4 θ=48.8 dU=0.13% acum=0.44% L1-L2-L3
+C-PCI    P2      f3 P=    962 Pc=   1202 Ib=  2.22 In=  6 S=  2.5 Iz=  20.0 (B2,26,0.96,0.8) L=  5.2/  5.2/  5.2 θ=35.7 dU=0.03% acum=0.34% L1-L2-L3
+CGMP     L-CLIMA f3 P=  48955 Pc=  48955 Ib= 74.40 In= 80 S=   25 Iz=  84.4 (E,127,0.91,0.73) L= 29.4/ 29.4/ 29.4 θ=78.9 dU=0.82% acum=0.82% 
+CGMP     L-ACS   f3 P=  12062 Pc=  12062 Ib= 17.41 In= 20 S=    6 Iz=  35.9 (E,54,0.91,0.73) L= 19.3/ 19.3/ 19.3 θ=51.8 dU=0.49% acum=0.49% 
+CGMP*    L-PCI   f3 P=   6775 Pc=   6775 Ib= 11.79 In= 16 S=    6 Iz=  35.9 (E,54,0.91,0.73) L= 22.2/ 22.2/ 22.2 θ=45.4 dU=0.31% acum=0.31% 
+CS-CLIMA {'P': 45330.0, 'Q': 14945.94, 'cos': 0.95, 'Pmot': 14500, 'Pcalc': 48955.0, 'Ib': 74.4, 'load': {'L1': 15133.333333333332, 'L2': 15033.333333333332, 'L3': 15163.333333333332}}
+CS-ACS {'P': 12050.0, 'Q': 30.99, 'cos': 1.0, 'Pmot': 50, 'Pcalc': 12062.5, 'Ib': 17.41, 'load': {'L1': 4050.0, 'L2': 4000.0, 'L3': 4000.0}}
+C-PCI {'P': 5612.7, 'Q': 3775.78, 'cos': 0.83, 'Pmot': 4651.16, 'Pcalc': 6775.49, 'Ib': 11.79, 'load': {'L1': 1870.9004174120455, 'L2': 1870.9004174120455, 'L3': 1870.9004174120455}}
+[{'tipo': 'L', 'Pinst': 2717.0, 'Ks': 1.0, 'Psim': 2717.0, 'Qsim': 893.0347137709713}, {'tipo': 'E', 'Pinst': 108.0, 'Ks': 1.0, 'Psim': 108.0, 'Qsim': 52.30678732248807}, {'tipo': 'F', 'Pinst': 14500.0, 'Ks': 0.5, 'Psim': 7250.0, 'Qsim': 1594.1179101174866}, {'tipo': 'M', 'Pinst': 8800.0, 'Ks': 0.75, 'Psim': 6600.0, 'Qsim': 3196.5258919298267}]
+Ptot_sim 74055 cos 0.963 P_IGA 77680 Ib_IGA 116.4 P_DI 84455 Ib_DI 126.6 fases CGMP {'L1': 8683, 'L2': 8684, 'L3': 8758}
+
+== CORTOCIRCUITO, PROTECCIONES Y TIERRA ==
+Icc3 CGP 7.84 kA, Icc1 CGP 3.86 kA; Zq=0.00005+0.00050j Zt=0.00262+0.00981j ZL=0.01875+0.01200j
+DI {'id': 'DI', 'desc': 'Derivación individual CPM → CGMP', 'L': 2.72, 'metodo': 'B1', 'temp': 35, 'Ib': 126.579, 'fus': 160, 'S': 70, 'Iz0': 222, 'Iz': 213.12, 'Iz_req': 176.552, 'theta': 54.402, 'du': 0.179, 'dup': 0.045, 'Spe': 35.0, 'Sn': 70, 'tubo': 75, 'Icc3_ini': 7839.252, 'Icc3_fin': 7680.482, 'Icc1_fin': 3775.196}
+CGMP {'Z3': 0.0316, 'Zl': 0.064, 'Icc3': 7680.4824, 'Icc1': 3775.1959, 'dU': 0.0448, 'Zlmin': 0.0645}
+CGMP* {'Z3': 0.0316, 'Zl': 0.064, 'Icc3': 7680.4824, 'Icc1': 3775.1959, 'dU': 0.0448, 'Zlmin': 0.0645}
+CS-CLIMA {'Z3': 0.0498, 'Zl': 0.1035, 'Icc3': 4869.9298, 'Icc1': 2332.2744, 'Zlmin': 0.1235, 'dU': 0.8155}
+CS-ACS {'Z3': 0.083, 'Zl': 0.1725, 'Icc3': 2921.7144, 'Icc1': 1399.7428, 'Zlmin': 0.2285, 'dU': 0.4861}
+C-PCI {'Z3': 0.0916, 'Zl': 0.19, 'Icc3': 2647.0289, 'Icc1': 1270.8831, 'Zlmin': 0.2548, 'dU': 0.3134}
+CGMP     L-CLIMA In= 80C PdC=10kA Iccmax= 7.68kA Iccmin=   1769A Im=  800 mag=OK ol=OK dU=OK tadm=  216.7ms PE=16 tubo=50 dif=('4P', 100, 300, 'B', 'Selectivo S')
+CGMP     L-ACS   In= 20C PdC=10kA Iccmax= 7.68kA Iccmin=    956A Im=  200 mag=OK ol=OK dU=OK tadm=   12.5ms PE=6 tubo=40 dif=('4P', 40, 300, 'A', 'Selectivo S')
+CGMP*    L-PCI   In= 16MA PdC=10kA Iccmax= 7.68kA Iccmin=    858A Im=  192 mag=OK ol=OK dU=OK tadm=   12.5ms PE=6 tubo=40 dif=('—', 0, 0, '—', 'Sin disparo (relé de señalización 300 mA, UNE 23500)')
+CGMP     A1      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    308A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A2      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    268A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A3      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    192A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A4      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    213A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A5      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    221A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A6      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    230A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A7      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    267A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     A8      In= 10C PdC=6kA Iccmax= 3.78kA Iccmin=    254A Im=  100 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     AE1     In=  6C PdC=6kA Iccmax= 3.78kA Iccmin=    258A Im=   60 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     AE2     In=  6C PdC=6kA Iccmax= 3.78kA Iccmin=    233A Im=   60 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     AE3     In=  6C PdC=6kA Iccmax= 3.78kA Iccmin=    254A Im=   60 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     AE4     In=  6C PdC=6kA Iccmax= 3.78kA Iccmin=    350A Im=   60 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F1      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    230A Im=  160 mag=OK ol=OK dU=OK tadm=   23.0ms PE=4 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F2      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    330A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F3      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    278A Im=  160 mag=OK ol=OK dU=OK tadm=   23.0ms PE=4 tubo=25 dif=('2P', 25, 30, 'A-SI', 'Inmediato')
+CGMP     F4      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    286A Im=  160 mag=OK ol=OK dU=OK tadm=   23.0ms PE=4 tubo=25 dif=('2P', 25, 30, 'A-SI', 'Inmediato')
+CGMP     F5      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    294A Im=  160 mag=OK ol=OK dU=OK tadm=   23.0ms PE=4 tubo=25 dif=('2P', 25, 30, 'A-SI', 'Inmediato')
+CGMP     F6      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    303A Im=  160 mag=OK ol=OK dU=OK tadm=   23.0ms PE=4 tubo=25 dif=('2P', 25, 30, 'A-SI', 'Inmediato')
+CGMP     F7      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    183A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F8      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    771A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F9      In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    932A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F10     In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    623A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F11     In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    496A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F12     In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    317A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CGMP     F13     In= 16C PdC=6kA Iccmax= 3.78kA Iccmin=    381A Im=  160 mag=OK ol=OK dU=OK tadm=    9.0ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C1      In= 32C PdC=6kA Iccmax= 4.87kA Iccmin=   1300A Im=  320 mag=OK ol=OK dU=OK tadm=   31.0ms PE=6 tubo=40 dif=('4P', 40, 100, 'B', 'Inmediato')
+CS-CLIMA C2      In= 32C PdC=6kA Iccmax= 4.87kA Iccmin=   1375A Im=  320 mag=OK ol=OK dU=OK tadm=   31.0ms PE=6 tubo=40 dif=('4P', 40, 100, 'B', 'Inmediato')
+CS-CLIMA C3      In= 10C PdC=6kA Iccmax= 4.87kA Iccmin=   1151A Im=  100 mag=OK ol=OK dU=OK tadm=    5.4ms PE=2.5 tubo=32 dif=('4P', 25, 100, 'B', 'Inmediato')
+CS-CLIMA C4      In= 20C PdC=6kA Iccmax= 2.33kA Iccmin=    730A Im=  200 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 25, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C5      In= 16C PdC=6kA Iccmax= 2.33kA Iccmin=    802A Im=  160 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C6      In= 10C PdC=6kA Iccmax= 4.87kA Iccmin=    823A Im=  100 mag=OK ol=OK dU=OK tadm=    5.4ms PE=2.5 tubo=32 dif=('4P', 25, 100, 'B', 'Inmediato')
+CS-CLIMA C7      In=  6C PdC=6kA Iccmax= 2.33kA Iccmin=    298A Im=   60 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C8      In=  6C PdC=6kA Iccmax= 2.33kA Iccmin=    394A Im=   60 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C9      In= 10C PdC=6kA Iccmax= 2.33kA Iccmin=   1660A Im=  100 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 10, 30, 'A', 'Inmediato (magnetotérmico-diferencial)')
+CS-CLIMA C10     In= 16C PdC=6kA Iccmax= 2.33kA Iccmin=    579A Im=  160 mag=OK ol=OK dU=OK tadm=   23.5ms PE=2.5 tubo=25 dif=('2P', 16, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+CS-ACS   T1      In= 10C PdC=6kA Iccmax= 2.92kA Iccmin=    733A Im=  100 mag=OK ol=OK dU=OK tadm=   15.0ms PE=2.5 tubo=32 dif=('4P', 25, 30, 'A', 'Inmediato')
+CS-ACS   T2      In= 10C PdC=6kA Iccmax= 2.92kA Iccmin=    725A Im=  100 mag=OK ol=OK dU=OK tadm=   15.0ms PE=2.5 tubo=32 dif=('4P', 25, 30, 'A', 'Inmediato')
+CS-ACS   T3      In=  6C PdC=6kA Iccmax= 1.40kA Iccmin=    742A Im=   60 mag=OK ol=OK dU=OK tadm=   65.2ms PE=2.5 tubo=25 dif=('2P', 6, 30, 'A-SI', 'Inmediato (magnetotérmico-diferencial)')
+C-PCI    P1      In= 10D PdC=6kA Iccmax= 2.65kA Iccmin=    629A Im=  200 mag=OK ol=OK dU=OK tadm=   18.2ms PE=2.5 tubo=32 dif=('—', 0, 0, '—', 'Cuadro del fabricante del grupo (UNE 23500)')
+C-PCI    P2      In=  6C PdC=6kA Iccmax= 2.65kA Iccmin=    598A Im=   60 mag=OK ol=OK dU=OK tadm=   18.2ms PE=2.5 tubo=32 dif=('—', 0, 0, '—', 'Cuadro del fabricante del grupo (UNE 23500)')
+IGA {'In': 125, 'Ib': 116.42448227555037, 'P': 77680.0, 'Pmax': 86.60254037844386, 'pdc': 10, 'Icc3': 7680.482421486303}
+earth {'rho': 500.0, 'L_hh': 22.67, 'L_sc': 32.86, 'L_tr': 27.39, 'Lcond': 82.92, 'Rcond': 12.06, 'Lpica': 2.0, 'npica': 4, 'Rpica': 250.0, 'Rt': 10.11, 'Ia': 0.3, 'UL_seco': 50, 'UL_hum': 24, 'Ra_max_hum': 80.0, 'Uc': 3.03, 'S_tierra': 35, 'S_eq_ppal': 25, 'Spe_DI': 35.0}

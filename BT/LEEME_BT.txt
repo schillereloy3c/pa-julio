@@ -1,0 +1,11 @@
+BAJA TENSIÓN E ILUMINACIÓN (Anejo X) - Equipo 01
+================================================
+- Documento: "E01_PI_OT_C1_26 - Dictamen Tecnico V9 (con Anejo X baja tension).docx" (raíz del repositorio).
+  Es la V8 con el Anejo X insertado antes de PLANOS, los planos 015-019 añadidos a la relación de planos y la
+  tabla 1 (alcance) actualizada. Al abrirlo, Word pide actualizar los campos: aceptar (índices y numeración).
+- Anejo_X_Baja_Tension_(extracto_V9).pdf: solo las páginas del Anejo X, para revisarlo.
+- Planos_BT: planos 015 a 019 (DXF editable en AutoCAD + PDF A2) y Planos_015-019_Baja_tension.pdf.
+- Guia_CYPELEC_baja_tension.md: pasos y datos para introducir la instalación en CYPELEC y exportar sus listados.
+- calc: rutinas de cálculo (Python). Orden: extraer_ifc.py (lee el IFC) -> geo.py -> lighting.py, emergency.py,
+  elec.py, prot.py -> build_anejo.py (Word) y plans.py (planos). listado_calculo_BT.txt = salida completa.
+PENDIENTE: ejecutar CYPELEC (manual, en Windows) y adjuntar sus listados (párrafo en amarillo del apdo. 16).
